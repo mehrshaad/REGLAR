@@ -1,0 +1,32 @@
+Extract the entities that the question requires information about in order to answer it.
+Entities may include locations, people, works, organizations, movies, cities, countries, or any other proper named entities.
+Do not extract generic categories, adjectives, or descriptive phrases.
+Only extract the concrete named entities referenced in the question.
+Return them as a list.
+No explanations.
+
+---
+
+Examples
+
+Q: Which film was released more recently, Ek Tha Tiger or Parisian Nights?
+Entities:
+
+[Ek Tha Tiger, Parisian Nights]
+
+---
+
+Q: Where was the director of the film The Man Who Went Out born?
+Entities:
+
+[The Man Who Went Out]
+
+---
+
+Q: Do both films Bermuda Mystery and Mafia! have directors that share the same nationality?
+Entities:
+
+[Bermuda Mystery, Mafia!]
+
+
+---

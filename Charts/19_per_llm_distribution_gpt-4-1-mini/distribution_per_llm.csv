@@ -1,0 +1,25 @@
+dataset,approach,llm,total,correct,incorrect,unknown,pct_correct,pct_incorrect,pct_unknown
+2Wiki,labeled_rag,GPT-4.1 mini,1077.0,496.0,86.0,495.0,53.76,0.28,45.96
+2Wiki,labeled_rag,Gemini 2.5 Flash Lite,1075.0,262.0,100.0,713.0,32.62,1.05,66.33
+2Wiki,labeled_rag,LlaMa 3.3 70B,1077.0,497.0,96.0,484.0,54.4,0.66,44.94
+2Wiki,labeled_rag+graph,GPT-4.1 mini,1077.0,566.0,105.0,406.0,60.81,1.49,37.7
+2Wiki,labeled_rag+graph,Gemini 2.5 Flash Lite,1074.0,289.0,141.0,644.0,35.16,4.88,59.96
+2Wiki,labeled_rag+graph,LlaMa 3.3 70B,1074.0,537.0,146.0,391.0,58.25,5.34,36.41
+2Wiki,recursive_labeled_rag,GPT-4.1 mini,1078.0,644.0,91.0,343.0,67.9,0.28,31.82
+2Wiki,recursive_labeled_rag,Gemini 2.5 Flash Lite,1078.0,347.0,123.0,608.0,40.45,3.15,56.4
+2Wiki,recursive_labeled_rag,LlaMa 3.3 70B,1079.0,643.0,104.0,332.0,67.85,1.38,30.77
+2Wiki,recursive_labeled_rag+graph,GPT-4.1 mini,1079.0,623.0,99.0,357.0,66.82,0.09,33.09
+2Wiki,recursive_labeled_rag+graph,Gemini 2.5 Flash Lite,1079.0,323.0,155.0,601.0,43.15,1.15,55.7
+2Wiki,recursive_labeled_rag+graph,LlaMa 3.3 70B,1080.0,601.0,147.0,332.0,68.43,0.83,30.74
+Hotpot,labeled_rag,GPT-4.1 mini,1045.0,584.0,184.0,277.0,64.35,9.14,26.51
+Hotpot,labeled_rag,Gemini 2.5 Flash Lite,1039.0,400.0,111.0,528.0,47.02,2.17,50.82
+Hotpot,labeled_rag,LlaMa 3.3 70B,1035.0,570.0,165.0,300.0,63.62,7.39,28.99
+Hotpot,labeled_rag+graph,GPT-4.1 mini,1032.0,566.0,193.0,273.0,63.42,10.13,26.45
+Hotpot,labeled_rag+graph,Gemini 2.5 Flash Lite,1036.0,394.0,107.0,535.0,46.57,1.79,51.64
+Hotpot,labeled_rag+graph,LlaMa 3.3 70B,1035.0,571.0,158.0,306.0,63.72,6.71,29.57
+Hotpot,recursive_labeled_rag,GPT-4.1 mini,1035.0,584.0,185.0,266.0,64.98,9.32,25.7
+Hotpot,recursive_labeled_rag,Gemini 2.5 Flash Lite,1033.0,407.0,115.0,511.0,47.97,2.57,49.47
+Hotpot,recursive_labeled_rag,LlaMa 3.3 70B,1035.0,580.0,163.0,292.0,64.59,7.2,28.21
+Hotpot,recursive_labeled_rag+graph,GPT-4.1 mini,1038.0,583.0,193.0,262.0,69.78,4.98,25.24
+Hotpot,recursive_labeled_rag+graph,Gemini 2.5 Flash Lite,1038.0,406.0,106.0,526.0,48.84,0.48,50.67
+Hotpot,recursive_labeled_rag+graph,LlaMa 3.3 70B,1033.0,574.0,159.0,300.0,69.24,1.72,29.04

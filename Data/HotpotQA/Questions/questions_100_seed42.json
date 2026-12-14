@@ -1,0 +1,1684 @@
+[
+  {
+    "id": "5a8341c255429954d2e2ec6e",
+    "type": "bridge",
+    "question": "Thehickey  team that won the 1997 Calder Cup playoffs is based in what city?",
+    "answer": "Hershey, Pennsylvania",
+    "supporting_facts": {
+      "title": [
+        "1997 Calder Cup playoffs",
+        "Hershey Bears"
+      ],
+      "sent_id": [
+        3,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5ac3c1805542995ef918c21f",
+    "type": "bridge",
+    "question": "The court in which the most important decisions of the \"Black Book of the Admiralty\" where established under a monarch who was also known as the what of Scots?",
+    "answer": "Hammer",
+    "supporting_facts": {
+      "title": [
+        "Black Book of the Admiralty",
+        "Black Book of the Admiralty",
+        "Black Book of the Admiralty",
+        "Black Book of the Admiralty",
+        "Edward I of England"
+      ],
+      "sent_id": [
+        0,
+        1,
+        2,
+        3,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a8b2dc055429950cd6afc62",
+    "type": "bridge",
+    "question": "What year was a film made that starred Michael Bean and was directed by Terry Gilliam?",
+    "answer": "2009",
+    "supporting_facts": {
+      "title": [
+        "Michael Bean",
+        "The Imaginarium of Doctor Parnassus"
+      ],
+      "sent_id": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a83aaeb5542996488c2e483",
+    "type": "bridge",
+    "question": "What studio album did Kanye West record with Roc-A-Fella Records and soul singer Dwele?",
+    "answer": "My Beautiful Dark Twisted Fantasy",
+    "supporting_facts": {
+      "title": [
+        "Power (Kanye West song)",
+        "My Beautiful Dark Twisted Fantasy"
+      ],
+      "sent_id": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5ab33ef955429969a97a810e",
+    "type": "bridge",
+    "question": "Corn Ranch is a spaceport where test flights are carried out by a company headquartered in what state?",
+    "answer": "Washington",
+    "supporting_facts": {
+      "title": [
+        "Corn Ranch",
+        "Blue Origin"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5ae206c45542994d89d5b311",
+    "type": "bridge",
+    "question": "Through which Tv series, one of the stars of Whats up korean film Kim Ji-won gained attention?",
+    "answer": "\"The Heirs\" (2013)",
+    "supporting_facts": {
+      "title": [
+        "What's Up (TV series)",
+        "Kim Ji-won (actress)"
+      ],
+      "sent_id": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "5a7525405542993748c897ce",
+    "type": "bridge",
+    "question": "What is the name of the American author, songwriter, educator, lawyer, diplomat, civil rights activist and husband to Grace Nail Johnson who was the first African American executive secretary of the National Association for the Advancement of Colored People (NAACP)?",
+    "answer": "James Weldon Johnson",
+    "supporting_facts": {
+      "title": [
+        "Grace Nail Johnson",
+        "James Weldon Johnson",
+        "James Weldon Johnson",
+        "James Weldon Johnson"
+      ],
+      "sent_id": [
+        0,
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "5ab7e4dc5542995dae37e9df",
+    "type": "bridge",
+    "question": "The Polar Bears featuring the voice of Armie Hammer, is also the same voice actor for which character in Cars 3?",
+    "answer": "Jackson Storm",
+    "supporting_facts": {
+      "title": [
+        "The Polar Bears",
+        "Armie Hammer"
+      ],
+      "sent_id": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "5a8a0ed55542992e4fca84e8",
+    "type": "bridge",
+    "question": "Charles Hurt is currently the opinion editor of \"The Washington Times\", Fox News contributor, Breitbart News contributor, and editor of which politically conservative American news aggregation website?",
+    "answer": "Drudge Report",
+    "supporting_facts": {
+      "title": [
+        "Charles Hurt",
+        "Drudge Report"
+      ],
+      "sent_id": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a72dcb45542992359bc31af",
+    "type": "bridge",
+    "question": "What company did Rex Maughan aquire?",
+    "answer": "Aloe Vera of America",
+    "supporting_facts": {
+      "title": [
+        "Rex Maughan",
+        "Forever Living Products"
+      ],
+      "sent_id": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "5ab6a78b554299710c8d1f28",
+    "type": "bridge",
+    "question": "What Author reflected on the contrast between Ethiopian Airlines and other African Airlines?",
+    "answer": "Ben R. Guttery,",
+    "supporting_facts": {
+      "title": [
+        "Ethiopian Airlines accidents and incidents",
+        "Airlines of Africa"
+      ],
+      "sent_id": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "5ae1f4cb554299234fd0436d",
+    "type": "bridge",
+    "question": "What is the inhabitant of the city where  122nd SS-Standarte was formed in2014",
+    "answer": "276,170 inhabitants",
+    "supporting_facts": {
+      "title": [
+        "122nd SS-Standarte",
+        "Strasbourg"
+      ],
+      "sent_id": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "5a7587705542992db9473674",
+    "type": "bridge",
+    "question": "Which tropical storm has been present in the Central Pacific Ocean but not in the western north Pacific Ocean?",
+    "answer": "Ana",
+    "supporting_facts": {
+      "title": [
+        "Tropical Storm Ann",
+        "Tropical Storm Ana"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a7ca98f55429935c91b5288",
+    "type": "bridge",
+    "question": "What religion was the martyr to whom the Lady of the Valey statue is dedicated?",
+    "answer": "Christian",
+    "supporting_facts": {
+      "title": [
+        "Lady of the Valley",
+        "Saint George"
+      ],
+      "sent_id": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "5ae3a8985542992f92d82329",
+    "type": "bridge",
+    "question": "Politician Lyman Sherwood was born in what New York county?",
+    "answer": "Rensselaer County",
+    "supporting_facts": {
+      "title": [
+        "Lyman Sherwood",
+        "Hoosick, New York"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5ae7eefd554299540e5a56b6",
+    "type": "bridge",
+    "question": "Ira Nadel wrote the biography of which historical fiction author?",
+    "answer": "Leon Marcus Uris",
+    "supporting_facts": {
+      "title": [
+        "Ira Nadel",
+        "Leon Uris"
+      ],
+      "sent_id": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5ae122465542997b2ef7d0f4",
+    "type": "bridge",
+    "question": "The uncle of Paul Capellani died at a military operation during a battle was fought between who?",
+    "answer": "the Allies and Nazi Germany",
+    "supporting_facts": {
+      "title": [
+        "Paul Capellani",
+        "Paul Capellani",
+        "Battle of Dunkirk",
+        "Battle of Dunkirk"
+      ],
+      "sent_id": [
+        0,
+        1,
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "5a79186f55429907847277af",
+    "type": "bridge",
+    "question": "Where is stadium that was named after Rodney Cline Carew?",
+    "answer": "Panama City",
+    "supporting_facts": {
+      "title": [
+        "Estadio Nacional de Panam\u00e1",
+        "Rod Carew"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a79f37a5542996a35c17045",
+    "type": "bridge",
+    "question": "Butautas tried to depose his uncle who between which years ?",
+    "answer": "from 1345 to 1377",
+    "supporting_facts": {
+      "title": [
+        "Butautas",
+        "Algirdas"
+      ],
+      "sent_id": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "5a713ea95542994082a3e6e4",
+    "type": "bridge",
+    "question": "Alvaro Mexia had a diplomatic mission with which tribe of indigenous people?",
+    "answer": "Apalachees",
+    "supporting_facts": {
+      "title": [
+        "Alvaro Mexia",
+        "Alvaro Mexia",
+        "Indigenous peoples of Florida"
+      ],
+      "sent_id": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "5a83c3275542996488c2e4be",
+    "type": "bridge",
+    "question": "Which rivers have their confluence at the city Shelly Hruska is from?",
+    "answer": "Red and Assiniboine Rivers",
+    "supporting_facts": {
+      "title": [
+        "Shelly Hruska",
+        "Winnipeg",
+        "Winnipeg"
+      ],
+      "sent_id": [
+        0,
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "5abc32cb55429959677d6a40",
+    "type": "bridge",
+    "question": "What vocalist and pianist was recorded by Modular Recordings?",
+    "answer": "Karen O",
+    "supporting_facts": {
+      "title": [
+        "Modular Recordings",
+        "Yeah Yeah Yeahs"
+      ],
+      "sent_id": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "5a7e43c9554299495941995a",
+    "type": "bridge",
+    "question": "How many Studio albums did the group that released the debut album The Cactus Al/Bum release in their initial career?",
+    "answer": "two studio albums",
+    "supporting_facts": {
+      "title": [
+        "The Cactus Album",
+        "3rd Bass"
+      ],
+      "sent_id": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "5ab700ca5542991d32223736",
+    "type": "bridge",
+    "question": "Which other film did one of the supporting cast in \"Sleepless in Seattle\" appear?",
+    "answer": "\"Now and Then\" (1995)",
+    "supporting_facts": {
+      "title": [
+        "Sleepless in Seattle",
+        "Rita Wilson"
+      ],
+      "sent_id": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "5a760ab65542994ccc918697",
+    "type": "bridge",
+    "question": "Alfred Balk served as the secretary of the Committee on the Employment of Minority Groups in the News Media under which United States Vice President?",
+    "answer": "Nelson Rockefeller",
+    "supporting_facts": {
+      "title": [
+        "Alfred Balk",
+        "Alfred Balk",
+        "Nelson Rockefeller"
+      ],
+      "sent_id": [
+        0,
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5ab4e48655429942dd415f9c",
+    "type": "bridge",
+    "question": "What is the height of the tallest mountain from which the Glen River flows?",
+    "answer": "850 m",
+    "supporting_facts": {
+      "title": [
+        "Glen River, County Down",
+        "Mourne Mountains"
+      ],
+      "sent_id": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "5ac3b0885542995ef918c1f8",
+    "type": "bridge",
+    "question": "An Cat Dubh / Into the Heart is a song from the U2 album released on what date?",
+    "answer": "20 October 1980",
+    "supporting_facts": {
+      "title": [
+        "An Cat Dubh / Into the Heart",
+        "Boy (album)",
+        "Boy (album)"
+      ],
+      "sent_id": [
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "5abc3f505542993a06baf8b2",
+    "type": "bridge",
+    "question": "When was the American film, television and theater actress born who was a star in the film the Matchmaker and also received the 40th AFI Life Achievement Award?",
+    "answer": "April 24, 1934",
+    "supporting_facts": {
+      "title": [
+        "The Matchmaker (1958 film)",
+        "The Matchmaker (1958 film)",
+        "Shirley MacLaine",
+        "Shirley MacLaine"
+      ],
+      "sent_id": [
+        0,
+        1,
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "5ae08a0455429924de1b70fc",
+    "type": "bridge",
+    "question": "Which German project recorded a song that featured vocals by a duo from Silverdale, England?",
+    "answer": "Enigma",
+    "supporting_facts": {
+      "title": [
+        "Amen (Enigma song)",
+        "Aquilo (band)"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5ab45a0b5542991779162c7e",
+    "type": "bridge",
+    "question": "Which mall, Wilton Mall or Viaport Rotterdam, has had more owners?",
+    "answer": "Viaport Rotterdam",
+    "supporting_facts": {
+      "title": [
+        "Viaport Rotterdam",
+        "Viaport Rotterdam",
+        "Viaport Rotterdam",
+        "Wilton Mall"
+      ],
+      "sent_id": [
+        0,
+        2,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": "5a7350585542992359bc32f9",
+    "type": "bridge",
+    "question": "Everybody's Crazy was produced by Michael Bolton, what genre of music does Everybody's Crazy fit into?",
+    "answer": "melodic hard rock",
+    "supporting_facts": {
+      "title": [
+        "Everybody's Crazy",
+        "Hard rock"
+      ],
+      "sent_id": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a7a5b3a5542996c55b2dd71",
+    "type": "bridge",
+    "question": "What building is opposite the ceremonial meeting place of the Accession Council in the United Kingdom?",
+    "answer": "Mark Masons' Hall",
+    "supporting_facts": {
+      "title": [
+        "Mark Masons' Hall, London",
+        "Mark Masons' Hall, London",
+        "Mark Masons' Hall, London",
+        "St James's Palace",
+        "St James's Palace"
+      ],
+      "sent_id": [
+        0,
+        1,
+        2,
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "5ac2ca84554299218029db55",
+    "type": "bridge",
+    "question": "Choi Jun-hong  is best known as a member of a group formed in which year ?",
+    "answer": "2012",
+    "supporting_facts": {
+      "title": [
+        "Zelo",
+        "Zelo",
+        "B.A.P (South Korean band)"
+      ],
+      "sent_id": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5abbdc3f55429931dba145af",
+    "type": "bridge",
+    "question": "The football player for appeared as Gabe Cooper in the series Daniel Boone played college football for what university?",
+    "answer": "The Pennsylvania State University",
+    "supporting_facts": {
+      "title": [
+        "Daniel Boone (1964 TV series)",
+        "Rosey Grier"
+      ],
+      "sent_id": [
+        4,
+        1
+      ]
+    }
+  },
+  {
+    "id": "5a73aeb855429908901be311",
+    "type": "bridge",
+    "question": "Who is a guest in the final two episodes of season eighteen of South Park?",
+    "answer": "PewDiePie",
+    "supporting_facts": {
+      "title": [
+        "HappyHolograms",
+        "Rehash (South Park)"
+      ],
+      "sent_id": [
+        6,
+        6
+      ]
+    }
+  },
+  {
+    "id": "5ae532f85542990ba0bbb20a",
+    "type": "bridge",
+    "question": "Who was the gunman of the hostage crisis which Chris Reason was awarded the Graham Perkin Australian Journalist of the Year Award for his coverage of?",
+    "answer": "Man Haron",
+    "supporting_facts": {
+      "title": [
+        "Chris Reason",
+        "2014 Sydney hostage crisis"
+      ],
+      "sent_id": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a8b84905542997f31a41d5d",
+    "type": "bridge",
+    "question": "On what kind of field did the team led by head coach Joe Harasymiak play?",
+    "answer": "FieldTurf",
+    "supporting_facts": {
+      "title": [
+        "2016 Maine Black Bears football team",
+        "2016 Maine Black Bears football team",
+        "Alfond Stadium (University of Maine)"
+      ],
+      "sent_id": [
+        0,
+        1,
+        7
+      ]
+    }
+  },
+  {
+    "id": "5ae788fa55429952e35ea964",
+    "type": "bridge",
+    "question": "The On Tour Forever album gave Blues Traveler the opportunity to display what musical trademark?",
+    "answer": "extensive use of segues",
+    "supporting_facts": {
+      "title": [
+        "On Tour Forever",
+        "Blues Traveler"
+      ],
+      "sent_id": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "5ab56db7554299494045efc6",
+    "type": "bridge",
+    "question": "Maine State Route 111 connects Alfred to Biddenford but what county is Alfred in?",
+    "answer": "York County",
+    "supporting_facts": {
+      "title": [
+        "Maine State Route 111",
+        "Maine State Route 111",
+        "Alfred, Maine"
+      ],
+      "sent_id": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5ae45b6b55429970de88d943",
+    "type": "bridge",
+    "question": "What Lord of the Rings actor starred alongside Paul Hogan in Flipper?",
+    "answer": "Elijah Wood",
+    "supporting_facts": {
+      "title": [
+        "Flipper (1996 film)",
+        "Elijah Wood"
+      ],
+      "sent_id": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "5ade3e69554299728e26c68d",
+    "type": "bridge",
+    "question": "what country are Mudvayne and Hellyeah both from?",
+    "answer": "American",
+    "supporting_facts": {
+      "title": [
+        "Hellyeah",
+        "Mudvayne"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a81ed345542995ce29dcc85",
+    "type": "bridge",
+    "question": "The Florida Atlantic Owls team represents a school classified by the Carnegie Foundation as what?",
+    "answer": "a research university",
+    "supporting_facts": {
+      "title": [
+        "Florida Atlantic Owls women's basketball",
+        "Florida Atlantic University"
+      ],
+      "sent_id": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "5a8b452655429971feec468e",
+    "type": "bridge",
+    "question": "Which close friend of an American former basketball player was signed for to play for the Timberwolves?",
+    "answer": "signing free agent Chauncey Billups",
+    "supporting_facts": {
+      "title": [
+        "2000\u201301 Minnesota Timberwolves season",
+        "Kevin Garnett"
+      ],
+      "sent_id": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a7c762d55429935c91b51c7",
+    "type": "bridge",
+    "question": "Mike Welch attended high school that serves how many students ?",
+    "answer": "2200 students",
+    "supporting_facts": {
+      "title": [
+        "Mike Welch (baseball)",
+        "Nashua High School South"
+      ],
+      "sent_id": [
+        1,
+        4
+      ]
+    }
+  },
+  {
+    "id": "5a72334755429971e9dc934c",
+    "type": "bridge",
+    "question": "\"Heartbreak Hurricane\" was recorded by which country artist, that also goes by the name Ricky Skaggs?",
+    "answer": "Rickie Lee Skaggs",
+    "supporting_facts": {
+      "title": [
+        "Heartbreak Hurricane",
+        "Ricky Skaggs"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5ae612f3554299546bf83065",
+    "type": "bridge",
+    "question": "Which musician who first became famous in the late 1960s and early 1970s is Inner Secrets  the ninth studio album by",
+    "answer": "Carlos Santana",
+    "supporting_facts": {
+      "title": [
+        "Inner Secrets",
+        "Carlos Santana"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a7d2aa05542995f4f40221f",
+    "type": "bridge",
+    "question": "What mixed martial arts even took place at a closed hotel and casino on the Boardwalk in Atlantic City, owned by Trump Entertainment Resorts?",
+    "answer": "The War of '04",
+    "supporting_facts": {
+      "title": [
+        "UFC 50",
+        "Trump Plaza Hotel and Casino"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5ab322b1554299194fa93570",
+    "type": "bridge",
+    "question": "Which type of character is featured by the P.L. Travers's third book and last novel in the \"Mary Poppins\" series?",
+    "answer": "fictional character",
+    "supporting_facts": {
+      "title": [
+        "Mary Poppins Opens the Door",
+        "Mary Poppins (character)"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5abd36165542993062266bfb",
+    "type": "bridge",
+    "question": "AVN Media Network has as part of their business what convention and trade show that takes place every January in Las Vegas Nevada?",
+    "answer": "AVN Adult Entertainment Expo",
+    "supporting_facts": {
+      "title": [
+        "AVN Media Network",
+        "AVN Media Network",
+        "AVN Adult Entertainment Expo"
+      ],
+      "sent_id": [
+        1,
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5ae1afe9554299234fd042c6",
+    "type": "bridge",
+    "question": "Who was the founder of the network on which the Pakistani drama serial \"Meri Beti\" aired?",
+    "answer": "Abdul Razzak Yaqoob",
+    "supporting_facts": {
+      "title": [
+        "Meri Beti",
+        "ARY Digital"
+      ],
+      "sent_id": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "5a776f8555429972597f1534",
+    "type": "bridge",
+    "question": "Which politician represents a city on the Flathead Indian Reservation?",
+    "answer": "Gregory J. Hertz",
+    "supporting_facts": {
+      "title": [
+        "Greg Hertz",
+        "Greg Hertz",
+        "Polson, Montana",
+        "Polson, Montana"
+      ],
+      "sent_id": [
+        0,
+        1,
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "5a7fa2ad5542994857a76792",
+    "type": "bridge",
+    "question": "What was the book that was centered around a rule that is expressed algebraically, or quantities \"a\" and \"b\" with \"a\" > \"b\" > 0?",
+    "answer": "The Story of Phi, the World's Most Astonishing Number",
+    "supporting_facts": {
+      "title": [
+        "Mario Livio",
+        "Golden ratio"
+      ],
+      "sent_id": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": "5adccf645542990d50227d32",
+    "type": "bridge",
+    "question": "From which city in Oklahoma is the singer of a song that peaked at number 24 on \"Billboard\" magazine's pop chart in December 1953?",
+    "answer": "Oklahoma City",
+    "supporting_facts": {
+      "title": [
+        "Gayla Peevey",
+        "I Want a Hippopotamus for Christmas",
+        "I Want a Hippopotamus for Christmas"
+      ],
+      "sent_id": [
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "5ae74818554299572ea547ad",
+    "type": "bridge",
+    "question": "James Fowle Baldwin helped design a historic railroad that operated in Massachusetts and whose line later operated as part of what?",
+    "answer": "Boston and Maine Railroad's Southern Division",
+    "supporting_facts": {
+      "title": [
+        "James Fowle Baldwin",
+        "Boston and Lowell Railroad",
+        "Boston and Lowell Railroad"
+      ],
+      "sent_id": [
+        0,
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "5a7776b955429967ab10519e",
+    "type": "bridge",
+    "question": "The 2004 romantic drama film based on Shake'spears play of the same name was produced by whom?",
+    "answer": "Julia Verdin",
+    "supporting_facts": {
+      "title": [
+        "Julia Verdin",
+        "Julia Verdin",
+        "The Merchant of Venice (2004 film)"
+      ],
+      "sent_id": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5adbda2755429944faac2385",
+    "type": "bridge",
+    "question": "Which American writer wrote both The Ganymede Takeover (1967) and The Man in the High Castle (1962)?",
+    "answer": "Philip K. Dick",
+    "supporting_facts": {
+      "title": [
+        "The Ganymede Takeover",
+        "The Man in the High Castle"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a90386455429916514e7435",
+    "type": "bridge",
+    "question": "In what town is Suffolk county hamlet that was served by the Suffolk Traction Company?",
+    "answer": "Town of Islip",
+    "supporting_facts": {
+      "title": [
+        "Suffolk Traction Company",
+        "Bayport, New York"
+      ],
+      "sent_id": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a9064c755429916514e74a6",
+    "type": "bridge",
+    "question": "What is the first name of Jack Benny Binion's father?",
+    "answer": "Lester",
+    "supporting_facts": {
+      "title": [
+        "Jack Binion",
+        "Jack Binion",
+        "Benny Binion"
+      ],
+      "sent_id": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5ae6dd745542996d980e7ca0",
+    "type": "bridge",
+    "question": "What novella was the basis of the movie that featured the song \"Wien, du Stadt meiner Tr\u00e4ume\" by Rudolf Sieczy\u0144ski?",
+    "answer": "Traumnovelle",
+    "supporting_facts": {
+      "title": [
+        "Rudolf Sieczy\u0144ski",
+        "Eyes Wide Shut"
+      ],
+      "sent_id": [
+        3,
+        1
+      ]
+    }
+  },
+  {
+    "id": "5a8b8f5b55429949d91db5e1",
+    "type": "bridge",
+    "question": "What form of play does Yameen and Activision have in common?",
+    "answer": "video game",
+    "supporting_facts": {
+      "title": [
+        "Yameen",
+        "Activision"
+      ],
+      "sent_id": [
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a81108855429926c1cdace2",
+    "type": "bridge",
+    "question": "What is the global rank by population of the city that Daewoong Pharmaceutical Co., Ltd is based in?",
+    "answer": "world's 16th largest city",
+    "supporting_facts": {
+      "title": [
+        "Daewoong Pharmaceutical Co., Ltd",
+        "Seoul"
+      ],
+      "sent_id": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "5adc8977554299438c868de2",
+    "type": "bridge",
+    "question": "What does the goddess associated with the goddess frigg  consists of what tales?",
+    "answer": "various deities, beings, and heroes",
+    "supporting_facts": {
+      "title": [
+        "Hl\u00edn",
+        "Norse mythology"
+      ],
+      "sent_id": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "5a7b1e22554299042af8f6e4",
+    "type": "bridge",
+    "question": "What award won by only twelve people has a man who Ted Kooshian has performed with won?",
+    "answer": "EGOT",
+    "supporting_facts": {
+      "title": [
+        "Ted Kooshian",
+        "Marvin Hamlisch",
+        "Marvin Hamlisch"
+      ],
+      "sent_id": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "5a74581555429979e2882912",
+    "type": "bridge",
+    "question": "What Japanese Auto Manufacturer headquarted in Minato, Tokyo, Japan did Nissan aquire controlling interest in?",
+    "answer": "Mitsubishi",
+    "supporting_facts": {
+      "title": [
+        "Mitsubishi Motors",
+        "Renault\u2013Nissan\u2013Mitsubishi Alliance"
+      ],
+      "sent_id": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "5a79ad485542994bb9457036",
+    "type": "bridge",
+    "question": "What competitions does Lai Shiu Wing team compete participate in? ",
+    "answer": "FIFA World Cup",
+    "supporting_facts": {
+      "title": [
+        "Lai Shiu Wing",
+        "Hong Kong national football team"
+      ],
+      "sent_id": [
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5ac264195542992f1f2b38a5",
+    "type": "bridge",
+    "question": "Which song that John Kirby scored  is often the final piece of music played during an evening of revelry?",
+    "answer": "\"Loch Lomond\"",
+    "supporting_facts": {
+      "title": [
+        "John Kirby (musician)",
+        "The Bonnie Banks o' Loch Lomond"
+      ],
+      "sent_id": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "5ac532335542994611c8b41c",
+    "type": "bridge",
+    "question": "Howard Van Doren Shaw was the designer of which 1917 Progressive Era community? ",
+    "answer": "Marktown",
+    "supporting_facts": {
+      "title": [
+        "Howard Van Doren Shaw",
+        "Marktown"
+      ],
+      "sent_id": [
+        3,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a7248665542990c210a40b1",
+    "type": "bridge",
+    "question": "What is the colloquial name of the professional football team in which striker Frederico Chaves Guedos played? ",
+    "answer": "Rooster",
+    "supporting_facts": {
+      "title": [
+        "Fred (footballer)",
+        "Clube Atl\u00e9tico Mineiro"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5abbda84554299642a094b5b",
+    "type": "bridge",
+    "question": "What is the ratio of flow velocity past a boundary to the local speed of sound for a Saab JAS 39 Gripen?",
+    "answer": "2",
+    "supporting_facts": {
+      "title": [
+        "Saab JAS 39 Gripen",
+        "Mach number"
+      ],
+      "sent_id": [
+        3,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5ae798ce55429952e35ea995",
+    "type": "bridge",
+    "question": "The type of language spoken in Cadore is of which family?",
+    "answer": "Romance language",
+    "supporting_facts": {
+      "title": [
+        "Cadore",
+        "Ladin language"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5ae5b255554299546bf82f2c",
+    "type": "bridge",
+    "question": "In which state was both Rex Gene Foods and Foodtown located in?",
+    "answer": "New Jersey",
+    "supporting_facts": {
+      "title": [
+        "Rex Gene Foods",
+        "Foodtown (United States)"
+      ],
+      "sent_id": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "5a77ad2f55429967ab105225",
+    "type": "bridge",
+    "question": "Sony/Philips Digital Interface Format can transmit over what Toshiba optical fiber connector system?",
+    "answer": "TOSLINK (from \"Toshiba Link\") is a standardized optical fiber connector system.",
+    "supporting_facts": {
+      "title": [
+        "S/PDIF",
+        "S/PDIF",
+        "TOSLINK"
+      ],
+      "sent_id": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a7b88a85542995eb53be954",
+    "type": "bridge",
+    "question": "What year did Francesca Caccini's father die?",
+    "answer": "1618",
+    "supporting_facts": {
+      "title": [
+        "Francesca Caccini",
+        "Francesca Caccini",
+        "Giulio Caccini"
+      ],
+      "sent_id": [
+        0,
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a77388e55429966f1a36cb1",
+    "type": "bridge",
+    "question": "Which star on the Mexican telenovela \"Amy, la ni\u00f1a de la mochila azul\" is also a singer, model, fashion designer, and recording artist?",
+    "answer": "Danna Paola",
+    "supporting_facts": {
+      "title": [
+        "Amy, la ni\u00f1a de la mochila azul",
+        "Amy, la ni\u00f1a de la mochila azul",
+        "Danna Paola"
+      ],
+      "sent_id": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a7499eb55429929fddd8470",
+    "type": "bridge",
+    "question": "What game did the team with an 11-1 regular season record play in for the BCS title game?",
+    "answer": "2004 Nokia Sugar Bowl",
+    "supporting_facts": {
+      "title": [
+        "2003 LSU Tigers football team",
+        "2004 Sugar Bowl"
+      ],
+      "sent_id": [
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a835a7b554299123d8c20fc",
+    "type": "comparison",
+    "question": "The publication of which magazine ended first, Right On! or Castle of Frankenstein?",
+    "answer": "Castle of Frankenstein",
+    "supporting_facts": {
+      "title": [
+        "Right On!",
+        "Castle of Frankenstein"
+      ],
+      "sent_id": [
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5ae14def55429901ffe4ae4a",
+    "type": "comparison",
+    "question": "Do both Lee Tamahori and Robert Redford work as a director?",
+    "answer": "yes",
+    "supporting_facts": {
+      "title": [
+        "Lee Tamahori",
+        "Robert Redford"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a78dc4d55429970f5fffdb6",
+    "type": "comparison",
+    "question": "Which band has more members, Muzzle or Primus?",
+    "answer": "Muzzle",
+    "supporting_facts": {
+      "title": [
+        "Muzzle (band)",
+        "Primus (band)"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a888abc5542997e5c09a604",
+    "type": "comparison",
+    "question": "Which was released first, Kolejka or Ghettopoly?",
+    "answer": "Ghettopoly",
+    "supporting_facts": {
+      "title": [
+        "Kolejka (game)",
+        "Ghettopoly"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a7222b155429971e9dc92c4",
+    "type": "comparison",
+    "question": "Which film, The Happiest Millionaire or Mars Needs Moms, was created first?",
+    "answer": "The Happiest Millionaire",
+    "supporting_facts": {
+      "title": [
+        "The Happiest Millionaire",
+        "Mars Needs Moms"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a793f505542994bb9456fd1",
+    "type": "comparison",
+    "question": "Who was born first out of Leopold Lummerstorfer and Laurent Touil-Tartour?",
+    "answer": "Leopold Lummerstorfer",
+    "supporting_facts": {
+      "title": [
+        "Leopold Lummerstorfer",
+        "Laurent Touil-Tartour"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a7c43c65542990527d5547e",
+    "type": "comparison",
+    "question": "Is Mary Pierce or Gustavo Kuerten the older tennis player?",
+    "answer": "Mary Pierce",
+    "supporting_facts": {
+      "title": [
+        "Mary Pierce",
+        "Gustavo Kuerten"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a80a587554299485f598676",
+    "type": "comparison",
+    "question": "Are both American bands The Four Seasons and Local H popular around the Beatles were around?",
+    "answer": "no",
+    "supporting_facts": {
+      "title": [
+        "The Four Seasons (band)",
+        "Local H"
+      ],
+      "sent_id": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a8081975542992097ad2fef",
+    "type": "comparison",
+    "question": "Who directed more films, Leslie Goodwins or Kenneth Webb?",
+    "answer": "Leslie Goodwins",
+    "supporting_facts": {
+      "title": [
+        "Leslie Goodwins",
+        "Leslie Goodwins",
+        "Kenneth Webb"
+      ],
+      "sent_id": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a90ab995542990a98493683",
+    "type": "comparison",
+    "question": "Which genus expands to the Pacific Ocean islands, Osteomeles or Medinilla?",
+    "answer": "Medinilla",
+    "supporting_facts": {
+      "title": [
+        "Osteomeles",
+        "Medinilla"
+      ],
+      "sent_id": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5adc0f8d55429947ff1738ef",
+    "type": "comparison",
+    "question": "Between Parsifal and Saul og David which opera has more acts?",
+    "answer": "Saul og David",
+    "supporting_facts": {
+      "title": [
+        "Parsifal",
+        "Saul og David",
+        "Saul og David"
+      ],
+      "sent_id": [
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "5a7345185542992359bc32cb",
+    "type": "comparison",
+    "question": "Which continent are both magazines, Sayidaty and Closer published?",
+    "answer": "Europe",
+    "supporting_facts": {
+      "title": [
+        "Sayidaty",
+        "Closer (magazine)"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a7e3a3f5542995ed0d166dd",
+    "type": "comparison",
+    "question": "Which singer is younger, Kenny Greene or Billy Idol?",
+    "answer": "Kenny Greene",
+    "supporting_facts": {
+      "title": [
+        "Kenny Greene",
+        "Billy Idol"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5ac3126f5542995ef918c0e8",
+    "type": "comparison",
+    "question": " Is it correct to state that Tetrapanax is an evergreen shrub as opposed to Hippophae which is a genus of sea buckthorns, a deciduous shrub?",
+    "answer": "yes",
+    "supporting_facts": {
+      "title": [
+        "Tetrapanax",
+        "Hippophae"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a734acf5542991f9a20c6ec",
+    "type": "comparison",
+    "question": "Which singer is younger, Shirley Manson or Jim Kerr?",
+    "answer": "Shirley Ann Manson",
+    "supporting_facts": {
+      "title": [
+        "Shirley Manson",
+        "Jim Kerr"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a77a7695542997042120ac4",
+    "type": "comparison",
+    "question": "Which documentary is the oldest, The Private Life of Plants or Marx Reloaded?",
+    "answer": "The Private Life of Plants",
+    "supporting_facts": {
+      "title": [
+        "The Private Life of Plants",
+        "Marx Reloaded"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a78daf855429970f5fffdae",
+    "type": "comparison",
+    "question": "Which game was released first, Icehouse pieces or Kill Doctor Lucky?",
+    "answer": "Icehouse pieces",
+    "supporting_facts": {
+      "title": [
+        "Icehouse pieces",
+        "Icehouse pieces",
+        "Kill Doctor Lucky"
+      ],
+      "sent_id": [
+        0,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "5a8c49655542995e66a47598",
+    "type": "comparison",
+    "question": "Which college was founded first, Williams College or University of Southern California?",
+    "answer": "Williams College",
+    "supporting_facts": {
+      "title": [
+        "Williams College",
+        "Williams College",
+        "University of Southern California"
+      ],
+      "sent_id": [
+        0,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "5ab29624554299545a2cf9b5",
+    "type": "comparison",
+    "question": "Who was most well-known as a radio personality and disc jockey, John Garabedian or Charles A. Agemian?",
+    "answer": "John H. Garabedian",
+    "supporting_facts": {
+      "title": [
+        "John Garabedian",
+        "Charles A. Agemian"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5ac0d1555542997d64295a5d",
+    "type": "comparison",
+    "question": "Which actor and film director is from German Jewish descent, Kurt Gerron or Dell Henderson?",
+    "answer": "Kurt Gerron",
+    "supporting_facts": {
+      "title": [
+        "Dell Henderson",
+        "Kurt Gerron"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5ab285d1554299449642c8dd",
+    "type": "comparison",
+    "question": "Monroe Regional Airport and Deadhorse Airport are both in this country?",
+    "answer": "United States",
+    "supporting_facts": {
+      "title": [
+        "Monroe Regional Airport (Louisiana)",
+        "Deadhorse Airport"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a7b66135542997c3ec97145",
+    "type": "comparison",
+    "question": "Which 2008 American documentary film, Pond Hockey or I.O.U.S.A., delves into fiscal issues?",
+    "answer": "I.O.U.S.A.",
+    "supporting_facts": {
+      "title": [
+        "Pond Hockey (film)",
+        "I.O.U.S.A.",
+        "I.O.U.S.A."
+      ],
+      "sent_id": [
+        0,
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "5aba9e235542994dbf019984",
+    "type": "comparison",
+    "question": "Are both Weberocereus and Conospermum part of the same genus?",
+    "answer": "no",
+    "supporting_facts": {
+      "title": [
+        "Weberocereus",
+        "Weberocereus",
+        "Conospermum"
+      ],
+      "sent_id": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a840e8a5542992ef85e239e",
+    "type": "comparison",
+    "question": "Between two bands, Mastodon and Hole, which one has more members?",
+    "answer": "Mastodon",
+    "supporting_facts": {
+      "title": [
+        "Mastodon (band)",
+        "Mastodon (band)",
+        "Mastodon (band)",
+        "Mastodon (band)",
+        "Hole (band)"
+      ],
+      "sent_id": [
+        0,
+        1,
+        4,
+        6,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5a8c4c5f554299585d9e3651",
+    "type": "comparison",
+    "question": "Luisa Miller is an opera with three acts, whereas Don Quichotte is an opera with how many acts?",
+    "answer": "five",
+    "supporting_facts": {
+      "title": [
+        "Luisa Miller",
+        "Don Quichotte"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  }
+]

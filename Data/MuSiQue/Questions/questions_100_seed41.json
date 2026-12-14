@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "2hop__280451_84616",
+    "type": "2hop",
+    "question": "What did the spouse of Andrea Dotti win a Tony for?",
+    "answer": "for Best Performance by a Leading Actress in a Play in Ondine",
+    "answer_aliases": [
+      "leading role",
+      "lead",
+      "leading actress"
+    ],
+    "supporting_facts": {
+      "title": [
+        "List of awards and honours received by Audrey Hepburn",
+        "Andrea Dotti (psychiatrist)"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "3hop2__101905_30152_20999",
+    "type": "3hop",
+    "question": "How were the people that the Ajuran Empire declared independence from by minting coins expelled from David Htan's country?",
+    "answer": "The dynasty regrouped and defeated the Portuguese",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Ottoman Empire",
+        "Myanmar",
+        "David Htan"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__776377_857193",
+    "type": "2hop",
+    "question": "What is the mouth of watercourse for the body of water where Bartram's Covered Bridge is located?",
+    "answer": "Delaware River",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Crum Creek",
+        "Bartram's Covered Bridge"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "3hop1__131102_39743_24526",
+    "type": "3hop",
+    "question": "What is the average winter daytime temperature in the region containing Richmond, in the state where WUSH operates?",
+    "answer": "upper 40s–lower 50s °F",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "North Carolina",
+        "WUSH",
+        "Richmond, Virginia"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "3hop1__186307_503371_21711",
+    "type": "3hop",
+    "question": "When was the Palau de la Generalitat constructed in the city where Martin from where Jaulin is located died?",
+    "answer": "built in the 15th century",
+    "answer_aliases": [
+      "15th century"
+    ],
+    "supporting_facts": {
+      "title": [
+        "Gothic architecture",
+        "Jaulín",
+        "Martin of Aragon"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__708145_30351",
+    "type": "2hop",
+    "question": "Who did Hayek work for upon being hired by the author of Bureaucracy?",
+    "answer": "the Austrian government",
+    "answer_aliases": [
+      "Austria",
+      "AT",
+      "at",
+      "AUT"
+    ],
+    "supporting_facts": {
+      "title": [
+        "Friedrich Hayek",
+        "Bureaucracy (book)"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "3hop1__691197_15840_36002",
+    "type": "3hop",
+    "question": "What were the Genesis's advantages over the console whose three letter abbreviation stood for the full console name and also featured the game Yoshi?",
+    "answer": "built on 16-bit architectures and offered improved graphics and sound",
+    "answer_aliases": [
+      "16-bit",
+      "16-bit architecture"
+    ],
+    "supporting_facts": {
+      "title": [
+        "Yoshi (video game)",
+        "Super Nintendo Entertainment System",
+        "Nintendo Entertainment System"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "3hop1__159803_89752_75165",
+    "type": "3hop",
+    "question": "What's the population of the largest state in the region of the U.S. where trading practices were once threatened by the Navigation Acts?",
+    "answer": "1,335,907",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "1689 Boston revolt",
+        "Maine",
+        "New England"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__24661_81961",
+    "type": "2hop",
+    "question": "When does the regular season begin for the league the Carolina Hurricanes belong to?",
+    "answer": "October 4, 2017",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "North Carolina",
+        "2017–18 NHL season"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__57209_67668",
+    "type": "2hop",
+    "question": "The actor who plays Barney in \"How I Met Your Mother\" plays what character in Batman Under the Red Hood?",
+    "answer": "Nightwing / Dick Grayson",
+    "answer_aliases": [
+      "Nightwing",
+      "Dick Grayson",
+      "Batman",
+      "Robin"
+    ],
+    "supporting_facts": {
+      "title": [
+        "Neil Patrick Harris",
+        "Batman: Under the Red Hood"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__525242_52835",
+    "type": "2hop",
+    "question": "Who wrote \"Turn Me On\" by performer of \"Happy Pills\"?",
+    "answer": "John D. Loudermilk",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Turn Me On (Mark Dinning song)",
+        "Happy Pills (song)"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__70338_36240",
+    "type": "2hop",
+    "question": "What specific part of the book where the quote \"by the skin of your teeth\" comes from document reference for Mary?",
+    "answer": "Genesis 3:15",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Skin of my teeth",
+        "Immaculate Conception"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__496792_392646",
+    "type": "2hop",
+    "question": "A participant of the Battle of Brechin is an instance of?",
+    "answer": "Scottish clan",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Battle of Brechin",
+        "Clan Gordon"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__731584_700117",
+    "type": "2hop",
+    "question": "In which county is the city to which KKVU is licensed to broadcast?",
+    "answer": "Berrien County",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "KKVU",
+        "Stevensville, Michigan"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__850984_7292",
+    "type": "2hop",
+    "question": "Along with Kenny G and the performer of Off the Beaten Path, what artist was featured on smooth jazz stations?",
+    "answer": "George Benson",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Off the Beaten Path",
+        "Adult contemporary music"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__265989_531490",
+    "type": "2hop",
+    "question": "Who is the mother of the screenwriter of WarGames?",
+    "answer": "Jane Greer",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Lawrence Lasker",
+        "WarGames"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__130984_55721",
+    "type": "2hop",
+    "question": "What place gets the most rain where Sandy High School is?",
+    "answer": "the Coast Range",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Climate of Oregon",
+        "Sandy High School"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__839126_472799",
+    "type": "2hop",
+    "question": "Which competition did the performer of Cadore 33 participated?",
+    "answer": "Eurovision Song Contest 1991",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Spain in the Eurovision Song Contest 1991",
+        "Cadore 33"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__250030_7298",
+    "type": "2hop",
+    "question": "Who started out his career on adult contemporary radio along with the performer of All That Echoes?",
+    "answer": "Michael Bublé",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Adult contemporary music",
+        "All That Echoes"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__5190_64006",
+    "type": "2hop",
+    "question": "By approximately what percentage did the Black Death reduce the population of the region that the Soviet Union feared invasion from?",
+    "answer": "30% to 65%",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Consequences of the Black Death",
+        "Warsaw Pact"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "3hop1__28841_547811_80702",
+    "type": "3hop",
+    "question": "What is the name of the famous bridge in the place of birth of who composed the Concerto in C Major Op 3 6?",
+    "answer": "Rialto Bridge",
+    "answer_aliases": [
+      "Ponte di Rialto"
+    ],
+    "supporting_facts": {
+      "title": [
+        "Mandolin",
+        "Rialto Bridge",
+        "Orlando furioso (Vivaldi, 1714)"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__14121_15463",
+    "type": "2hop",
+    "question": "What company did the company that initiated a successful price war among PC manufacturers in 1994 merge with in 2002?",
+    "answer": "Hewlett Packard",
+    "answer_aliases": [
+      "Hewlett-Packard"
+    ],
+    "supporting_facts": {
+      "title": [
+        "Macintosh",
+        "Dell"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__29873_679424",
+    "type": "2hop",
+    "question": "In which country is the province where Serbian and Croatian languages are both official?",
+    "answer": "SR Serbia",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Attila Juhász",
+        "Serbo-Croatian"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "3hop1__128865_30587_83479",
+    "type": "3hop",
+    "question": "What was Germany's main goal in the battle of the ocean region adjacent to the city where WIOD is licensed?",
+    "answer": "to stem the flow of merchant shipping that enabled Britain to keep fighting",
+    "answer_aliases": [
+      "United Kingdom",
+      "UK"
+    ],
+    "supporting_facts": {
+      "title": [
+        "Miami",
+        "Battle of the Atlantic",
+        "WIOD"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "3hop1__145212_443779_52195",
+    "type": "3hop",
+    "question": "Arie Supriyatna's birth country was one participant in a Commission of Truth and Friendship. Who is the president of the other country that participated?",
+    "answer": "Francisco Guterres",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "East Timor",
+        "Indonesia–Timor Leste Commission of Truth and Friendship",
+        "Arie Supriyatna"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "3hop2__132957_51933_40768",
+    "type": "3hop",
+    "question": "When did the maker of the Acura Legend, the largest auto company in the world, and Nissan open US assembly plants?",
+    "answer": "1981",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Acura Legend",
+        "1973 oil crisis",
+        "Automotive industry"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__161507_77849",
+    "type": "2hop",
+    "question": "Who is the newly elected Chief Justice of the country where Masherbrum is located?",
+    "answer": "Mian Saqib Nisar",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Masherbrum",
+        "Chief Justice of Pakistan"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "3hop2__851134_613770_7713",
+    "type": "3hop",
+    "question": "How long had Pfrang Association's headquarters location been the capitol city of the area where Guangling District is located?",
+    "answer": "about 400 years",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Guangling District",
+        "Pfrang Association",
+        "Nanjing"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__80546_75184",
+    "type": "2hop",
+    "question": "Who played the girlfriend of the actor who played Marlene McFly in Back to the Future?",
+    "answer": "Claudia Wells",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "List of Back to the Future characters",
+        "List of Back to the Future characters"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__326404_120065",
+    "type": "2hop",
+    "question": "When did Charles Frederick II's birthplace fall?",
+    "answer": "1738",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Merseburg",
+        "Charles Frederick II, Duke of Württemberg-Oels"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__130404_59180",
+    "type": "2hop",
+    "question": "What date saw the writing of the song where the devil went down to the state where WDXQ is located?",
+    "answer": "May 21, 1979",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "WDXQ",
+        "The Devil Went Down to Georgia"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__3131_3300",
+    "type": "2hop",
+    "question": "Which season was the runner up of the third season of American Idol on?",
+    "answer": "season three",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "American Idol",
+        "American Idol"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__35137_22899",
+    "type": "2hop",
+    "question": "What age did the writer of The Canon of Medicine learn the entire quran?",
+    "answer": "ten",
+    "answer_aliases": [
+      "Ten"
+    ],
+    "supporting_facts": {
+      "title": [
+        "Avicenna",
+        "Muslim world"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "3hop1__285585_538202_84283",
+    "type": "3hop",
+    "question": "Who is the owner of the record label of the performer of Groovy Little Summer Song?",
+    "answer": "Warner Music Group",
+    "answer_aliases": [
+      "Warner Music"
+    ],
+    "supporting_facts": {
+      "title": [
+        "Groovy Little Summer Song",
+        "Sunset Man",
+        "Warner Records"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "4hop2__71753_158279_70784_79935",
+    "type": "4hop",
+    "question": "When was the region immediately north of the region where Israel is located and the final destination for the export crops created?",
+    "answer": "1930",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Geography of Saudi Arabia",
+        "History of Saudi Arabia",
+        "Israel",
+        "Shiraz"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__31585_61048",
+    "type": "2hop",
+    "question": "Who was the US physicist who directed the project that developed the first atomic bomb at the same place where Feynman worked on Water Boiler?",
+    "answer": "Robert Oppenheimer",
+    "answer_aliases": [
+      "J. Robert Oppenheimer"
+    ],
+    "supporting_facts": {
+      "title": [
+        "Richard Feynman",
+        "Manhattan Project"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__85463_33311",
+    "type": "2hop",
+    "question": "During which span of years was the war where UN troops approached the Yalu River?",
+    "answer": "1950–1953)",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Yalu River",
+        "Modern history"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "4hop3__754156_88460_30152_20999",
+    "type": "4hop",
+    "question": "How were the people from whom new coins were a proclamation of independence by the Somali Muslim Ajuran Empire expelled from the country between Thailand and A Lim's country?",
+    "answer": "The dynasty regrouped and defeated the Portuguese",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Ottoman Empire",
+        "A Lim",
+        "Myanmar",
+        "Geography of Myanmar"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "3hop1__106042_64399_52278",
+    "type": "3hop",
+    "question": "Who controlled the holy land where the brand of Christianity practiced in the country where Vasilopita is lasted up until the 7th century?",
+    "answer": "Roman then Byzantine",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Vasilopita",
+        "History of Jerusalem during the Middle Ages",
+        "Early centers of Christianity"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__85596_807969",
+    "type": "2hop",
+    "question": "What team is the highest goal scorer in the EPL a member of?",
+    "answer": "Egypt national football team",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Ahmed Salah Hosny",
+        "List of top Premier League goal scorers by season"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "3hop1__857_846_7769",
+    "type": "3hop",
+    "question": "How many square miles is the city where the Yongle emperor greeted the person to whom the edict was addressed?",
+    "answer": "2,548 sq mi",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Sino-Tibetan relations during the Ming dynasty",
+        "Sino-Tibetan relations during the Ming dynasty",
+        "Nanjing"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__12039_11957",
+    "type": "2hop",
+    "question": "What geological event caused the foundations of the land beneath the city where most university graduates stay after acquiring a degree?",
+    "answer": "erosion of the Rocky Mountains",
+    "answer_aliases": [
+      "Rocky Mountains"
+    ],
+    "supporting_facts": {
+      "title": [
+        "Houston",
+        "Houston"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "3hop1__458916_651917_47686",
+    "type": "3hop",
+    "question": "Where do greyhound buses leave from in the birthplace of Spirit If...'s performer?",
+    "answer": "Toronto Coach Terminal",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Toronto Coach Terminal",
+        "Spirit If...",
+        "Kevin Drew"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__821368_14251",
+    "type": "2hop",
+    "question": "What line by a cast member of Doing His Bit is believed to have started the archie nickname?",
+    "answer": "\"Archibald, certainly not!\"",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Anti-aircraft warfare",
+        "Doing His Bit"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__256553_617289",
+    "type": "2hop",
+    "question": "Who is the uncle of Liu Bin?",
+    "answer": "Liu Yin",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Consort Dowager Zhao",
+        "Liu Yin (Southern Han)"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__30905_213732",
+    "type": "2hop",
+    "question": "Who is the child of the person who sponsored the resolution to reopen trade with Vietnam, along with Kerry?",
+    "answer": "Meghan McCain",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Dirty Sexy Politics",
+        "John Kerry"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__95970_152907",
+    "type": "2hop",
+    "question": "What city is the star of Sous les pieds des femmes from?",
+    "answer": "La Goulette",
+    "answer_aliases": [
+      "Tunis"
+    ],
+    "supporting_facts": {
+      "title": [
+        "Claudia Cardinale",
+        "Sous les pieds des femmes"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__444265_82341",
+    "type": "2hop",
+    "question": "In what part of Florida is Tom Denney's birthplace located?",
+    "answer": "in Northern Florida",
+    "answer_aliases": [
+      "Northern Florida"
+    ],
+    "supporting_facts": {
+      "title": [
+        "Ocala, Florida",
+        "Tom Denney"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__628752_538661",
+    "type": "2hop",
+    "question": "Where are the headquarters for the publisher of In the Shadow of Greatness?",
+    "answer": "Annapolis",
+    "answer_aliases": [
+      "Annapolis, Maryland"
+    ],
+    "supporting_facts": {
+      "title": [
+        "United States Naval Institute",
+        "In the Shadow of Greatness"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__475808_74481",
+    "type": "2hop",
+    "question": "In The Godfather Part II, who did the producer of Mistress play?",
+    "answer": "Vito Corleone",
+    "answer_aliases": [
+      "Vito Andolini",
+      "Vito Andolini Corleone"
+    ],
+    "supporting_facts": {
+      "title": [
+        "Mistress (1992 film)",
+        "The Godfather Part II"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__130668_126089",
+    "type": "2hop",
+    "question": "Who was in charge of the state where Graft-De Rijp is located?",
+    "answer": "Johan Remkes",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "North Holland",
+        "Graft-De Rijp"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__269766_43945",
+    "type": "2hop",
+    "question": "Common Sense which was written by the author of The Age of Reason was an important work because?",
+    "answer": "crystallized the rebellious demand for independence from Great Britain",
+    "answer_aliases": [
+      "Great Britain"
+    ],
+    "supporting_facts": {
+      "title": [
+        "The Age of Reason",
+        "Thomas Paine"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__9285_42311",
+    "type": "2hop",
+    "question": "What's the largest med school in what was the nobilities commonwealth?",
+    "answer": "Medical University of Warsaw",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Szlachta",
+        "Warsaw"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "3hop1__695430_831637_91775",
+    "type": "3hop",
+    "question": "What does SEAL stand for in the military group that is part of the branch that operates the USS Chillicothe?",
+    "answer": "Sea, Air, and Land",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "List of destroyer classes of the United States Navy",
+        "United States Navy SEALs",
+        "USS Chillicothe (1862)"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__763380_74735",
+    "type": "2hop",
+    "question": "What song did Paul McCartney write for the person who performed Too Late for Goodbyes?",
+    "answer": "``Hey Jude ''",
+    "answer_aliases": [
+      "Hey Jude"
+    ],
+    "supporting_facts": {
+      "title": [
+        "Too Late for Goodbyes",
+        "Hey Jude"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "3hop1__458916_665330_47686",
+    "type": "3hop",
+    "question": "Where do greyhound buses leave from in the city where the performer of Spirit If... was formed?",
+    "answer": "Toronto Coach Terminal",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Kevin Drew",
+        "Toronto Coach Terminal",
+        "Spirit If..."
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__63002_461854",
+    "type": "2hop",
+    "question": "Who is the spouse of the actress who plays Scarlett in Gone With the Wind?",
+    "answer": "Laurence Olivier",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Darlings of the Gods",
+        "Scarlett O'Hara"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__152229_604644",
+    "type": "2hop",
+    "question": "What was the record label of the record label of So Insane?",
+    "answer": "429 Records",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Magic (Smash Mouth album)",
+        "So Insane"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__341305_332933",
+    "type": "2hop",
+    "question": "What is the capital of the county that Pine Springs is located in?",
+    "answer": "Van Horn",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Culberson County-Allamoore Independent School District",
+        "Pine Springs, Texas"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__506099_20057",
+    "type": "2hop",
+    "question": "Who founded the organisation that owns Defective by Design?",
+    "answer": "Richard Stallman",
+    "answer_aliases": [
+      "rms"
+    ],
+    "supporting_facts": {
+      "title": [
+        "Intellectual property",
+        "Defective by Design"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__88372_83837",
+    "type": "2hop",
+    "question": "Who sings home alone tonight with the singer of you can crash my party anytime?",
+    "answer": "Karen Fairchild",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Crash My Party",
+        "Home Alone Tonight"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__271045_68633",
+    "type": "2hop",
+    "question": "Who is the president of the organization Julio Maglione is located?",
+    "answer": "Thomas Bach",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "President of the International Olympic Committee",
+        "Julio Maglione"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__832795_350510",
+    "type": "2hop",
+    "question": "What group was the performer of Be the One a member of?",
+    "answer": "Jackson 5",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Be the One (album)",
+        "Jackie Jackson (album)"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "3hop1__346416_831637_91775",
+    "type": "3hop",
+    "question": "What does seal stand for in the U.S. military branch that operates a list of destroyer classes, and also operates NC?",
+    "answer": "Sea, Air, and Land",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Curtiss NC",
+        "United States Navy SEALs",
+        "List of destroyer classes of the United States Navy"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__524623_82341",
+    "type": "2hop",
+    "question": "Where is Chris Meffert's birth place in the state of Florida?",
+    "answer": "in Northern Florida",
+    "answer_aliases": [
+      "Northern Florida"
+    ],
+    "supporting_facts": {
+      "title": [
+        "Ocala, Florida",
+        "Chris Meffert"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__158247_71142",
+    "type": "2hop",
+    "question": "Who led the muslim forces to retake the proposed embassy destination?",
+    "answer": "Abu Ubaidah",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "United Nations General Assembly resolution ES-10/L.22",
+        "Siege of Jerusalem (636–637)"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__259228_793698",
+    "type": "2hop",
+    "question": "Where is Ulrich Walter's employer headquartered?",
+    "answer": "Cologne",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Philae (spacecraft)",
+        "Ulrich Walter"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "3hop1__358853_339990_54675",
+    "type": "3hop",
+    "question": "What mountain can you see from Portland, in the state that Raven Creek is located in?",
+    "answer": "Tualatin Mountains",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Socialist Party of Oregon (Columbia County, Oregon)",
+        "Portland, Oregon",
+        "Raven Creek"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__153532_45326",
+    "type": "2hop",
+    "question": "How many episodes are in season 5 of the series The Bag or the Bat is part of?",
+    "answer": "12",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "List of Ray Donovan episodes",
+        "The Bag or the Bat"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "4hop2__103790_14670_8987_8974",
+    "type": "4hop",
+    "question": "Ivo Werner is from Country A that invaded Country B because their military branch that Air Defense Artillery is part of was unprepared. Country B was the only communist country to have an embassy where?",
+    "answer": "Alfredo Stroessner's Paraguay",
+    "answer_aliases": [
+      "Alfredo Stroessner"
+    ],
+    "supporting_facts": {
+      "title": [
+        "Ivo Werner",
+        "Josip Broz Tito",
+        "Josip Broz Tito",
+        "United States Army"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__788087_150107",
+    "type": "2hop",
+    "question": "Who published the Communication of the association that Deborah Estrin is a member of?",
+    "answer": "Association for Computing Machinery",
+    "answer_aliases": [
+      "ACM"
+    ],
+    "supporting_facts": {
+      "title": [
+        "Deborah Estrin",
+        "Communications of the ACM"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__159816_37168",
+    "type": "2hop",
+    "question": "According to QS World University Rankings where does the university where Hawass graduated rank?",
+    "answer": "551-600",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Zahi Hawass",
+        "Egypt"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__56270_68396",
+    "type": "2hop",
+    "question": "What percentage of the nation's population lives in the state that includes the 951 area code?",
+    "answer": "more than 12 percent",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Area code 951",
+        "Demographics of California"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__554145_88622",
+    "type": "2hop",
+    "question": "Who is the head of the main subject of NSA in popular culture?",
+    "answer": "ADM Michael S. Rogers",
+    "answer_aliases": [
+      "Michael S. Rogers"
+    ],
+    "supporting_facts": {
+      "title": [
+        "National Security Agency in popular culture",
+        "Director of the National Security Agency"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__576118_25719",
+    "type": "2hop",
+    "question": "At the end of which year did tribes from the area where Linear Pottery culture was found invade the Roman Empire?",
+    "answer": "406",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Rössen culture",
+        "Galicia (Spain)"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "3hop1__813285_774554_64412",
+    "type": "3hop",
+    "question": "When did the place of death of the author of Quadragesimo Anno become its own country?",
+    "answer": "11 February 1929",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Quadragesimo anno",
+        "Vatican City",
+        "Flag of Vatican City"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__142621_225454",
+    "type": "2hop",
+    "question": "What is the record label of the co-writer and recording artist of Permission to Fly?",
+    "answer": "Hollywood Records",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Permission to Fly",
+        "No Ordinary Girl"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "4hop3__131775_29339_508306_70744",
+    "type": "4hop",
+    "question": "Which has more national championships, university of the state having Fort Hill or university of the state whose primary was won by Edwards besides the state having Ted Wright Stadium?",
+    "answer": "University of South Carolina",
+    "answer_aliases": [
+      "USC",
+      "SC"
+    ],
+    "supporting_facts": {
+      "title": [
+        "Fort Hill (Clemson, South Carolina)",
+        "Ted Wright Stadium",
+        "2004 United States presidential election",
+        "Clemson–South Carolina rivalry"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__551235_310309",
+    "type": "2hop",
+    "question": "Who is the child of the creator of A Distinguished Member of the Humane Society?",
+    "answer": "Edwin Landseer Lutyens",
+    "answer_aliases": [
+      "Sir Edwin Landseer Lutyens",
+      "Edwin Lutyens"
+    ],
+    "supporting_facts": {
+      "title": [
+        "A Distinguished Member of the Humane Society",
+        "Edwin Lutyens"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__463353_80420",
+    "type": "2hop",
+    "question": "Who was the first African American student to attend the school that owns Swayze Field?",
+    "answer": "James Howard Meredith",
+    "answer_aliases": [
+      "James Meredith"
+    ],
+    "supporting_facts": {
+      "title": [
+        "James Meredith",
+        "Swayze Field"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "3hop1__152880_131926_13165",
+    "type": "3hop",
+    "question": "What treaty ceded territory to the US extending west to the body of water by the city Astronautalis is from?",
+    "answer": "Treaty of Paris",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Minneapolis",
+        "Astronautalis",
+        "Military history of the United States"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__814856_110882",
+    "type": "2hop",
+    "question": "What is the Smile performer's birthday?",
+    "answer": "1 January 1986",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "James Cottriall",
+        "Smile (James Cottriall song)"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "3hop1__818422_160545_34751",
+    "type": "3hop",
+    "question": "What year did the country where the place of birth of Beatrice Heuser is located form an alliance with Japan?",
+    "answer": "1941",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Bang Bon District",
+        "Beatrice Heuser",
+        "Pacific War"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "4hop1__58323_375563_161848_53331",
+    "type": "4hop",
+    "question": "When was the death penalty abolished in the country near the country where the writer of The Book Thief is a citizen of?",
+    "answer": "1989",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "1952 Winter Olympics",
+        "The Messenger (Zusak novel)",
+        "The Book Thief (film)",
+        "Capital punishment in New Zealand"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__194469_83289",
+    "type": "2hop",
+    "question": "Who is the guy in the One Last Time video by the participant in The Listening Sessions?",
+    "answer": "Matt Bennett",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "The Listening Sessions",
+        "One Last Time (Ariana Grande song)"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__814671_82341",
+    "type": "2hop",
+    "question": "In what region of Florida is WMOP located?",
+    "answer": "in Northern Florida",
+    "answer_aliases": [
+      "Northern Florida"
+    ],
+    "supporting_facts": {
+      "title": [
+        "WMOP",
+        "Ocala, Florida"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__17827_54024",
+    "type": "2hop",
+    "question": "Which king sold part of the Crown Freehold and commissioned a bible translation?",
+    "answer": "King James I of England",
+    "answer_aliases": [
+      "England"
+    ],
+    "supporting_facts": {
+      "title": [
+        "King James Version",
+        "Buckingham Palace"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__82270_177869",
+    "type": "2hop",
+    "question": "Who is the spouse of the first nominated African American presidential candidate?",
+    "answer": "Helen Pitts Douglass",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "African-American candidates for President of the United States",
+        "Helen Pitts Douglass"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "4hop1__88342_75218_128008_46894",
+    "type": "4hop",
+    "question": "Who had the lowest batting average in the league where the team with the most games in the series after which the MLB MVP is awarded played?",
+    "answer": "Bill Bergen",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "New York Yankees",
+        "Batting average",
+        "Major League Baseball Most Valuable Player Award",
+        "World Series"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__857585_14251",
+    "type": "2hop",
+    "question": "What line by the Southern Roses cast member is believed to have started the Archie nickname?",
+    "answer": "\"Archibald, certainly not!\"",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Southern Roses",
+        "Anti-aircraft warfare"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__145082_35034",
+    "type": "2hop",
+    "question": "What was the population density of Tammy Leitner's city of birth in 2009?",
+    "answer": "3,771.9 people per square mile (1,456.4/km2)",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Tammy Leitner",
+        "San Diego"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__491195_265959",
+    "type": "2hop",
+    "question": "Who is the mother of the composer of Jag tror på sommaren?",
+    "answer": "Lena Olin",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Jag tror på sommaren",
+        "Stig Olin"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__669456_108549",
+    "type": "2hop",
+    "question": "Who wrote the show that Jimmy Olsen works for?",
+    "answer": "Alfred Gough",
+    "answer_aliases": [
+      "Miles Millar"
+    ],
+    "supporting_facts": {
+      "title": [
+        "Smallville",
+        "Aaron Ashmore"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__44590_510545",
+    "type": "2hop",
+    "question": "Who is the spouse of the person who voices Jarvis in Iron Man?",
+    "answer": "Jennifer Connelly",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Paul Bettany",
+        "A Beautiful Mind (soundtrack)"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "3hop1__23444_160713_77246",
+    "type": "3hop",
+    "question": "In the Arabic dictionary what is the meaning of the word that also refers to the majority religion in India when the country containing the Neolithic graveyards was created?",
+    "answer": "the country of India",
+    "answer_aliases": [
+      "IND",
+      "IN",
+      "India",
+      "in",
+      "Republic of India",
+      "Hindustan"
+    ],
+    "supporting_facts": {
+      "title": [
+        "Hindus",
+        "History of science",
+        "Partition of India"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__335899_124498",
+    "type": "2hop",
+    "question": "Who is the father of the performer of Qui de noux deux?",
+    "answer": "Louis Chedid",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Matthieu Chedid",
+        "Qui de nous deux"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__96411_47902",
+    "type": "2hop",
+    "question": "Who plays the main character of The Bourne Deception?",
+    "answer": "Matt Damon",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "The Bourne Deception",
+        "The Bourne Legacy (film)"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__731228_609866",
+    "type": "2hop",
+    "question": "What district is the headquarter of Julia's House located?",
+    "answer": "East Dorset",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Julia's House",
+        "Corfe Mullen"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__671664_646310",
+    "type": "2hop",
+    "question": "What city is in the county where the Red Cross is located?",
+    "answer": "Albemarle",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Stanly County Schools",
+        "Red Cross, North Carolina"
+      ],
+      "sent_id": []
+    }
+  },
+  {
+    "id": "2hop__263638_69048",
+    "type": "2hop",
+    "question": "Who is the Chief Judge of the Tebesa Nemine's birthplace?",
+    "answer": "Honorable Justice Abiodun Smith",
+    "answer_aliases": [],
+    "supporting_facts": {
+      "title": [
+        "Rosaline Bozimo",
+        "Tebesa Nemine"
+      ],
+      "sent_id": []
+    }
+  }
+]

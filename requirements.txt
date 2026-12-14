@@ -1,0 +1,62 @@
+# requirements.txt — REGLAR
+# Generated from `pip freeze` against the project .venv + manual import scan.
+# Install: pip install -r requirements.txt
+# Pin torch to the CPU-only variant if you don't have a GPU:
+#   pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+
+# ── Core runtime ──────────────────────────────────────────────────────────────
+pandas==2.2.3
+numpy==1.26.4
+networkx==3.4.2
+tqdm==4.67.0
+termcolor==2.5.0
+python-dotenv==1.0.1
+regex==2024.11.6
+tiktoken==0.9.0
+requests==2.32.3
+urllib3==2.4.0
+ijson==3.3.0
+pyperclip==1.11.0
+
+# ── PyTorch (no version pinned — install the one matching your CUDA / CPU) ──
+torch>=2.0.0
+tokenizers>=0.19
+transformers>=4.40
+sentence-transformers>=3.0
+
+# ── Vector store ─────────────────────────────────────────────────────────────
+chromadb==0.4.15
+
+# ── LLM providers ────────────────────────────────────────────────────────────
+openai==1.63.0
+huggingface-hub==0.25.2
+google-generativeai==0.8.5
+# NOTE: The code imports `google.genai` which is `google-generativeai`.
+# If you use the `google-genai` package (newer SDK), it replaces this.
+
+# ── LangChain (used by LabelRAG for embedding / text-splitter utilities) ─────
+langchain==0.3.18
+langchain-community==0.3.17
+langchain-huggingface==0.1.2
+langchain-openai==0.3.6
+
+# ── NLP utils ────────────────────────────────────────────────────────────────
+spacy==3.7.2
+datasets==3.6.0
+
+# ── Benchmarks (BM25/BM25+Rerank/Dense/Hybrid baselines) ─────────────────────
+# Both were missing from this file even though Benchmarks/func.py and
+# Benchmarks/{DenseRAG,HybridRAG}/__init__.py import them unconditionally —
+# a pre-existing gap, found in Phase 2.5 when actually running these scripts
+# for dev-set k selection.
+rank_bm25==0.2.2
+faiss-cpu==1.15.0
+
+# ── Evaluation ───────────────────────────────────────────────────────────────
+deepeval==2.3.7
+tenacity==8.4.2
+
+# ── Charts (optional — only needed to regenerate plots) ──────────────────────
+# matplotlib>=3.8
+# seaborn>=0.13
+# scipy>=1.11

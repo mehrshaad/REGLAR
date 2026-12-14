@@ -1,0 +1,10 @@
+{
+  "2WikiMultihopQA": {
+    "BM25": 10,
+    "BM25_Rerank": 20
+  },
+  "MuSiQue": {
+    "BM25": 30,
+    "BM25_Rerank": 10
+  }
+}

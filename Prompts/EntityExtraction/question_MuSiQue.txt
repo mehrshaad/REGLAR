@@ -1,0 +1,55 @@
+Extract the entities that the question requires information about in order to answer it.
+MuSiQue questions are multi-hop and compositional: many of the entities a question
+*refers to* are bridge entities that must be discovered later from retrieved context
+(e.g. "the director of X", "the writer of Y", "the agency Z criticized",
+"the company that produced W"). At this step you must extract ONLY the proper
+named entities that are explicitly named in the question — these are the anchors
+the retriever starts from. Do not invent or guess bridge entities; the next stage
+will find them.
+Entities may include people, locations, organizations, works (films, books,
+albums, songs, TV shows), events, cities, countries, or any other proper named
+entities.
+Do not extract role / relation phrases (e.g., "the writer of", "the director of",
+"the agency", "the publisher", "the headquarters of"), generic categories,
+adjectives, or descriptive phrases.
+If the question contains no proper named entities, do NOT return an empty list — instead return the most distinctive descriptive noun phrases from the question (stripped of leading articles and relation words), so the retriever still has something to anchor on.
+Return them as a list. No explanations.
+
+---
+
+Examples
+
+Q: What year did the writer of Crazy Little Thing Called Love die?
+Entities:
+
+[Crazy Little Thing Called Love]
+
+---
+
+Q: What is the main tool against organized crime used by the agency Dr. T.R.M. Howard criticized?
+Entities:
+
+[Dr. T.R.M. Howard]
+
+---
+
+Q: Are director of film Move (1970 Film) and director of film Méditerranée (1963 Film) from the same country?
+Entities:
+
+[Move (1970 film), Méditerranée (1963 film)]
+
+---
+
+Q: In what year did the city where Lou Rawls was born host its first World's Fair?
+Entities:
+
+[Lou Rawls]
+
+---
+
+Q: When did the company that produced the first iPhone open its first retail store outside the United States?
+Entities:
+
+[iPhone, United States]
+
+---

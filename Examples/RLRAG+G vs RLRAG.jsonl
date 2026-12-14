@@ -1,0 +1,912 @@
+[
+  {
+      "question": "Are both director of film Manchiki Maro Peru and director of film Irumbu Pookkal from the same country?",
+      "answer": "yes",
+      "type": "bridge_comparison",
+      "results": {
+        "RAG": {
+          "result": "Unknown",
+          "correct": false,
+          "details": {
+            "id": 44,
+            "type": "bridge_comparison",
+            "question": "Are both director of film Manchiki Maro Peru and director of film Irumbu Pookkal from the same country?",
+            "answer": "yes",
+            "result": "Unknown",
+            "mode": "rag",
+            "llm_model": "openai/gpt-oss-120b:groq",
+            "entities": [],
+            "retrieval_context": {
+              "answer": "Unknown",
+              "source_documents": [
+                {
+                  "chunk_id": "doc_825305_chunk_0",
+                  "title": "luis puenzo",
+                  "similarity_score": 0.1214854717,
+                  "content": "Luis Adalberto Puenzo (born 19 February 1946) is an Argentine film director, producer and screenplay writer. He works mainly in the cinema of Argentina, but has also worked in the United States."
+                },
+                {
+                  "chunk_id": "doc_5818039_chunk_0",
+                  "title": "juan carlos maneglia",
+                  "similarity_score": 0.1196274161,
+                  "content": "Juan Carlos Maneglia is a Paraguayan film maker."
+                },
+                {
+                  "chunk_id": "doc_2955989_chunk_0",
+                  "title": "morihei magatani",
+                  "similarity_score": 0.107462883,
+                  "content": ", was a Japanese film director."
+                },
+                {
+                  "chunk_id": "doc_531620_chunk_0",
+                  "title": "manuel p\u00e9rez (director)",
+                  "similarity_score": 0.0826915503,
+                  "content": "Manuel P\u00e9rez( born 19 November 1939) is a Cuban film director and screenwriter. He has directed seven films since 1961. His 1973 film\" The Man from Maisinicu\" was entered into the 8th Moscow International Film Festival where it won a Special Mention. His 1977 film\" R\u00edo Negro\" was entered into the 10th Moscow International Film Festival where it won the Special Prize."
+                },
+                {
+                  "chunk_id": "doc_3246140_chunk_0",
+                  "title": "paulo thiago (director)",
+                  "similarity_score": 0.0689715147,
+                  "content": "Paulo Thiago (born 8 October 1945) is a Brazilian film director, screenwriter and producer. He has directed 13 films since 1970. His 1974 film  was entered into the 24th Berlin International Film Festival."
+                },
+                {
+                  "chunk_id": "doc_4681342_chunk_0",
+                  "title": "carlos gallardo (actor)",
+                  "similarity_score": 0.0629671812,
+                  "content": "Carlos Gallardo is a Mexican actor, producer, occasional screenwriter and director. Gallardo frequently collaborates with his friend, director Robert Rodriguez."
+                },
+                {
+                  "chunk_id": "doc_1610696_chunk_0",
+                  "title": "jyoti swaroop",
+                  "similarity_score": 0.0613991618,
+                  "content": "Jyoti Swaroop was an Indian film director, screenwriter and producer, who was one of the leading film directors in Hindi cinema of the 1960s and early 70s. His most well known films as a director include Parwana( 1971) and Padosan( 1968)."
+                },
+                {
+                  "chunk_id": "doc_2867699_chunk_0",
+                  "title": "jorge gaggero",
+                  "similarity_score": 0.060963273,
+                  "content": "Jorge Gaggero is an Argentinian film director, and screenwriter. He works in the cinema of Argentina."
+                },
+                {
+                  "chunk_id": "doc_4104462_chunk_0",
+                  "title": "salvador toscano",
+                  "similarity_score": 0.0569512844,
+                  "content": "Salvador Toscano Barrag\u00e1n( 22 March 187214 April 1947), also known as Salvador Toscano, was a director, producer and distributor of early Mexican cinema films. He was Mexico's first filmmaker."
+                }
+              ],
+              "context_used": "=== Documents related to 'similarity_search' ===\n\n[Document 1 - Title: luis puenzo]\nContent: Luis Adalberto Puenzo (born 19 February 1946) is an Argentine film director, producer and screenplay writer. He works mainly in the cinema of Argentina, but has also worked in the United States.\n\n\n[Document 2 - Title: juan carlos maneglia]\nContent: Juan Carlos Maneglia is a Paraguayan film maker.\n\n\n[Document 3 - Title: morihei magatani]\nContent: , was a Japanese film director.\n\n\n[Document 4 - Title: manuel p\u00e9rez (director)]\nContent: Manuel P\u00e9rez( born 19 November 1939) is a Cuban film director and screenwriter. He has directed seven films since 1961. His 1973 film\" The Man from Maisinicu\" was entered into the 8th Moscow International Film Festival where it won a Special Mention. His 1977 film\" R\u00edo Negro\" was entered into the 10th Moscow International Film Festival where it won the Special Prize.\n\n\n[Document 5 - Title: paulo thiago (director)]\nContent: Paulo Thiago (born 8 October 1945) is a Brazilian film director, screenwriter and producer. He has directed 13 films since 1970. His 1974 film  was entered into the 24th Berlin International Film Festival.",
+              "total_chunks_retrieved": 9,
+              "k": 9
+            }
+          }
+        },
+        "LRAG": {
+          "result": "Unknown",
+          "correct": false,
+          "details": {
+            "id": 9,
+            "type": "bridge_comparison",
+            "question": "Are both director of film Manchiki Maro Peru and director of film Irumbu Pookkal from the same country?",
+            "answer": "yes",
+            "entities": ["Manchiki Maro Peru", "Irumbu Pookkal"],
+            "result": "Unknown",
+            "retrieval_context": {
+              "answer": "Unknown",
+              "source_documents": [
+                {
+                  "entity": "Manchiki Maro Peru",
+                  "chunk_id": "doc_1694192_chunk_0",
+                  "title": "manchiki maro peru",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Manchiki Maro Peru( English: Another Name for Goodness) is a 1976 Telugu Action drama film, produced by M. Manohar under the Sree Ramakrishna Films banner and directed by C. S. Rao. It stars N. T. Rama Rao, Krishnam Raju, Padmapriya in the lead roles and music composed by S. Rajeswara Rao."
+                },
+                {
+                  "entity": "Irumbu Pookkal",
+                  "chunk_id": "doc_531969_chunk_0",
+                  "title": "irumbu pookkal",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Irumbu Pookkal is a 1991 Tamil crime film directed by G. M. Kumar. The film features Karthik and Pallavi in lead roles. The film, produced by R. Pushpa, had musical score by Ilaiyaraaja and M. S. Viswanathan and was released on 16 February 1991."
+                },
+                {
+                  "entity": "retrieved_by_similarity",
+                  "chunk_id": "doc_2955989_chunk_0",
+                  "title": "morihei magatani",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": ", was a Japanese film director."
+                },
+                {
+                  "entity": "retrieved_by_similarity",
+                  "chunk_id": "doc_1610696_chunk_0",
+                  "title": "jyoti swaroop",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Jyoti Swaroop was an Indian film director, screenwriter and producer, who was one of the leading film directors in Hindi cinema of the 1960s and early 70s. His most well known films as a director include Parwana( 1971) and Padosan( 1968)."
+                },
+                {
+                  "entity": "retrieved_by_similarity",
+                  "chunk_id": "doc_3139619_chunk_0",
+                  "title": "hisami kuroiwa",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Hisami Kuroiwa is a Japanese-American film producer."
+                }
+              ],
+              "context_used": "=== Documents related to 'Manchiki Maro Peru' ===\n\n[Document 1 - Title: manchiki maro peru]\nContent: Manchiki Maro Peru( English: Another Name for Goodness) is a 1976 Telugu Action drama film, produced by M. Manohar under the Sree Ramakrishna Films banner and directed by C. S. Rao. It stars N. T. Rama Rao, Krishnam Raju, Padmapriya in the lead roles and music composed by S. Rajeswara Rao.\n\n\n=== Documents related to 'Irumbu Pookkal' ===\n\n[Document 1 - Title: irumbu pookkal]\nContent: Irumbu Pookkal is a 1991 Tamil crime film directed by G. M. Kumar. The film features Karthik and Pallavi in lead roles. The film, produced by R. Pushpa, had musical score by Ilaiyaraaja and M. S. Viswanathan and was released on 16 February 1991.\n\n\n=== Documents related to 'retrieved_by_similarity' ===\n\n[Document 1 - Title: morihei magatani]\nContent: , was a Japanese film director.\n\n\n[Document 2 - Title: jyoti swaroop]\nContent: Jyoti Swaroop was an Indian film director, screenwriter and producer, who was one of the leading film directors in Hindi cinema of the 1960s and early 70s. His most well known films as a director include Parwana( 1971) and Padosan( 1968).\n\n\n[Document 3 - Title: hisami kuroiwa]\nContent: Hisami Kuroiwa is a Japanese-American film producer.",
+              "entities_found": [
+                "Manchiki Maro Peru",
+                "Irumbu Pookkal",
+                "retrieved_by_similarity"
+              ],
+              "total_chunks_retrieved": 5
+            },
+            "llm_model": "openai/gpt-oss-120b:groq"
+          }
+        },
+        "LRAG+G": {
+          "result": "Unknown",
+          "correct": false,
+          "details": {
+            "id": 9,
+            "type": "bridge_comparison",
+            "question": "Are both director of film Manchiki Maro Peru and director of film Irumbu Pookkal from the same country?",
+            "answer": "yes",
+            "entities": [
+              "Manchiki Maro Peru",
+              "English_language",
+              "Anari (1993 film)",
+              "Tamil_language",
+              "Irumbu Pookkal"
+            ],
+            "result": "Unknown",
+            "retrieval_context": {
+              "answer": "Unknown",
+              "source_documents": [
+                {
+                  "entity": "Manchiki Maro Peru",
+                  "chunk_id": "doc_1694192_chunk_0",
+                  "title": "manchiki maro peru",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Manchiki Maro Peru( English: Another Name for Goodness) is a 1976 Telugu Action drama film, produced by M. Manohar under the Sree Ramakrishna Films banner and directed by C. S. Rao. It stars N. T. Ram..."
+                },
+                {
+                  "entity": "English_language",
+                  "chunk_id": "doc_4981828_chunk_0",
+                  "title": "english language",
+                  "chunk_index": 0,
+                  "total_chunks": 6,
+                  "content": "English is a West Germanic language that was first spoken in early medieval England and eventually became a global \"lingua franca\". It is named after the Angles, one of the Germanic tribes that migrat..."
+                },
+                {
+                  "entity": "English_language",
+                  "chunk_id": "doc_4981828_chunk_1",
+                  "title": "english language",
+                  "chunk_index": 1,
+                  "total_chunks": 6,
+                  "content": "The earliest forms of English, a group of West Germanic (Ingvaeonic) dialects brought to Great Britain by Anglo-Saxon settlers in the 5th century, are collectively called Old English. Middle English b..."
+                },
+                {
+                  "entity": "English_language",
+                  "chunk_id": "doc_4981828_chunk_2",
+                  "title": "english language",
+                  "chunk_index": 2,
+                  "total_chunks": 6,
+                  "content": "British Empire and the United States. Through all types of printed and electronic media of these countries, English has become the leading language of international discourse and the \"lingua franca\" i..."
+                },
+                {
+                  "entity": "English_language",
+                  "chunk_id": "doc_4981828_chunk_3",
+                  "title": "english language",
+                  "chunk_index": 3,
+                  "total_chunks": 6,
+                  "content": "native speakers. It is estimated that there are over 2 billion speakers of English. English is the majority native language in the United States, the United Kingdom, Canada, Australia, New Zealand and..."
+                },
+                {
+                  "entity": "English_language",
+                  "chunk_id": "doc_4981828_chunk_4",
+                  "title": "english language",
+                  "chunk_index": 4,
+                  "total_chunks": 6,
+                  "content": "English speakers are called \"Anglophones\". Modern English grammar is the result of a gradual change from a typical Indo-European dependent marking pattern, with a rich inflectional morphology and rela..."
+                },
+                {
+                  "entity": "English_language",
+                  "chunk_id": "doc_4981828_chunk_5",
+                  "title": "english language",
+                  "chunk_index": 5,
+                  "total_chunks": 6,
+                  "content": "often be understood by speakers of different dialects, but in extreme cases can lead to confusion or even mutual unintelligibility between English speakers."
+                },
+                {
+                  "entity": "Anari (1993 film)",
+                  "chunk_id": "doc_88308_chunk_0",
+                  "title": "anari (1993 film)",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Anari( English: \u201c Naive man \u201d) is a 1993 Hindi film, produced by D. Rama Naidu under the Suresh Productions banner and directed by K. Murali Mohana Rao. The film stars Venkatesh( in his Hindi film deb..."
+                },
+                {
+                  "entity": "Tamil_language",
+                  "chunk_id": "doc_4247937_chunk_0",
+                  "title": "tamil language",
+                  "chunk_index": 0,
+                  "total_chunks": 4,
+                  "content": "Tamil (; \"\" , ) is a Dravidian language predominantly spoken by the Tamil people of India and Sri Lanka, and by the Tamil diaspora, Sri Lankan Moors, Chindians, and Douglas. Tamil is an official langu..."
+                },
+                {
+                  "entity": "Tamil_language",
+                  "chunk_id": "doc_4247937_chunk_1",
+                  "title": "tamil language",
+                  "chunk_index": 1,
+                  "total_chunks": 4,
+                  "content": "Union Territory of the Andaman and Nicobar Islands. It is one of the 22 scheduled languages of India. Tamil is one of the longest-surviving classical languages in the world. A. K. Ramanujan described ..."
+                },
+                {
+                  "entity": "Tamil_language",
+                  "chunk_id": "doc_4247937_chunk_2",
+                  "title": "tamil language",
+                  "chunk_index": 2,
+                  "total_chunks": 4,
+                  "content": "the oldest extant literature among Dravidian languages. The earliest epigraphic records found on rock edicts and 'hero stones' date from around the 3rd century BC. More than 55% of the epigraphical in..."
+                },
+                {
+                  "entity": "Tamil_language",
+                  "chunk_id": "doc_4247937_chunk_3",
+                  "title": "tamil language",
+                  "chunk_index": 3,
+                  "total_chunks": 4,
+                  "content": "script named \"Thambiran Vanakkam\", thus making Tamil the first Indian language to be printed and published. The \"Tamil Lexicon,\" published by the University of Madras, was one of the earliest dictiona..."
+                },
+                {
+                  "entity": "Irumbu Pookkal",
+                  "chunk_id": "doc_531969_chunk_0",
+                  "title": "irumbu pookkal",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Irumbu Pookkal is a 1991 Tamil crime film directed by G. M. Kumar. The film features Karthik and Pallavi in lead roles. The film, produced by R. Pushpa, had musical score by Ilaiyaraaja and M. S. Visw..."
+                }
+              ],
+              "context_used": "=== Documents related to 'Manchiki Maro Peru' ===\n\n[Document 1 - Title: manchiki maro peru]\nContent: Manchiki Maro Peru( English: Another Name for Goodness) is a 1976 Telugu Action drama film, produced by M. Manohar under the Sree Ramakrishna Films banner and directed by C. S. Rao. It stars N. T. Rama Rao, Krishnam Raju, Padmapriya in the lead roles and music composed by S. Rajeswara Rao.\n\n\n=== Documents related to 'English_language' ===\n\n[Document 1 - Title: english language]\nContent: English is a West Germanic language that was first spoken in early medieval England and eventually became a global \"lingua franca\". It is named after the Angles, one of the Germanic tribes that migrated to the area of Great Britain that later took their name, as England. Both names derive from Anglia, a peninsula in the Baltic Sea. The language is closely related to Frisian and Low Saxon, and its vocabulary has been significantly influenced by other Germanic languages, particularly Norse (a Nort...\n\n\n[Document 2 - Title: english language]\nContent: The earliest forms of English, a group of West Germanic (Ingvaeonic) dialects brought to Great Britain by Anglo-Saxon settlers in the 5th century, are collectively called Old English. Middle English began in the late 11th century with the Norman conquest of England; this was a period in which the language was influenced by French. Early Modern English began in the late 15th century with the introduction of the printing press to London, the printing of the King James Bible and the start of the Gr...\n\n\n[Document 3 - Title: english language]\nContent: British Empire and the United States. Through all types of printed and electronic media of these countries, English has become the leading language of international discourse and the \"lingua franca\" in many regions and professional contexts such as science, navigation and law. English is the largest language by number of speakers, and the third most-spoken native language in the world, after Standard Chinese and Spanish. It is the most widely learned second language and is either the official la...\n\n\n[Document 4 - Title: english language]\nContent: native speakers. It is estimated that there are over 2 billion speakers of English. English is the majority native language in the United States, the United Kingdom, Canada, Australia, New Zealand and the Republic of Ireland, and it is widely spoken in some areas of the Caribbean, Africa and South Asia. It is a co-official language of the United Nations, the European Union and many other world and regional international organisations. It is the most widely spoken Germanic language, accounting fo...\n\n\n[Document 5 - Title: english language]\nContent: English speakers are called \"Anglophones\". Modern English grammar is the result of a gradual change from a typical Indo-European dependent marking pattern, with a rich inflectional morphology and relatively free word order, to a mostly analytic pattern with little inflection, a fairly fixed SVO word order and a complex syntax. Modern English relies more on auxiliary verbs and word order for the expression of complex tenses, aspect and mood, as well as passive constructions, interrogatives and so...\n\n\n=== Documents related to 'Anari (1993 film)' ===\n\n[Document 1 - Title: anari (1993 film)]\nContent: Anari( English: \u201c Naive man \u201d) is a 1993 Hindi film, produced by D. Rama Naidu under the Suresh Productions banner and directed by K. Murali Mohana Rao. The film stars Venkatesh( in his Hindi film debut) alongside Karishma Kapoor in leading roles. The film is a remake of the 1992 Telugu film\" Chanti\" which starred Venkatesh alongside Meena in leading roles. Venkatesh was the only actor to reprise his role from the Telugu version. The Telugu film was itself a remake of the 1991 Tamil film\" Chinna...\n\n\n=== Documents related to 'Tamil_language' ===\n\n[Document 1 - Title: tamil language]\nContent: Tamil (; \"\" , ) is a Dravidian language predominantly spoken by the Tamil people of India and Sri Lanka, and by the Tamil diaspora, Sri Lankan Moors, Chindians, and Douglas. Tamil is an official language in three countries: India, Sri Lanka and Singapore. In India, it is the official language of the Indian state of Tamil Nadu and the Union Territory of Puducherry. Furthermore, Tamil is used as one of the languages of education in Malaysia, along with English, Malay and Mandarin. Tamil is spoken ...\n\n\n[Document 2 - Title: tamil language]\nContent: Union Territory of the Andaman and Nicobar Islands. It is one of the 22 scheduled languages of India. Tamil is one of the longest-surviving classical languages in the world. A. K. Ramanujan described it as \"the only language of contemporary India which is recognizably continuous with a classical past.\" The variety and quality of classical Tamil literature has led to it being described as \"one of the great classical traditions and literatures of the world\". A recorded Tamil literature has been do...\n\n\n[Document 3 - Title: tamil language]\nContent: the oldest extant literature among Dravidian languages. The earliest epigraphic records found on rock edicts and 'hero stones' date from around the 3rd century BC. More than 55% of the epigraphical inscriptions (about 55,000) found by the Archaeological Survey of India are in the Tamil language. Tamil language inscriptions written in Brahmi script have been discovered in Sri Lanka and on trade goods in Thailand and Egypt. The two earliest manuscripts from India, acknowledged and registered by th...\n\n\n[Document 4 - Title: tamil language]\nContent: script named \"Thambiran Vanakkam\", thus making Tamil the first Indian language to be printed and published. The \"Tamil Lexicon,\" published by the University of Madras, was one of the earliest dictionaries published in the Indian languages. According to a 2001 survey, there were 1,863 newspapers published in Tamil, of which 353 were dailies.\n\n\n=== Documents related to 'Irumbu Pookkal' ===\n\n[Document 1 - Title: irumbu pookkal]\nContent: Irumbu Pookkal is a 1991 Tamil crime film directed by G. M. Kumar. The film features Karthik and Pallavi in lead roles. The film, produced by R. Pushpa, had musical score by Ilaiyaraaja and M. S. Viswanathan and was released on 16 February 1991.",
+              "entities_found": [
+                "Manchiki Maro Peru",
+                "English_language",
+                "Anari (1993 film)",
+                "Tamil_language",
+                "Irumbu Pookkal"
+              ],
+              "total_chunks_retrieved": 13
+            },
+            "llm_model": "openai/gpt-oss-120b:groq"
+          }
+        },
+        "RLRAG": {
+          "result": "Unknown",
+          "correct": false,
+          "details": {
+            "id": 9,
+            "type": "bridge_comparison",
+            "question": "Are both director of film Manchiki Maro Peru and director of film Irumbu Pookkal from the same country?",
+            "answer": "yes",
+            "result": "Unknown",
+            "mode": "recursive_labeled_rag",
+            "llm_model": "openai/gpt-oss-120b:groq",
+            "entities": ["Manchiki Maro Peru", "Irumbu Pookkal"],
+            "retrieval_context": {
+              "answer": "Unknown",
+              "entities_found": [
+                "Manchiki Maro Peru",
+                "Irumbu Pookkal",
+                "similarity_search"
+              ],
+              "total_chunks_retrieved": 5,
+              "source_documents": [
+                {
+                  "entity": "Manchiki Maro Peru",
+                  "chunk_id": "doc_1694192_chunk_0",
+                  "title": "manchiki maro peru",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Manchiki Maro Peru( English: Another Name for Goodness) is a 1976 Telugu Action drama film, produced by M. Manohar under the Sree Ramakrishna Films banner and directed by C. S. Rao. It stars N. T. Rama Rao, Krishnam Raju, Padmapriya in the lead roles and music composed by S. Rajeswara Rao."
+                },
+                {
+                  "entity": "Irumbu Pookkal",
+                  "chunk_id": "doc_531969_chunk_0",
+                  "title": "irumbu pookkal",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Irumbu Pookkal is a 1991 Tamil crime film directed by G. M. Kumar. The film features Karthik and Pallavi in lead roles. The film, produced by R. Pushpa, had musical score by Ilaiyaraaja and M. S. Viswanathan and was released on 16 February 1991."
+                },
+                {
+                  "entity": "similarity_search",
+                  "chunk_id": "doc_2955989_chunk_0",
+                  "title": "morihei magatani",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": ", was a Japanese film director."
+                },
+                {
+                  "entity": "similarity_search",
+                  "chunk_id": "doc_1610696_chunk_0",
+                  "title": "jyoti swaroop",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Jyoti Swaroop was an Indian film director, screenwriter and producer, who was one of the leading film directors in Hindi cinema of the 1960s and early 70s. His most well known films as a director include Parwana( 1971) and Padosan( 1968)."
+                },
+                {
+                  "entity": "similarity_search",
+                  "chunk_id": "doc_3139619_chunk_0",
+                  "title": "hisami kuroiwa",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Hisami Kuroiwa is a Japanese-American film producer."
+                }
+              ],
+              "context_used": "=== Documents related to 'Manchiki Maro Peru' ===\n\n[Document 1 - Title: manchiki maro peru]\nContent: Manchiki Maro Peru( English: Another Name for Goodness) is a 1976 Telugu Action drama film, produced by M. Manohar under the Sree Ramakrishna Films banner and directed by C. S. Rao. It stars N. T. Rama Rao, Krishnam Raju, Padmapriya in the lead roles and music composed by S. Rajeswara Rao.\n\n\n=== Documents related to 'Irumbu Pookkal' ===\n\n[Document 1 - Title: irumbu pookkal]\nContent: Irumbu Pookkal is a 1991 Tamil crime film directed by G. M. Kumar. The film features Karthik and Pallavi in lead roles. The film, produced by R. Pushpa, had musical score by Ilaiyaraaja and M. S. Viswanathan and was released on 16 February 1991.\n\n\n=== Documents related to 'similarity_search' ===\n\n[Document 1 - Title: morihei magatani]\nContent: , was a Japanese film director.\n\n\n[Document 2 - Title: jyoti swaroop]\nContent: Jyoti Swaroop was an Indian film director, screenwriter and producer, who was one of the leading film directors in Hindi cinema of the 1960s and early 70s. His most well known films as a director include Parwana( 1971) and Padosan( 1968).\n\n\n[Document 3 - Title: hisami kuroiwa]\nContent: Hisami Kuroiwa is a Japanese-American film producer."
+            }
+          }
+        },
+        "RLRAG+G": {
+          "result": "Yes",
+          "correct": false,
+          "details": {
+            "id": 9,
+            "type": "bridge_comparison",
+            "question": "Are both director of film Manchiki Maro Peru and director of film Irumbu Pookkal from the same country?",
+            "answer": "yes",
+            "result": "Yes",
+            "mode": "recursive_labeled_rag+graph",
+            "llm_model": "openai/gpt-oss-120b:groq",
+            "entities": ["Manchiki Maro Peru", "Irumbu Pookkal"],
+            "retrieval_context": {
+              "answer": "Yes",
+              "entities_found": [
+                "Manchiki Maro Peru",
+                "English_language",
+                "Anari (1993 film)",
+                "Tamil_language",
+                "Irumbu Pookkal",
+                "C. S. Rao",
+                "G. M. Kumar"
+              ],
+              "total_chunks_retrieved": 15,
+              "source_documents": [
+                {
+                  "entity": "Manchiki Maro Peru",
+                  "chunk_id": "doc_1694192_chunk_0",
+                  "title": "manchiki maro peru",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Manchiki Maro Peru( English: Another Name for Goodness) is a 1976 Telugu Action drama film, produced by M. Manohar under the Sree Ramakrishna Films banner and directed by C. S. Rao. It stars N. T. Rama Rao, Krishnam Raju, Padmapriya in the lead roles and music composed by S. Rajeswara Rao."
+                },
+                {
+                  "entity": "English_language",
+                  "chunk_id": "doc_4981828_chunk_0",
+                  "title": "english language",
+                  "chunk_index": 0,
+                  "total_chunks": 6,
+                  "content": "English is a West Germanic language that was first spoken in early medieval England and eventually became a global \"lingua franca\". It is named after the Angles, one of the Germanic tribes that migrated to the area of Great Britain that later took their name, as England. Both names derive from Anglia, a peninsula in the Baltic Sea. The language is closely related to Frisian and Low Saxon, and its vocabulary has been significantly influenced by other Germanic languages, particularly Norse (a North Germanic language), and to a greater extent by Latin and French. English has developed over the course of more than 1,400 years. The earliest forms of English, a group of West Germanic"
+                },
+                {
+                  "entity": "English_language",
+                  "chunk_id": "doc_4981828_chunk_1",
+                  "title": "english language",
+                  "chunk_index": 1,
+                  "total_chunks": 6,
+                  "content": "The earliest forms of English, a group of West Germanic (Ingvaeonic) dialects brought to Great Britain by Anglo-Saxon settlers in the 5th century, are collectively called Old English. Middle English began in the late 11th century with the Norman conquest of England; this was a period in which the language was influenced by French. Early Modern English began in the late 15th century with the introduction of the printing press to London, the printing of the King James Bible and the start of the Great Vowel Shift. Modern English has been spreading around the world since the 17th century by the worldwide influence of the British Empire and the United States. Through all types of"
+                },
+                {
+                  "entity": "English_language",
+                  "chunk_id": "doc_4981828_chunk_2",
+                  "title": "english language",
+                  "chunk_index": 2,
+                  "total_chunks": 6,
+                  "content": "British Empire and the United States. Through all types of printed and electronic media of these countries, English has become the leading language of international discourse and the \"lingua franca\" in many regions and professional contexts such as science, navigation and law. English is the largest language by number of speakers, and the third most-spoken native language in the world, after Standard Chinese and Spanish. It is the most widely learned second language and is either the official language or one of the official languages in almost 60 sovereign states. There are more people who have learned it as a second language than there are native speakers. It is estimated that there are over 2"
+                },
+                {
+                  "entity": "English_language",
+                  "chunk_id": "doc_4981828_chunk_3",
+                  "title": "english language",
+                  "chunk_index": 3,
+                  "total_chunks": 6,
+                  "content": "native speakers. It is estimated that there are over 2 billion speakers of English. English is the majority native language in the United States, the United Kingdom, Canada, Australia, New Zealand and the Republic of Ireland, and it is widely spoken in some areas of the Caribbean, Africa and South Asia. It is a co-official language of the United Nations, the European Union and many other world and regional international organisations. It is the most widely spoken Germanic language, accounting for at least 70% of speakers of this Indo-European branch. English has a vast vocabulary, though counting how many words any language has is impossible. English speakers are called \"Anglophones\". Modern English grammar is the"
+                },
+                {
+                  "entity": "English_language",
+                  "chunk_id": "doc_4981828_chunk_4",
+                  "title": "english language",
+                  "chunk_index": 4,
+                  "total_chunks": 6,
+                  "content": "English speakers are called \"Anglophones\". Modern English grammar is the result of a gradual change from a typical Indo-European dependent marking pattern, with a rich inflectional morphology and relatively free word order, to a mostly analytic pattern with little inflection, a fairly fixed SVO word order and a complex syntax. Modern English relies more on auxiliary verbs and word order for the expression of complex tenses, aspect and mood, as well as passive constructions, interrogatives and some negation. The variation among the accents and dialects of English used in different countries and regions\u2014in terms of phonetics and phonology, and sometimes also vocabulary, grammar, and spelling\u2014can often be understood by speakers of different dialects, but in"
+                },
+                {
+                  "entity": "English_language",
+                  "chunk_id": "doc_4981828_chunk_5",
+                  "title": "english language",
+                  "chunk_index": 5,
+                  "total_chunks": 6,
+                  "content": "often be understood by speakers of different dialects, but in extreme cases can lead to confusion or even mutual unintelligibility between English speakers."
+                },
+                {
+                  "entity": "Anari (1993 film)",
+                  "chunk_id": "doc_88308_chunk_0",
+                  "title": "anari (1993 film)",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Anari( English: \u201c Naive man \u201d) is a 1993 Hindi film, produced by D. Rama Naidu under the Suresh Productions banner and directed by K. Murali Mohana Rao. The film stars Venkatesh( in his Hindi film debut) alongside Karishma Kapoor in leading roles. The film is a remake of the 1992 Telugu film\" Chanti\" which starred Venkatesh alongside Meena in leading roles. Venkatesh was the only actor to reprise his role from the Telugu version. The Telugu film was itself a remake of the 1991 Tamil film\" Chinna Thambi\". The music was composed by Anand \u2013 Milind. The film was a hit at the box office."
+                },
+                {
+                  "entity": "Tamil_language",
+                  "chunk_id": "doc_4247937_chunk_0",
+                  "title": "tamil language",
+                  "chunk_index": 0,
+                  "total_chunks": 4,
+                  "content": "Tamil (; \"\" , ) is a Dravidian language predominantly spoken by the Tamil people of India and Sri Lanka, and by the Tamil diaspora, Sri Lankan Moors, Chindians, and Douglas. Tamil is an official language in three countries: India, Sri Lanka and Singapore. In India, it is the official language of the Indian state of Tamil Nadu and the Union Territory of Puducherry. Furthermore, Tamil is used as one of the languages of education in Malaysia, along with English, Malay and Mandarin. Tamil is spoken by significant minorities in the four other South Indian states of Kerala, Karnataka, Andhra Pradesh and Telangana and the Union Territory of the Andaman and Nicobar Islands. It is"
+                },
+                {
+                  "entity": "Tamil_language",
+                  "chunk_id": "doc_4247937_chunk_1",
+                  "title": "tamil language",
+                  "chunk_index": 1,
+                  "total_chunks": 4,
+                  "content": "Union Territory of the Andaman and Nicobar Islands. It is one of the 22 scheduled languages of India. Tamil is one of the longest-surviving classical languages in the world. A. K. Ramanujan described it as \"the only language of contemporary India which is recognizably continuous with a classical past.\" The variety and quality of classical Tamil literature has led to it being described as \"one of the great classical traditions and literatures of the world\". A recorded Tamil literature has been documented for over 2000 years. The earliest period of Tamil literature, Sangam literature, is dated from ca. 300 BC \u2013 AD 300. It has the oldest extant literature among Dravidian languages. The earliest epigraphic"
+                },
+                {
+                  "entity": "Tamil_language",
+                  "chunk_id": "doc_4247937_chunk_2",
+                  "title": "tamil language",
+                  "chunk_index": 2,
+                  "total_chunks": 4,
+                  "content": "the oldest extant literature among Dravidian languages. The earliest epigraphic records found on rock edicts and 'hero stones' date from around the 3rd century BC. More than 55% of the epigraphical inscriptions (about 55,000) found by the Archaeological Survey of India are in the Tamil language. Tamil language inscriptions written in Brahmi script have been discovered in Sri Lanka and on trade goods in Thailand and Egypt. The two earliest manuscripts from India, acknowledged and registered by the UNESCO Memory of the World register in 1997 and 2005, were written in Tamil. In 1578, Portuguese Christian missionaries published a Tamil prayer book in old Tamil script named \"Thambiran Vanakkam\", thus making Tamil the first Indian"
+                },
+                {
+                  "entity": "Tamil_language",
+                  "chunk_id": "doc_4247937_chunk_3",
+                  "title": "tamil language",
+                  "chunk_index": 3,
+                  "total_chunks": 4,
+                  "content": "script named \"Thambiran Vanakkam\", thus making Tamil the first Indian language to be printed and published. The \"Tamil Lexicon,\" published by the University of Madras, was one of the earliest dictionaries published in the Indian languages. According to a 2001 survey, there were 1,863 newspapers published in Tamil, of which 353 were dailies."
+                },
+                {
+                  "entity": "Irumbu Pookkal",
+                  "chunk_id": "doc_531969_chunk_0",
+                  "title": "irumbu pookkal",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Irumbu Pookkal is a 1991 Tamil crime film directed by G. M. Kumar. The film features Karthik and Pallavi in lead roles. The film, produced by R. Pushpa, had musical score by Ilaiyaraaja and M. S. Viswanathan and was released on 16 February 1991."
+                },
+                {
+                  "entity": "C. S. Rao",
+                  "chunk_id": "doc_3050966_chunk_0",
+                  "title": "c. s. rao",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Chittajallu Srinivasa Rao( 1924\u20132004) was an Indian film actor, writer and director. He was the son of director Chittajallu Pullayya. He directed about 70 films in Telugu, Tamil, Malayalam and Oriya languages. He has garnered two National Film Awards for directing blockbuster films like Lava Kusa( 1963), and Desamante Manushuloyi( 1970). Directors like\" Muktha V. Srinivasan\" and\" K. S. Sethu Madhavan\" worked as Assistants to him."
+                },
+                {
+                  "entity": "G. M. Kumar",
+                  "chunk_id": "doc_287939_chunk_0",
+                  "title": "g. m. kumar",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "G. M. Kumar is an Indian film actor who has appeared in Tamil language films."
+                }
+              ],
+              "context_used": "=== Documents related to 'Manchiki Maro Peru' ===\n\n[Document 1 - Title: manchiki maro peru]\nContent: Manchiki Maro Peru( English: Another Name for Goodness) is a 1976 Telugu Action drama film, produced by M. Manohar under the Sree Ramakrishna Films banner and directed by C. S. Rao. It stars N. T. Rama Rao, Krishnam Raju, Padmapriya in the lead roles and music composed by S. Rajeswara Rao.\n\n\n=== Documents related to 'English_language' ===\n\n[Document 1 - Title: english language]\nContent: English is a West Germanic language that was first spoken in early medieval England and eventually became a global \"lingua franca\". It is named after the Angles, one of the Germanic tribes that migrated to the area of Great Britain that later took their name, as England. Both names derive from Anglia, a peninsula in the Baltic Sea. The language is closely related to Frisian and Low Saxon, and its vocabulary has been significantly influenced by other Germanic languages, particularly Norse (a North Germanic language), and to a greater extent by Latin and French. English has developed over the course of more than 1,400 years. The earliest forms of English, a group of West Germanic\n\n\n[Document 2 - Title: english language]\nContent: The earliest forms of English, a group of West Germanic (Ingvaeonic) dialects brought to Great Britain by Anglo-Saxon settlers in the 5th century, are collectively called Old English. Middle English began in the late 11th century with the Norman conquest of England; this was a period in which the language was influenced by French. Early Modern English began in the late 15th century with the introduction of the printing press to London, the printing of the King James Bible and the start of the Great Vowel Shift. Modern English has been spreading around the world since the 17th century by the worldwide influence of the British Empire and the United States. Through all types of\n\n\n[Document 3 - Title: english language]\nContent: British Empire and the United States. Through all types of printed and electronic media of these countries, English has become the leading language of international discourse and the \"lingua franca\" in many regions and professional contexts such as science, navigation and law. English is the largest language by number of speakers, and the third most-spoken native language in the world, after Standard Chinese and Spanish. It is the most widely learned second language and is either the official language or one of the official languages in almost 60 sovereign states. There are more people who have learned it as a second language than there are native speakers. It is estimated that there are over 2\n\n\n[Document 4 - Title: english language]\nContent: native speakers. It is estimated that there are over 2 billion speakers of English. English is the majority native language in the United States, the United Kingdom, Canada, Australia, New Zealand and the Republic of Ireland, and it is widely spoken in some areas of the Caribbean, Africa and South Asia. It is a co-official language of the United Nations, the European Union and many other world and regional international organisations. It is the most widely spoken Germanic language, accounting for at least 70% of speakers of this Indo-European branch. English has a vast vocabulary, though counting how many words any language has is impossible. English speakers are called \"Anglophones\". Modern English grammar is the\n\n\n[Document 5 - Title: english language]\nContent: English speakers are called \"Anglophones\". Modern English grammar is the result of a gradual change from a typical Indo-European dependent marking pattern, with a rich inflectional morphology and relatively free word order, to a mostly analytic pattern with little inflection, a fairly fixed SVO word order and a complex syntax. Modern English relies more on auxiliary verbs and word order for the expression of complex tenses, aspect and mood, as well as passive constructions, interrogatives and some negation. The variation among the accents and dialects of English used in different countries and regions\u2014in terms of phonetics and phonology, and sometimes also vocabulary, grammar, and spelling\u2014can often be understood by speakers of different dialects, but in\n\n\n=== Documents related to 'Anari (1993 film)' ===\n\n[Document 1 - Title: anari (1993 film)]\nContent: Anari( English: \u201c Naive man \u201d) is a 1993 Hindi film, produced by D. Rama Naidu under the Suresh Productions banner and directed by K. Murali Mohana Rao. The film stars Venkatesh( in his Hindi film debut) alongside Karishma Kapoor in leading roles. The film is a remake of the 1992 Telugu film\" Chanti\" which starred Venkatesh alongside Meena in leading roles. Venkatesh was the only actor to reprise his role from the Telugu version. The Telugu film was itself a remake of the 1991 Tamil film\" Chinna Thambi\". The music was composed by Anand \u2013 Milind. The film was a hit at the box office.\n\n\n=== Documents related to 'Tamil_language' ===\n\n[Document 1 - Title: tamil language]\nContent: Tamil (; \"\" , ) is a Dravidian language predominantly spoken by the Tamil people of India and Sri Lanka, and by the Tamil diaspora, Sri Lankan Moors, Chindians, and Douglas. Tamil is an official language in three countries: India, Sri Lanka and Singapore. In India, it is the official language of the Indian state of Tamil Nadu and the Union Territory of Puducherry. Furthermore, Tamil is used as one of the languages of education in Malaysia, along with English, Malay and Mandarin. Tamil is spoken by significant minorities in the four other South Indian states of Kerala, Karnataka, Andhra Pradesh and Telangana and the Union Territory of the Andaman and Nicobar Islands. It is\n\n\n[Document 2 - Title: tamil language]\nContent: Union Territory of the Andaman and Nicobar Islands. It is one of the 22 scheduled languages of India. Tamil is one of the longest-surviving classical languages in the world. A. K. Ramanujan described it as \"the only language of contemporary India which is recognizably continuous with a classical past.\" The variety and quality of classical Tamil literature has led to it being described as \"one of the great classical traditions and literatures of the world\". A recorded Tamil literature has been documented for over 2000 years. The earliest period of Tamil literature, Sangam literature, is dated from ca. 300 BC \u2013 AD 300. It has the oldest extant literature among Dravidian languages. The earliest epigraphic\n\n\n[Document 3 - Title: tamil language]\nContent: the oldest extant literature among Dravidian languages. The earliest epigraphic records found on rock edicts and 'hero stones' date from around the 3rd century BC. More than 55% of the epigraphical inscriptions (about 55,000) found by the Archaeological Survey of India are in the Tamil language. Tamil language inscriptions written in Brahmi script have been discovered in Sri Lanka and on trade goods in Thailand and Egypt. The two earliest manuscripts from India, acknowledged and registered by the UNESCO Memory of the World register in 1997 and 2005, were written in Tamil. In 1578, Portuguese Christian missionaries published a Tamil prayer book in old Tamil script named \"Thambiran Vanakkam\", thus making Tamil the first Indian\n\n\n[Document 4 - Title: tamil language]\nContent: script named \"Thambiran Vanakkam\", thus making Tamil the first Indian language to be printed and published. The \"Tamil Lexicon,\" published by the University of Madras, was one of the earliest dictionaries published in the Indian languages. According to a 2001 survey, there were 1,863 newspapers published in Tamil, of which 353 were dailies.\n\n\n=== Documents related to 'Irumbu Pookkal' ===\n\n[Document 1 - Title: irumbu pookkal]\nContent: Irumbu Pookkal is a 1991 Tamil crime film directed by G. M. Kumar. The film features Karthik and Pallavi in lead roles. The film, produced by R. Pushpa, had musical score by Ilaiyaraaja and M. S. Viswanathan and was released on 16 February 1991.\n\n\n=== Documents related to 'C. S. Rao' ===\n\n[Document 1 - Title: c. s. rao]\nContent: Chittajallu Srinivasa Rao( 1924\u20132004) was an Indian film actor, writer and director. He was the son of director Chittajallu Pullayya. He directed about 70 films in Telugu, Tamil, Malayalam and Oriya languages. He has garnered two National Film Awards for directing blockbuster films like Lava Kusa( 1963), and Desamante Manushuloyi( 1970). Directors like\" Muktha V. Srinivasan\" and\" K. S. Sethu Madhavan\" worked as Assistants to him.\n\n\n=== Documents related to 'G. M. Kumar' ===\n\n[Document 1 - Title: g. m. kumar]\nContent: G. M. Kumar is an Indian film actor who has appeared in Tamil language films."
+            }
+          }
+        }
+      }
+  },
+  {
+      "question": "Do both directors of films The Count of Monte Cristo (1943 film) and Reckless Age have the same nationality?",
+      "answer": "no",
+      "type": "bridge_comparison",
+      "results": {
+        "RAG": {
+          "result": "Unknown",
+          "correct": false,
+          "details": {
+            "id": 49,
+            "type": "bridge_comparison",
+            "question": "Do both directors of films The Count of Monte Cristo (1943 film) and Reckless Age have the same nationality?",
+            "answer": "no",
+            "result": "Unknown",
+            "mode": "rag",
+            "llm_model": "openai/gpt-oss-120b:groq",
+            "entities": [],
+            "retrieval_context": {
+              "answer": "Unknown",
+              "source_documents": [
+                {
+                  "chunk_id": "doc_3015593_chunk_0",
+                  "title": "the count of monte cristo (1943 film)",
+                  "similarity_score": 0.1789129972,
+                  "content": "The Count of Monte Cristo is a 1943 French- Italian film directed by Robert Vernay with Ferruccio Cerio as the supervising director. Based on the classic novel\" Le Comte de Monte Cristo\" by Alexandre Dumas p\u00e8re, this two- part film stars Pierre Richard- Willm in the title role."
+                },
+                {
+                  "chunk_id": "doc_3882340_chunk_0",
+                  "title": "the heiress of the count of monte cristo",
+                  "similarity_score": 0.1516389847,
+                  "content": "The Heiress of the Count of Monte Cristo( German: Die Erbin des Grafen von Monte Christo) is a 1919 German silent film directed by Frederic Zelnik and starring Lya Mara, Werner Funck and Vilma von Mayburg. The film's sets were designed by the art director Artur G\u00fcnther."
+                },
+                {
+                  "chunk_id": "doc_1573084_chunk_0",
+                  "title": "the count of monte cristo (1913 film)",
+                  "similarity_score": 0.1461542845,
+                  "content": "The Count of Monte Cristo is a 1913 silent film adventure directed by Joseph A. Golden and Edwin S. Porter. It starred James O'Neill, a stage actor and father of playwright Eugene O'Neill. James O'Neill had been playing Edmond Dant\u00e8s most of his adult life and was famous in the role. Daniel Frohman and Adolph Zukor produced together. Edwin S. Porter co-directed with Joseph Golden, though this was probably necessary as Porter also served as the film's cinematographer. A previous film by Selig starring Hobart Bosworth in 1912 had to be pulled from circulation as Zukor brought lawsuit against Selig for copyright infringement."
+                },
+                {
+                  "chunk_id": "doc_1829041_chunk_0",
+                  "title": "the count of monte cristo (1973 television series)",
+                  "similarity_score": 0.1405545473,
+                  "content": "The Count Of Monte Cristo is a 1973 British-Italian animated television series directed by Maurice Brown."
+                },
+                {
+                  "chunk_id": "doc_1369532_chunk_0",
+                  "title": "the count of monte cristo (1942 film)",
+                  "similarity_score": 0.1289429069,
+                  "content": "The Count of Monte Cristo( Spanish: El Conde de Montecristo) is a 1942 Mexican historical adventure film directed by Roberto Gavald\u00f3n and Chano Urueta and starring Arturo de C\u00f3rdova, Mapy Cort\u00e9s and Anita Blanch. It is based on Alexandre Dumas's novel\" The Count of Monte Cristo\". a story which has been adapted for film many times."
+                },
+                {
+                  "chunk_id": "doc_4352423_chunk_0",
+                  "title": "the return of monte cristo (1946 film)",
+                  "similarity_score": 0.121173501,
+                  "content": "The Return of Monte Cristo is a 1946 swashbuckler film which is a sequel to\" The Count of Monte Cristo\"( 1934) and\" The Son of Monte Cristo\"( 1940)."
+                },
+                {
+                  "chunk_id": "doc_3118242_chunk_0",
+                  "title": "monte cristo (1922 film)",
+                  "similarity_score": 0.1093969345,
+                  "content": "Monte Cristo is a 1922 American silent drama film produced and distributed by Fox Film Corporation and directed by Emmett J. Flynn. It is based on the novel\" The Count of Monte Cristo\" by Alexandre Dumas, which was adapted by 19th century thespian Charles Fechter and written for this screen version by Bernard McConville. John Gilbert plays the hero with Estelle Taylor as the leading lady. This film was long thought lost until a print surfaced in the Czech Republic. The film has been released on DVD, packaged with Gilbert's 1926 MGM film\" Bardelys the Magnificent\"."
+                },
+                {
+                  "chunk_id": "doc_5291453_chunk_0",
+                  "title": "the count of monte cristo (1954 film)",
+                  "similarity_score": 0.1079654098,
+                  "content": "The Count of Monte Cristo (French: Le Comte de Monte-Cristo) is a 1954 French-Italian historical drama film directed by Robert Vernay and starring Jean Marais, Lia Amanda and Roger Pigaut. It is based on the 1844 novel of the same title by Alexandre Dumas. The film was known under the title \"Il tesoro di Montecristo\" in Italy. Due to its long-running time it was frequently released in two parts. It was shot at the Billancourt Studios in Paris and on location on the C\u00f4te d'Azur. The sets were designed by the art director Robert Clavel. It was made in Gevacolor."
+                },
+                {
+                  "chunk_id": "doc_783103_chunk_0",
+                  "title": "the viscount of monte cristo",
+                  "similarity_score": 0.1073089242,
+                  "content": "The Viscount of Monte Cristo( Spanish: El Vizconde de Montecristo) is a 1954 Mexican comedy film directed by Gilberto Mart\u00ednez Solares and starring Germ\u00e1n Vald\u00e9s, Ana Bertha Lepe and Andr\u00e9s Soler. The film draws some of its plot from Alexandre Dumas's\" The Count of Monte Cristo\" with the setting moved to contemporary Mexico. Vald\u00e9s' films of the era were often distorted, comic versions of classic literature."
+                }
+              ],
+              "context_used": "=== Documents related to 'similarity_search' ===\n\n[Document 1 - Title: the count of monte cristo (1943 film)]\nContent: The Count of Monte Cristo is a 1943 French- Italian film directed by Robert Vernay with Ferruccio Cerio as the supervising director. Based on the classic novel\" Le Comte de Monte Cristo\" by Alexandre Dumas p\u00e8re, this two- part film stars Pierre Richard- Willm in the title role.\n\n\n[Document 2 - Title: the heiress of the count of monte cristo]\nContent: The Heiress of the Count of Monte Cristo( German: Die Erbin des Grafen von Monte Christo) is a 1919 German silent film directed by Frederic Zelnik and starring Lya Mara, Werner Funck and Vilma von Mayburg. The film's sets were designed by the art director Artur G\u00fcnther.\n\n\n[Document 3 - Title: the count of monte cristo (1913 film)]\nContent: The Count of Monte Cristo is a 1913 silent film adventure directed by Joseph A. Golden and Edwin S. Porter. It starred James O'Neill, a stage actor and father of playwright Eugene O'Neill. James O'Neill had been playing Edmond Dant\u00e8s most of his adult life and was famous in the role. Daniel Frohman and Adolph Zukor produced together. Edwin S. Porter co-directed with Joseph Golden, though this was probably necessary as Porter also served as the film's cinematographer. A previous film by Selig starring Hobart Bosworth in 1912 had to be pulled from circulation as Zukor brought lawsuit against Selig for copyright infringement.\n\n\n[Document 4 - Title: the count of monte cristo (1973 television series)]\nContent: The Count Of Monte Cristo is a 1973 British-Italian animated television series directed by Maurice Brown.\n\n\n[Document 5 - Title: the count of monte cristo (1942 film)]\nContent: The Count of Monte Cristo( Spanish: El Conde de Montecristo) is a 1942 Mexican historical adventure film directed by Roberto Gavald\u00f3n and Chano Urueta and starring Arturo de C\u00f3rdova, Mapy Cort\u00e9s and Anita Blanch. It is based on Alexandre Dumas's novel\" The Count of Monte Cristo\". a story which has been adapted for film many times.",
+              "total_chunks_retrieved": 9,
+              "k": 9
+            }
+          }
+        },
+        "LRAG": {
+          "result": "Unknown",
+          "correct": false,
+          "details": {
+            "id": 10,
+            "type": "bridge_comparison",
+            "question": "Do both directors of films The Count of Monte Cristo (1943 film) and Reckless Age have the same nationality?",
+            "answer": "no",
+            "entities": [
+              "The Count of Monte Cristo (1943 film)",
+              "Reckless Age"
+            ],
+            "result": "Unknown",
+            "retrieval_context": {
+              "answer": "Unknown",
+              "source_documents": [
+                {
+                  "entity": "The Count of Monte Cristo (1943 film)",
+                  "chunk_id": "doc_3015593_chunk_0",
+                  "title": "the count of monte cristo (1943 film)",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "The Count of Monte Cristo is a 1943 French- Italian film directed by Robert Vernay with Ferruccio Cerio as the supervising director. Based on the classic novel\" Le Comte de Monte Cristo\" by Alexandre Dumas p\u00e8re, this two- part film stars Pierre Richard- Willm in the title role."
+                },
+                {
+                  "entity": "Reckless Age",
+                  "chunk_id": "doc_5570506_chunk_0",
+                  "title": "reckless age",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Reckless Age is a 1944 American comedy film directed by Felix E. Feist and written by Gertrude Purcell and Henry Blankfort. The film stars Gloria Jean, Henry Stephenson, Kathleen Howard, Franklin Pangborn, Andrew Tombes, Marshall Thompson, Jane Darwell, Lloyd Corrigan, Judy Clark and Jack Gilford. The film was released on November 17, 1944, by Universal Pictures."
+                },
+                {
+                  "entity": "retrieved_by_similarity",
+                  "chunk_id": "doc_3882340_chunk_0",
+                  "title": "the heiress of the count of monte cristo",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "The Heiress of the Count of Monte Cristo( German: Die Erbin des Grafen von Monte Christo) is a 1919 German silent film directed by Frederic Zelnik and starring Lya Mara, Werner Funck and Vilma von Mayburg. The film's sets were designed by the art director Artur G\u00fcnther."
+                },
+                {
+                  "entity": "retrieved_by_similarity",
+                  "chunk_id": "doc_1573084_chunk_0",
+                  "title": "the count of monte cristo (1913 film)",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "The Count of Monte Cristo is a 1913 silent film adventure directed by Joseph A. Golden and Edwin S. Porter. It starred James O'Neill, a stage actor and father of playwright Eugene O'Neill. James O'Neill had been playing Edmond Dant\u00e8s most of his adult life and was famous in the role. Daniel Frohman and Adolph Zukor produced together. Edwin S. Porter co-directed with Joseph Golden, though this was probably necessary as Porter also served as the film's cinematographer. A previous film by Selig starring Hobart Bosworth in 1912 had to be pulled from circulation as Zukor brought lawsuit against Selig for copyright infringement."
+                },
+                {
+                  "entity": "retrieved_by_similarity",
+                  "chunk_id": "doc_1829041_chunk_0",
+                  "title": "the count of monte cristo (1973 television series)",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "The Count Of Monte Cristo is a 1973 British-Italian animated television series directed by Maurice Brown."
+                }
+              ],
+              "context_used": "=== Documents related to 'The Count of Monte Cristo (1943 film)' ===\n\n[Document 1 - Title: the count of monte cristo (1943 film)]\nContent: The Count of Monte Cristo is a 1943 French- Italian film directed by Robert Vernay with Ferruccio Cerio as the supervising director. Based on the classic novel\" Le Comte de Monte Cristo\" by Alexandre Dumas p\u00e8re, this two- part film stars Pierre Richard- Willm in the title role.\n\n\n=== Documents related to 'Reckless Age' ===\n\n[Document 1 - Title: reckless age]\nContent: Reckless Age is a 1944 American comedy film directed by Felix E. Feist and written by Gertrude Purcell and Henry Blankfort. The film stars Gloria Jean, Henry Stephenson, Kathleen Howard, Franklin Pangborn, Andrew Tombes, Marshall Thompson, Jane Darwell, Lloyd Corrigan, Judy Clark and Jack Gilford. The film was released on November 17, 1944, by Universal Pictures.\n\n\n=== Documents related to 'retrieved_by_similarity' ===\n\n[Document 1 - Title: the heiress of the count of monte cristo]\nContent: The Heiress of the Count of Monte Cristo( German: Die Erbin des Grafen von Monte Christo) is a 1919 German silent film directed by Frederic Zelnik and starring Lya Mara, Werner Funck and Vilma von Mayburg. The film's sets were designed by the art director Artur G\u00fcnther.\n\n\n[Document 2 - Title: the count of monte cristo (1913 film)]\nContent: The Count of Monte Cristo is a 1913 silent film adventure directed by Joseph A. Golden and Edwin S. Porter. It starred James O'Neill, a stage actor and father of playwright Eugene O'Neill. James O'Neill had been playing Edmond Dant\u00e8s most of his adult life and was famous in the role. Daniel Frohman and Adolph Zukor produced together. Edwin S. Porter co-directed with Joseph Golden, though this was probably necessary as Porter also served as the film's cinematographer. A previous film by Selig sta...\n\n\n[Document 3 - Title: the count of monte cristo (1973 television series)]\nContent: The Count Of Monte Cristo is a 1973 British-Italian animated television series directed by Maurice Brown.",
+              "entities_found": [
+                "The Count of Monte Cristo (1943 film)",
+                "Reckless Age",
+                "retrieved_by_similarity"
+              ],
+              "total_chunks_retrieved": 5
+            },
+            "llm_model": "openai/gpt-oss-120b:groq"
+          }
+        },
+        "LRAG+G": {
+          "result": "Unknown",
+          "correct": false,
+          "details": {
+            "id": 10,
+            "type": "bridge_comparison",
+            "question": "Do both directors of films The Count of Monte Cristo (1943 film) and Reckless Age have the same nationality?",
+            "answer": "no",
+            "entities": [
+              "The Count of Monte Cristo (1943 film)",
+              "Robert_Vernay",
+              "Emile the African",
+              "Comedy_film",
+              "Reckless Age"
+            ],
+            "result": "Unknown",
+            "retrieval_context": {
+              "answer": "Unknown",
+              "source_documents": [
+                {
+                  "entity": "The Count of Monte Cristo (1943 film)",
+                  "chunk_id": "doc_3015593_chunk_0",
+                  "title": "the count of monte cristo (1943 film)",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "The Count of Monte Cristo is a 1943 French- Italian film directed by Robert Vernay with Ferruccio Cerio as the supervising director. Based on the classic novel\" Le Comte de Monte Cristo\" by Alexandre ..."
+                },
+                {
+                  "entity": "Robert_Vernay",
+                  "chunk_id": "doc_4281553_chunk_0",
+                  "title": "robert vernay",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Robert Vernay (May 30, 1907 in Paris \u2013 October 17, 1979 in Paris) was a French director and screenwriter."
+                },
+                {
+                  "entity": "Emile the African",
+                  "chunk_id": "doc_5507502_chunk_0",
+                  "title": "emile the african",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Emile the African (French: \u00c9mile l'Africain) is a 1949 French comedy film directed by Robert Vernay and starring Fernandel, Alexandre Rignault and No\u00eblle Norman."
+                },
+                {
+                  "entity": "Comedy_film",
+                  "chunk_id": "doc_4109227_chunk_0",
+                  "title": "comedy film",
+                  "chunk_index": 0,
+                  "total_chunks": 2,
+                  "content": "A comedy film is a genre of film in which the main emphasis is on humor. These films are designed to make the audience laugh through amusement and most often work by exaggerating characteristics for h..."
+                },
+                {
+                  "entity": "Comedy_film",
+                  "chunk_id": "doc_4109227_chunk_1",
+                  "title": "comedy film",
+                  "chunk_index": 1,
+                  "total_chunks": 2,
+                  "content": "result from burlesque situations but also dialogue. Comedy, compared with other film genres, puts much more focus on individual stars, with many former stand-up comics transitioning to the film indust..."
+                },
+                {
+                  "entity": "Reckless Age",
+                  "chunk_id": "doc_5570506_chunk_0",
+                  "title": "reckless age",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Reckless Age is a 1944 American comedy film directed by Felix E. Feist and written by Gertrude Purcell and Henry Blankfort. The film stars Gloria Jean, Henry Stephenson, Kathleen Howard, Franklin Pang..."
+                }
+              ],
+              "context_used": "=== Documents related to 'The Count of Monte Cristo (1943 film)' ===\n\n[Document 1 - Title: the count of monte cristo (1943 film)]\nContent: The Count of Monte Cristo is a 1943 French- Italian film directed by Robert Vernay with Ferruccio Cerio as the supervising director. Based on the classic novel\" Le Comte de Monte Cristo\" by Alexandre Dumas p\u00e8re, this two- part film stars Pierre Richard- Willm in the title role.\n\n\n=== Documents related to 'Robert_Vernay' ===\n\n[Document 1 - Title: robert vernay]\nContent: Robert Vernay (May 30, 1907 in Paris \u2013 October 17, 1979 in Paris) was a French director and screenwriter.\n\n\n=== Documents related to 'Emile the African' ===\n\n[Document 1 - Title: emile the african]\nContent: Emile the African (French: \u00c9mile l'Africain) is a 1949 French comedy film directed by Robert Vernay and starring Fernandel, Alexandre Rignault and No\u00eblle Norman.\n\n\n=== Documents related to 'Comedy_film' ===\n\n[Document 1 - Title: comedy film]\nContent: A comedy film is a genre of film in which the main emphasis is on humor. These films are designed to make the audience laugh through amusement and most often work by exaggerating characteristics for humorous effect. Films in this style traditionally have a happy ending (black comedy being an exception). One of the oldest genres in film \u2013 and derived from the classical comedy in theatre \u2013, some of the very first silent movies were comedies, as slapstick comedy often relies on visual depictions, w...\n\n\n[Document 2 - Title: comedy film]\nContent: result from burlesque situations but also dialogue. Comedy, compared with other film genres, puts much more focus on individual stars, with many former stand-up comics transitioning to the film industry due to their popularity. While many comic films are lighthearted stories with no intent other than to amuse, others contain political or social commentary (such as \"The King of Comedy\" and \"Wag the Dog\").\n\n\n=== Documents related to 'Reckless Age' ===\n\n[Document 1 - Title: reckless age]\nContent: Reckless Age is a 1944 American comedy film directed by Felix E. Feist and written by Gertrude Purcell and Henry Blankfort. The film stars Gloria Jean, Henry Stephenson, Kathleen Howard, Franklin Pangborn, Andrew Tombes, Marshall Thompson, Jane Darwell, Lloyd Corrigan, Judy Clark and Jack Gilford. The film was released on November 17, 1944, by Universal Pictures.",
+              "entities_found": [
+                "The Count of Monte Cristo (1943 film)",
+                "Robert_Vernay",
+                "Emile the African",
+                "Comedy_film",
+                "Reckless Age"
+              ],
+              "total_chunks_retrieved": 6
+            },
+            "llm_model": "openai/gpt-oss-120b:groq"
+          }
+        },
+        "RLRAG": {
+          "result": "Unknown",
+          "correct": false,
+          "details": {
+            "id": 10,
+            "type": "bridge_comparison",
+            "question": "Do both directors of films The Count of Monte Cristo (1943 film) and Reckless Age have the same nationality?",
+            "answer": "no",
+            "result": "Unknown",
+            "mode": "recursive_labeled_rag",
+            "llm_model": "openai/gpt-oss-120b:groq",
+            "entities": [
+              "The Count of Monte Cristo (1943 film)",
+              "Reckless Age"
+            ],
+            "retrieval_context": {
+              "answer": "Unknown",
+              "entities_found": [
+                "The Count of Monte Cristo (1943 film)",
+                "Reckless Age",
+                "Robert Vernay",
+                "Ferruccio Cerio",
+                "Felix E. Feist"
+              ],
+              "total_chunks_retrieved": 5,
+              "source_documents": [
+                {
+                  "entity": "The Count of Monte Cristo (1943 film)",
+                  "chunk_id": "doc_3015593_chunk_0",
+                  "title": "the count of monte cristo (1943 film)",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "The Count of Monte Cristo is a 1943 French- Italian film directed by Robert Vernay with Ferruccio Cerio as the supervising director. Based on the classic novel\" Le Comte de Monte Cristo\" by Alexandre Dumas p\u00e8re, this two- part film stars Pierre Richard- Willm in the title role."
+                },
+                {
+                  "entity": "Reckless Age",
+                  "chunk_id": "doc_5570506_chunk_0",
+                  "title": "reckless age",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Reckless Age is a 1944 American comedy film directed by Felix E. Feist and written by Gertrude Purcell and Henry Blankfort. The film stars Gloria Jean, Henry Stephenson, Kathleen Howard, Franklin Pangborn, Andrew Tombes, Marshall Thompson, Jane Darwell, Lloyd Corrigan, Judy Clark and Jack Gilford. The film was released on November 17, 1944, by Universal Pictures."
+                },
+                {
+                  "entity": "Robert Vernay",
+                  "chunk_id": "doc_4281553_chunk_0",
+                  "title": "robert vernay",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Robert Vernay (May 30, 1907 in Paris \u2013 October 17, 1979 in Paris) was a French director and screenwriter."
+                },
+                {
+                  "entity": "Ferruccio Cerio",
+                  "chunk_id": "doc_2994927_chunk_0",
+                  "title": "ferruccio cerio",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Ferruccio Cerio( 25 September 1904 \u2013 23 April 1963) was an Italian film writer and director."
+                },
+                {
+                  "entity": "Felix E. Feist",
+                  "chunk_id": "doc_873074_chunk_0",
+                  "title": "felix e. feist",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Felix Ellison Feist (February 28, 1910 \u2013 September 2, 1965) was an American film and television director and writer born in New York City."
+                }
+              ],
+              "context_used": "=== Documents related to 'The Count of Monte Cristo (1943 film)' ===\n\n[Document 1 - Title: the count of monte cristo (1943 film)]\nContent: The Count of Monte Cristo is a 1943 French- Italian film directed by Robert Vernay with Ferruccio Cerio as the supervising director. Based on the classic novel\" Le Comte de Monte Cristo\" by Alexandre Dumas p\u00e8re, this two- part film stars Pierre Richard- Willm in the title role.\n\n\n=== Documents related to 'Reckless Age' ===\n\n[Document 1 - Title: reckless age]\nContent: Reckless Age is a 1944 American comedy film directed by Felix E. Feist and written by Gertrude Purcell and Henry Blankfort. The film stars Gloria Jean, Henry Stephenson, Kathleen Howard, Franklin Pangborn, Andrew Tombes, Marshall Thompson, Jane Darwell, Lloyd Corrigan, Judy Clark and Jack Gilford. The film was released on November 17, 1944, by Universal Pictures.\n\n\n=== Documents related to 'Robert Vernay' ===\n\n[Document 1 - Title: robert vernay]\nContent: Robert Vernay (May 30, 1907 in Paris \u2013 October 17, 1979 in Paris) was a French director and screenwriter.\n\n\n=== Documents related to 'Ferruccio Cerio' ===\n\n[Document 1 - Title: ferruccio cerio]\nContent: Ferruccio Cerio( 25 September 1904 \u2013 23 April 1963) was an Italian film writer and director.\n\n\n=== Documents related to 'Felix E. Feist' ===\n\n[Document 1 - Title: felix e. feist]\nContent: Felix Ellison Feist (February 28, 1910 \u2013 September 2, 1965) was an American film and television director and writer born in New York City."
+            }
+          }
+        },
+        "RLRAG+G": {
+          "result": "No",
+          "correct": false,
+          "details": {
+            "id": 10,
+            "type": "bridge_comparison",
+            "question": "Do both directors of films The Count of Monte Cristo (1943 film) and Reckless Age have the same nationality?",
+            "answer": "no",
+            "result": "No",
+            "mode": "recursive_labeled_rag+graph",
+            "llm_model": "openai/gpt-oss-120b:groq",
+            "entities": [
+              "The Count of Monte Cristo (1943 film)",
+              "Reckless Age"
+            ],
+            "retrieval_context": {
+              "answer": "No",
+              "entities_found": [
+                "The Count of Monte Cristo (1943 film)",
+                "Robert_Vernay",
+                "Emile the African",
+                "Comedy_film",
+                "Reckless Age",
+                "Robert Vernay",
+                "Ferruccio Cerio",
+                "Felix E. Feist"
+              ],
+              "total_chunks_retrieved": 9,
+              "source_documents": [
+                {
+                  "entity": "The Count of Monte Cristo (1943 film)",
+                  "chunk_id": "doc_3015593_chunk_0",
+                  "title": "the count of monte cristo (1943 film)",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "The Count of Monte Cristo is a 1943 French- Italian film directed by Robert Vernay with Ferruccio Cerio as the supervising director. Based on the classic novel\" Le Comte de Monte Cristo\" by Alexandre Dumas p\u00e8re, this two- part film stars Pierre Richard- Willm in the title role."
+                },
+                {
+                  "entity": "Robert_Vernay",
+                  "chunk_id": "doc_4281553_chunk_0",
+                  "title": "robert vernay",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Robert Vernay (May 30, 1907 in Paris \u2013 October 17, 1979 in Paris) was a French director and screenwriter."
+                },
+                {
+                  "entity": "Emile the African",
+                  "chunk_id": "doc_5507502_chunk_0",
+                  "title": "emile the african",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Emile the African (French: \u00c9mile l'Africain) is a 1949 French comedy film directed by Robert Vernay and starring Fernandel, Alexandre Rignault and No\u00eblle Norman."
+                },
+                {
+                  "entity": "Comedy_film",
+                  "chunk_id": "doc_4109227_chunk_0",
+                  "title": "comedy film",
+                  "chunk_index": 0,
+                  "total_chunks": 2,
+                  "content": "A comedy film is a genre of film in which the main emphasis is on humor. These films are designed to make the audience laugh through amusement and most often work by exaggerating characteristics for humorous effect. Films in this style traditionally have a happy ending (black comedy being an exception). One of the oldest genres in film \u2013 and derived from the classical comedy in theatre \u2013, some of the very first silent movies were comedies, as slapstick comedy often relies on visual depictions, without requiring sound. When sound films became more prevalent during the 1920s, comedy films took another swing, as laughter could result from burlesque situations but also dialogue. Comedy, compared with"
+                },
+                {
+                  "entity": "Comedy_film",
+                  "chunk_id": "doc_4109227_chunk_1",
+                  "title": "comedy film",
+                  "chunk_index": 1,
+                  "total_chunks": 2,
+                  "content": "result from burlesque situations but also dialogue. Comedy, compared with other film genres, puts much more focus on individual stars, with many former stand-up comics transitioning to the film industry due to their popularity. While many comic films are lighthearted stories with no intent other than to amuse, others contain political or social commentary (such as \"The King of Comedy\" and \"Wag the Dog\")."
+                },
+                {
+                  "entity": "Reckless Age",
+                  "chunk_id": "doc_5570506_chunk_0",
+                  "title": "reckless age",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Reckless Age is a 1944 American comedy film directed by Felix E. Feist and written by Gertrude Purcell and Henry Blankfort. The film stars Gloria Jean, Henry Stephenson, Kathleen Howard, Franklin Pangborn, Andrew Tombes, Marshall Thompson, Jane Darwell, Lloyd Corrigan, Judy Clark and Jack Gilford. The film was released on November 17, 1944, by Universal Pictures."
+                },
+                {
+                  "entity": "Robert Vernay",
+                  "chunk_id": "doc_4281553_chunk_0",
+                  "title": "robert vernay",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Robert Vernay (May 30, 1907 in Paris \u2013 October 17, 1979 in Paris) was a French director and screenwriter."
+                },
+                {
+                  "entity": "Ferruccio Cerio",
+                  "chunk_id": "doc_2994927_chunk_0",
+                  "title": "ferruccio cerio",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Ferruccio Cerio( 25 September 1904 \u2013 23 April 1963) was an Italian film writer and director."
+                },
+                {
+                  "entity": "Felix E. Feist",
+                  "chunk_id": "doc_873074_chunk_0",
+                  "title": "felix e. feist",
+                  "chunk_index": 0,
+                  "total_chunks": 1,
+                  "content": "Felix Ellison Feist (February 28, 1910 \u2013 September 2, 1965) was an American film and television director and writer born in New York City."
+                }
+              ],
+              "context_used": "=== Documents related to 'The Count of Monte Cristo (1943 film)' ===\n\n[Document 1 - Title: the count of monte cristo (1943 film)]\nContent: The Count of Monte Cristo is a 1943 French- Italian film directed by Robert Vernay with Ferruccio Cerio as the supervising director. Based on the classic novel\" Le Comte de Monte Cristo\" by Alexandre Dumas p\u00e8re, this two- part film stars Pierre Richard- Willm in the title role.\n\n\n=== Documents related to 'Robert_Vernay' ===\n\n[Document 1 - Title: robert vernay]\nContent: Robert Vernay (May 30, 1907 in Paris \u2013 October 17, 1979 in Paris) was a French director and screenwriter.\n\n\n=== Documents related to 'Emile the African' ===\n\n[Document 1 - Title: emile the african]\nContent: Emile the African (French: \u00c9mile l'Africain) is a 1949 French comedy film directed by Robert Vernay and starring Fernandel, Alexandre Rignault and No\u00eblle Norman.\n\n\n=== Documents related to 'Comedy_film' ===\n\n[Document 1 - Title: comedy film]\nContent: A comedy film is a genre of film in which the main emphasis is on humor. These films are designed to make the audience laugh through amusement and most often work by exaggerating characteristics for humorous effect. Films in this style traditionally have a happy ending (black comedy being an exception). One of the oldest genres in film \u2013 and derived from the classical comedy in theatre \u2013, some of the very first silent movies were comedies, as slapstick comedy often relies on visual depictions, without requiring sound. When sound films became more prevalent during the 1920s, comedy films took another swing, as laughter could result from burlesque situations but also dialogue. Comedy, compared with\n\n\n[Document 2 - Title: comedy film]\nContent: result from burlesque situations but also dialogue. Comedy, compared with other film genres, puts much more focus on individual stars, with many former stand-up comics transitioning to the film industry due to their popularity. While many comic films are lighthearted stories with no intent other than to amuse, others contain political or social commentary (such as \"The King of Comedy\" and \"Wag the Dog\").\n\n\n=== Documents related to 'Reckless Age' ===\n\n[Document 1 - Title: reckless age]\nContent: Reckless Age is a 1944 American comedy film directed by Felix E. Feist and written by Gertrude Purcell and Henry Blankfort. The film stars Gloria Jean, Henry Stephenson, Kathleen Howard, Franklin Pangborn, Andrew Tombes, Marshall Thompson, Jane Darwell, Lloyd Corrigan, Judy Clark and Jack Gilford. The film was released on November 17, 1944, by Universal Pictures.\n\n\n=== Documents related to 'Robert Vernay' ===\n\n[Document 1 - Title: robert vernay]\nContent: Robert Vernay (May 30, 1907 in Paris \u2013 October 17, 1979 in Paris) was a French director and screenwriter.\n\n\n=== Documents related to 'Ferruccio Cerio' ===\n\n[Document 1 - Title: ferruccio cerio]\nContent: Ferruccio Cerio( 25 September 1904 \u2013 23 April 1963) was an Italian film writer and director.\n\n\n=== Documents related to 'Felix E. Feist' ===\n\n[Document 1 - Title: felix e. feist]\nContent: Felix Ellison Feist (February 28, 1910 \u2013 September 2, 1965) was an American film and television director and writer born in New York City."
+            }
+          }
+        }
+      }
+  },
+]

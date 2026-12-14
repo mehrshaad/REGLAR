@@ -1,0 +1,40 @@
+Extract the entities that the question requires information about in order to answer it.
+Entities may include people, locations, organizations, works (films, books,
+albums, songs, TV shows), events, cities, countries, or any other proper named entities.
+Do not extract generic categories, adjectives, descriptive phrases, or role/relation
+words (e.g., "the director of", "an American musician").
+Only extract the concrete named entities referenced in the question.
+If the question contains no proper named entities, do NOT return an empty list — instead return the most distinctive descriptive noun phrases from the question (stripped of leading articles and relation words), so the retriever still has something to anchor on.
+Return them as a list. No explanations.
+
+---
+
+Examples
+
+Q: Which tennis player, Cyril Suk or Christo van Rensburg, won one Grand Slam men's doubles title and four Grand Slam mixed doubles titles during his career?
+Entities:
+
+[Cyril Suk, Christo van Rensburg]
+
+---
+
+Q: Which team, controlled by the Royal Spanish Football Federation, played in the 2015 Final of the 2015 UEFA European Under-19 Championship?
+Entities:
+
+[Royal Spanish Football Federation, 2015 UEFA European Under-19 Championship]
+
+---
+
+Q: Cher was also known as what?
+Entities:
+
+[Cher]
+
+---
+
+Q: What is the religious organization led by an American musician, writer, and convicted child molester born in 1945?
+Entities:
+
+[American musician writer convicted child molester born 1945, religious organization]
+
+---

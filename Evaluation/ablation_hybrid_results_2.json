@@ -1,0 +1,8022 @@
+{
+  "HotpotQA": {
+    "labeled_rag": [
+      {
+        "qid": "5a8341c255429954d2e2ec6e",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ac3c1805542995ef918c21f",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a8b2dc055429950cd6afc62",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a83aaeb5542996488c2e483",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.2857142857142857,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ab33ef955429969a97a810e",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae206c45542994d89d5b311",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.28571428571428575,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7525405542993748c897ce",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ab7e4dc5542995dae37e9df",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a8a0ed55542992e4fca84e8",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a72dcb45542992359bc31af",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ab6a78b554299710c8d1f28",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae1f4cb554299234fd0436d",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7587705542992db9473674",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7ca98f55429935c91b5288",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae3a8985542992f92d82329",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae7eefd554299540e5a56b6",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae122465542997b2ef7d0f4",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a79186f55429907847277af",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a79f37a5542996a35c17045",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.1,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a713ea95542994082a3e6e4",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a83c3275542996488c2e4be",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6666666666666665,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5abc32cb55429959677d6a40",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7e43c9554299495941995a",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.11428571428571428,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ab700ca5542991d32223736",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a760ab65542994ccc918697",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ab4e48655429942dd415f9c",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ac3b0885542995ef918c1f8",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5abc3f505542993a06baf8b2",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae08a0455429924de1b70fc",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ab45a0b5542991779162c7e",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7350585542992359bc32f9",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7a5b3a5542996c55b2dd71",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ac2ca84554299218029db55",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5abbdc3f55429931dba145af",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.11764705882352941,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a73aeb855429908901be311",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae532f85542990ba0bbb20a",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a8b84905542997f31a41d5d",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae788fa55429952e35ea964",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ab56db7554299494045efc6",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae45b6b55429970de88d943",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ade3e69554299728e26c68d",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a81ed345542995ce29dcc85",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.10526315789473684,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a8b452655429971feec468e",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.5714285714285715,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7c762d55429935c91b51c7",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a72334755429971e9dc934c",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae612f3554299546bf83065",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7d2aa05542995f4f40221f",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.10810810810810813,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ab322b1554299194fa93570",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5abd36165542993062266bfb",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae1afe9554299234fd042c6",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a776f8555429972597f1534",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7fa2ad5542994857a76792",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.14285714285714285,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5adccf645542990d50227d32",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.039999999999999994,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae74818554299572ea547ad",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.10344827586206896,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7776b955429967ab10519e",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5adbda2755429944faac2385",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a90386455429916514e7435",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a9064c755429916514e74a6",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae6dd745542996d980e7ca0",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a8b8f5b55429949d91db5e1",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a81108855429926c1cdace2",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.11764705882352941,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5adc8977554299438c868de2",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.049999999999999996,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7b1e22554299042af8f6e4",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a74581555429979e2882912",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a79ad485542994bb9457036",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ac264195542992f1f2b38a5",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ac532335542994611c8b41c",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7248665542990c210a40b1",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5abbda84554299642a094b5b",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae798ce55429952e35ea995",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae5b255554299546bf82f2c",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a77ad2f55429967ab105225",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.16666666666666669,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7b88a85542995eb53be954",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a77388e55429966f1a36cb1",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7499eb55429929fddd8470",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a835a7b554299123d8c20fc",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae14def55429901ffe4ae4a",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a78dc4d55429970f5fffdb6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a888abc5542997e5c09a604",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7222b155429971e9dc92c4",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a793f505542994bb9456fd1",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7c43c65542990527d5547e",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a80a587554299485f598676",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a8081975542992097ad2fef",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a90ab995542990a98493683",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5adc0f8d55429947ff1738ef",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7345185542992359bc32cb",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7e3a3f5542995ed0d166dd",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ac3126f5542995ef918c0e8",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a734acf5542991f9a20c6ec",
+        "type": "comparison",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a77a7695542997042120ac4",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a78daf855429970f5fffdae",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a8c49655542995e66a47598",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ab29624554299545a2cf9b5",
+        "type": "comparison",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ac0d1555542997d64295a5d",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ab285d1554299449642c8dd",
+        "type": "comparison",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7b66135542997c3ec97145",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5aba9e235542994dbf019984",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a840e8a5542992ef85e239e",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a8c4c5f554299585d9e3651",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      }
+    ],
+    "recursive_labeled_rag_dconv": [
+      {
+        "qid": "5a8341c255429954d2e2ec6e",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5ac3c1805542995ef918c21f",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5a8b2dc055429950cd6afc62",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5a83aaeb5542996488c2e483",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5ab33ef955429969a97a810e",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5ae206c45542994d89d5b311",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.28571428571428575,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a7525405542993748c897ce",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5ab7e4dc5542995dae37e9df",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a8a0ed55542992e4fca84e8",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a72dcb45542992359bc31af",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ab6a78b554299710c8d1f28",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ae1f4cb554299234fd0436d",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a7587705542992db9473674",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a7ca98f55429935c91b5288",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ae3a8985542992f92d82329",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5ae7eefd554299540e5a56b6",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5ae122465542997b2ef7d0f4",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6,
+        "full": false,
+        "cov": 0.5,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5a79186f55429907847277af",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a79f37a5542996a35c17045",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.8571428571428571,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5a713ea95542994082a3e6e4",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a83c3275542996488c2e4be",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5abc32cb55429959677d6a40",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a7e43c9554299495941995a",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0606060606060606,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ab700ca5542991d32223736",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "5a760ab65542994ccc918697",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5ab4e48655429942dd415f9c",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5ac3b0885542995ef918c1f8",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5abc3f505542993a06baf8b2",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ae08a0455429924de1b70fc",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ab45a0b5542991779162c7e",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a7350585542992359bc32f9",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a7a5b3a5542996c55b2dd71",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5ac2ca84554299218029db55",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5abbdc3f55429931dba145af",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.08333333333333334,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a73aeb855429908901be311",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ae532f85542990ba0bbb20a",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a8b84905542997f31a41d5d",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5ae788fa55429952e35ea964",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ab56db7554299494045efc6",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5ae45b6b55429970de88d943",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5ade3e69554299728e26c68d",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a81ed345542995ce29dcc85",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.4444444444444444,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a8b452655429971feec468e",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.5714285714285715,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a7c762d55429935c91b51c7",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.09999999999999999,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a72334755429971e9dc934c",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.4,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ae612f3554299546bf83065",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a7d2aa05542995f4f40221f",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.08,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ab322b1554299194fa93570",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5abd36165542993062266bfb",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5ae1afe9554299234fd042c6",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5a776f8555429972597f1534",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a7fa2ad5542994857a76792",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.14285714285714285,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5adccf645542990d50227d32",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.04545454545454545,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ae74818554299572ea547ad",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.923076923076923,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5a7776b955429967ab10519e",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5adbda2755429944faac2385",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a90386455429916514e7435",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a9064c755429916514e74a6",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 4,
+        "calls": 7
+      },
+      {
+        "qid": "5ae6dd745542996d980e7ca0",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a8b8f5b55429949d91db5e1",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a81108855429926c1cdace2",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5adc8977554299438c868de2",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5a7b1e22554299042af8f6e4",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a74581555429979e2882912",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a79ad485542994bb9457036",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.42857142857142855,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5ac264195542992f1f2b38a5",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5ac532335542994611c8b41c",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a7248665542990c210a40b1",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5abbda84554299642a094b5b",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5ae798ce55429952e35ea995",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": false,
+        "cov": 0.5,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "5ae5b255554299546bf82f2c",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a77ad2f55429967ab105225",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.16666666666666669,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a7b88a85542995eb53be954",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5a77388e55429966f1a36cb1",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a7499eb55429929fddd8470",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a835a7b554299123d8c20fc",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ae14def55429901ffe4ae4a",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a78dc4d55429970f5fffdb6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a888abc5542997e5c09a604",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a7222b155429971e9dc92c4",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a793f505542994bb9456fd1",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a7c43c65542990527d5547e",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a80a587554299485f598676",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a8081975542992097ad2fef",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a90ab995542990a98493683",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5adc0f8d55429947ff1738ef",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a7345185542992359bc32cb",
+        "type": "comparison",
+        "em": 0.0,
+        "f1": 0.11764705882352941,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a7e3a3f5542995ed0d166dd",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ac3126f5542995ef918c0e8",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a734acf5542991f9a20c6ec",
+        "type": "comparison",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a77a7695542997042120ac4",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a78daf855429970f5fffdae",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a8c49655542995e66a47598",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ab29624554299545a2cf9b5",
+        "type": "comparison",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ac0d1555542997d64295a5d",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ab285d1554299449642c8dd",
+        "type": "comparison",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a7b66135542997c3ec97145",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5aba9e235542994dbf019984",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a840e8a5542992ef85e239e",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a8c4c5f554299585d9e3651",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      }
+    ],
+    "labeled_rag+hybrid": [
+      {
+        "qid": "5a8341c255429954d2e2ec6e",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ac3c1805542995ef918c21f",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a8b2dc055429950cd6afc62",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a83aaeb5542996488c2e483",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ab33ef955429969a97a810e",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae206c45542994d89d5b311",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.28571428571428575,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7525405542993748c897ce",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ab7e4dc5542995dae37e9df",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a8a0ed55542992e4fca84e8",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a72dcb45542992359bc31af",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ab6a78b554299710c8d1f28",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae1f4cb554299234fd0436d",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7587705542992db9473674",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7ca98f55429935c91b5288",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae3a8985542992f92d82329",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae7eefd554299540e5a56b6",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae122465542997b2ef7d0f4",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a79186f55429907847277af",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a79f37a5542996a35c17045",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a713ea95542994082a3e6e4",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a83c3275542996488c2e4be",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6666666666666665,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5abc32cb55429959677d6a40",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7e43c9554299495941995a",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0909090909090909,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ab700ca5542991d32223736",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.8571428571428571,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a760ab65542994ccc918697",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ab4e48655429942dd415f9c",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ac3b0885542995ef918c1f8",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5abc3f505542993a06baf8b2",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae08a0455429924de1b70fc",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ab45a0b5542991779162c7e",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7350585542992359bc32f9",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7a5b3a5542996c55b2dd71",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ac2ca84554299218029db55",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5abbdc3f55429931dba145af",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.05714285714285715,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a73aeb855429908901be311",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae532f85542990ba0bbb20a",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a8b84905542997f31a41d5d",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae788fa55429952e35ea964",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ab56db7554299494045efc6",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae45b6b55429970de88d943",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ade3e69554299728e26c68d",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a81ed345542995ce29dcc85",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.1111111111111111,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a8b452655429971feec468e",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.5714285714285715,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7c762d55429935c91b51c7",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.10526315789473684,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a72334755429971e9dc934c",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae612f3554299546bf83065",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7d2aa05542995f4f40221f",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.08,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ab322b1554299194fa93570",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5abd36165542993062266bfb",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae1afe9554299234fd042c6",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a776f8555429972597f1534",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7fa2ad5542994857a76792",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.14285714285714285,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5adccf645542990d50227d32",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae74818554299572ea547ad",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7776b955429967ab10519e",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5adbda2755429944faac2385",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a90386455429916514e7435",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.05263157894736842,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a9064c755429916514e74a6",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae6dd745542996d980e7ca0",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a8b8f5b55429949d91db5e1",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a81108855429926c1cdace2",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5adc8977554299438c868de2",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.16666666666666666,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7b1e22554299042af8f6e4",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a74581555429979e2882912",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a79ad485542994bb9457036",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ac264195542992f1f2b38a5",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ac532335542994611c8b41c",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7248665542990c210a40b1",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5abbda84554299642a094b5b",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.07142857142857142,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae798ce55429952e35ea995",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.05555555555555555,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae5b255554299546bf82f2c",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a77ad2f55429967ab105225",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.16666666666666669,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7b88a85542995eb53be954",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a77388e55429966f1a36cb1",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7499eb55429929fddd8470",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a835a7b554299123d8c20fc",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ae14def55429901ffe4ae4a",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a78dc4d55429970f5fffdb6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a888abc5542997e5c09a604",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7222b155429971e9dc92c4",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a793f505542994bb9456fd1",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7c43c65542990527d5547e",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a80a587554299485f598676",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a8081975542992097ad2fef",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a90ab995542990a98493683",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5adc0f8d55429947ff1738ef",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7345185542992359bc32cb",
+        "type": "comparison",
+        "em": 0.0,
+        "f1": 0.08333333333333333,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7e3a3f5542995ed0d166dd",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ac3126f5542995ef918c0e8",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a734acf5542991f9a20c6ec",
+        "type": "comparison",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a77a7695542997042120ac4",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a78daf855429970f5fffdae",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a8c49655542995e66a47598",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ab29624554299545a2cf9b5",
+        "type": "comparison",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ac0d1555542997d64295a5d",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5ab285d1554299449642c8dd",
+        "type": "comparison",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a7b66135542997c3ec97145",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5aba9e235542994dbf019984",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a840e8a5542992ef85e239e",
+        "type": "comparison",
+        "em": 0.0,
+        "f1": 0.05882352941176471,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5a8c4c5f554299585d9e3651",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      }
+    ],
+    "recursive_labeled_rag_dconv+hybrid": [
+      {
+        "qid": "5a8341c255429954d2e2ec6e",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5ac3c1805542995ef918c21f",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5a8b2dc055429950cd6afc62",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5a83aaeb5542996488c2e483",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5ab33ef955429969a97a810e",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5ae206c45542994d89d5b311",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.35294117647058826,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a7525405542993748c897ce",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5ab7e4dc5542995dae37e9df",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a8a0ed55542992e4fca84e8",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a72dcb45542992359bc31af",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ab6a78b554299710c8d1f28",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.07594936708860758,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ae1f4cb554299234fd0436d",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a7587705542992db9473674",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a7ca98f55429935c91b5288",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ae3a8985542992f92d82329",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5ae7eefd554299540e5a56b6",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5ae122465542997b2ef7d0f4",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.4000000000000001,
+        "full": false,
+        "cov": 0.5,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5a79186f55429907847277af",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a79f37a5542996a35c17045",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.8571428571428571,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5a713ea95542994082a3e6e4",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a83c3275542996488c2e4be",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6666666666666665,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5abc32cb55429959677d6a40",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a7e43c9554299495941995a",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ab700ca5542991d32223736",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "5a760ab65542994ccc918697",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5ab4e48655429942dd415f9c",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5ac3b0885542995ef918c1f8",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5abc3f505542993a06baf8b2",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ae08a0455429924de1b70fc",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ab45a0b5542991779162c7e",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.11764705882352941,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a7350585542992359bc32f9",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a7a5b3a5542996c55b2dd71",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5ac2ca84554299218029db55",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5abbdc3f55429931dba145af",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.04651162790697674,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a73aeb855429908901be311",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ae532f85542990ba0bbb20a",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a8b84905542997f31a41d5d",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5ae788fa55429952e35ea964",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ab56db7554299494045efc6",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5ae45b6b55429970de88d943",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5ade3e69554299728e26c68d",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a81ed345542995ce29dcc85",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.4444444444444444,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a8b452655429971feec468e",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.5714285714285715,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a7c762d55429935c91b51c7",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a72334755429971e9dc934c",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.4,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ae612f3554299546bf83065",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a7d2aa05542995f4f40221f",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.03636363636363636,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ab322b1554299194fa93570",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5abd36165542993062266bfb",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5ae1afe9554299234fd042c6",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5a776f8555429972597f1534",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a7fa2ad5542994857a76792",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.14285714285714285,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5adccf645542990d50227d32",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.058823529411764705,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ae74818554299572ea547ad",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5a7776b955429967ab10519e",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5adbda2755429944faac2385",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a90386455429916514e7435",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a9064c755429916514e74a6",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 4,
+        "calls": 7
+      },
+      {
+        "qid": "5ae6dd745542996d980e7ca0",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a8b8f5b55429949d91db5e1",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a81108855429926c1cdace2",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.4,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5adc8977554299438c868de2",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.03773584905660377,
+        "full": false,
+        "cov": 0.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5a7b1e22554299042af8f6e4",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a74581555429979e2882912",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a79ad485542994bb9457036",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.42857142857142855,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5ac264195542992f1f2b38a5",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5ac532335542994611c8b41c",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a7248665542990c210a40b1",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5abbda84554299642a094b5b",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5ae798ce55429952e35ea995",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": false,
+        "cov": 0.5,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "5ae5b255554299546bf82f2c",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a77ad2f55429967ab105225",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.16666666666666669,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a7b88a85542995eb53be954",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "5a77388e55429966f1a36cb1",
+        "type": "bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a7499eb55429929fddd8470",
+        "type": "bridge",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a835a7b554299123d8c20fc",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ae14def55429901ffe4ae4a",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a78dc4d55429970f5fffdb6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a888abc5542997e5c09a604",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a7222b155429971e9dc92c4",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a793f505542994bb9456fd1",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a7c43c65542990527d5547e",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a80a587554299485f598676",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a8081975542992097ad2fef",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a90ab995542990a98493683",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5adc0f8d55429947ff1738ef",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a7345185542992359bc32cb",
+        "type": "comparison",
+        "em": 0.0,
+        "f1": 0.034482758620689655,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a7e3a3f5542995ed0d166dd",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ac3126f5542995ef918c0e8",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a734acf5542991f9a20c6ec",
+        "type": "comparison",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a77a7695542997042120ac4",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a78daf855429970f5fffdae",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a8c49655542995e66a47598",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ab29624554299545a2cf9b5",
+        "type": "comparison",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ac0d1555542997d64295a5d",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5ab285d1554299449642c8dd",
+        "type": "comparison",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "5a7b66135542997c3ec97145",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5aba9e235542994dbf019984",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a840e8a5542992ef85e239e",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5a8c4c5f554299585d9e3651",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      }
+    ]
+  },
+  "MuSiQue": {
+    "labeled_rag": [
+      {
+        "qid": "2hop__327688_56873",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__510860_22402",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.24000000000000002,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__682872_516436",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__41158_35123",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__418941_429437",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.4,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__391857_162018",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__821197_368148",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__458131_174974",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__50199_59409",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__363216_787353",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__259267_22402",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__24697_634490",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__736167_74735",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__15416_58040",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__802991_443552",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__31094_31122",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__144784_623159",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__398344_439882",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__124592_402641",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.4,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__669160_139339",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__809785_606637",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__147171_27537",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.14814814814814814,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__20536_96912",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__144763_599630",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__80673_510545",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__158010_58067",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__75169_92673",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__543050_245420",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__25797_25855",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__442175_56873",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__128342_375952",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.3333333333333333,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__2613_59409",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__21075_5028",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__17854_17873",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.923076923076923,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__835710_7298",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__586343_83289",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__61664_786853",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__753260_71701",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.2222222222222222,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__24661_66233",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.4,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__83405_158262",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__82051_7298",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__238499_431914",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__256336_714772",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__829358_754719",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__25788_25855",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__391258_161450",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__149983_108549",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__42578_55840",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__77134_88165",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__37656_160040",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__719184_55227",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__21103_16335",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.11764705882352941,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__788306_131879",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__88834_425488",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__647996_551681",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__517145_367341",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.05405405405405405,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__84439_482364",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__123145_80420",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__286621_67370",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__486314_544665",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.4,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__80_59409",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__81659_52835",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__280834_547811_41132",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__617062_127905_87812",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__558449_503371_21711",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.1224489795918367,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__102087_214799_259594",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__857241_503371_21711",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop2__60649_90098_10557",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__664835_650651_7262",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop2__57186_89048_66294",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop2__132957_800948_40768",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop2__69814_76873_64554",
+        "type": "3hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__857_846_7887",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__305566_568433_47686",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop2__27069_92991_76291",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop2__304722_372858_63959",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__694534_160088_73916",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__836699_15840_36014",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.4,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop2__132957_483843_40768",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__132968_40769_64047",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__462125_538202_84283",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__152880_131926_89261",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__128554_39743_24526",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__106239_650651_7262",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop2__668732_223623_162182",
+        "type": "3hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop2__104979_23308_28343",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__765565_326948_78782",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop1__562740_49925_13759_736921",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop2__161324_14670_8987_8529",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.25,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop1__161765_53706_795904_580996",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop1__463635_624859_355213_203322",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.07407407407407407,
+        "full": false,
+        "cov": 0.25,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop1__145494_698949_157828_162309",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop1__606685_508773_85832_745702",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.25,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop1__145087_32392_823060_610794",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": false,
+        "cov": 0.25,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop2__103790_14670_8987_8529",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop1__752321_153080_159767_81096",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop3__130276_29339_508306_70744",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.038461538461538464,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop1__118068_582428_157828_162309",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.25,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop3__129456_29339_508306_70744",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop1__131820_59747_211319_557671",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.4,
+        "full": false,
+        "cov": 0.25,
+        "depth": 0,
+        "calls": 2
+      }
+    ],
+    "recursive_labeled_rag_dconv": [
+      {
+        "qid": "2hop__327688_56873",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__510860_22402",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.42857142857142855,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__682872_516436",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__41158_35123",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__418941_429437",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.4,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "2hop__391857_162018",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "2hop__821197_368148",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__458131_174974",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__50199_59409",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__363216_787353",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__259267_22402",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__24697_634490",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__736167_74735",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__15416_58040",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "2hop__802991_443552",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__31094_31122",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__144784_623159",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "2hop__398344_439882",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__124592_402641",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.4444444444444445,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__669160_139339",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.761904761904762,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "2hop__809785_606637",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__147171_27537",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__20536_96912",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__144763_599630",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__80673_510545",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__158010_58067",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0909090909090909,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__75169_92673",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "2hop__543050_245420",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.4,
+        "full": true,
+        "cov": 1.0,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "2hop__25797_25855",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__442175_56873",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__128342_375952",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.3333333333333333,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__2613_59409",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__21075_5028",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__17854_17873",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.7499999999999999,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__835710_7298",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__586343_83289",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "2hop__61664_786853",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__753260_71701",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.33333333333333337,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__24661_66233",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.4,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__83405_158262",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "2hop__82051_7298",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__238499_431914",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "2hop__256336_714772",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__829358_754719",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__25788_25855",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__391258_161450",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.7368421052631579,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "2hop__149983_108549",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__42578_55840",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__77134_88165",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "2hop__37656_160040",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__719184_55227",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__21103_16335",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.11111111111111112,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__788306_131879",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__88834_425488",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__647996_551681",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__517145_367341",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.05405405405405405,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__84439_482364",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__123145_80420",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__286621_67370",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__486314_544665",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.42857142857142855,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__80_59409",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__81659_52835",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop1__280834_547811_41132",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop1__617062_127905_87812",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop1__558449_503371_21711",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.05714285714285715,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "3hop1__102087_214799_259594",
+        "type": "3hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "3hop1__857241_503371_21711",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.03278688524590164,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop2__60649_90098_10557",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop1__664835_650651_7262",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "3hop2__57186_89048_66294",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop2__132957_800948_40768",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop2__69814_76873_64554",
+        "type": "3hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "3hop1__857_846_7887",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop1__305566_568433_47686",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop2__27069_92991_76291",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop2__304722_372858_63959",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop1__694534_160088_73916",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "3hop1__836699_15840_36014",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.4,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop2__132957_483843_40768",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop1__132968_40769_64047",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.25,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "3hop1__462125_538202_84283",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop1__152880_131926_89261",
+        "type": "3hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop1__128554_39743_24526",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "3hop1__106239_650651_7262",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "3hop2__668732_223623_162182",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop2__104979_23308_28343",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop1__765565_326948_78782",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0588235294117647,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "4hop1__562740_49925_13759_736921",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "4hop2__161324_14670_8987_8529",
+        "type": "4hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.25,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "4hop1__161765_53706_795904_580996",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "4hop1__463635_624859_355213_203322",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.25,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "4hop1__145494_698949_157828_162309",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "4hop1__606685_508773_85832_745702",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.25,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "4hop1__145087_32392_823060_610794",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.10714285714285714,
+        "full": false,
+        "cov": 0.25,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "4hop2__103790_14670_8987_8529",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.021052631578947368,
+        "full": false,
+        "cov": 0.5,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "4hop1__752321_153080_159767_81096",
+        "type": "4hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "4hop3__130276_29339_508306_70744",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.08333333333333334,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "4hop1__118068_582428_157828_162309",
+        "type": "4hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.75,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "4hop3__129456_29339_508306_70744",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.04081632653061225,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "4hop1__131820_59747_211319_557671",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.044444444444444446,
+        "full": false,
+        "cov": 0.5,
+        "depth": 2,
+        "calls": 5
+      }
+    ],
+    "labeled_rag+hybrid": [
+      {
+        "qid": "2hop__327688_56873",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__510860_22402",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.2857142857142857,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__682872_516436",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__41158_35123",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__418941_429437",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.4,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__391857_162018",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__821197_368148",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__458131_174974",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__50199_59409",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__363216_787353",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__259267_22402",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.19354838709677416,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__24697_634490",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__736167_74735",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__15416_58040",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__802991_443552",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__31094_31122",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__144784_623159",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__398344_439882",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__124592_402641",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.3076923076923077,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__669160_139339",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__809785_606637",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__147171_27537",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.14285714285714285,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__20536_96912",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__144763_599630",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__80673_510545",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__158010_58067",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__75169_92673",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__543050_245420",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__25797_25855",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__442175_56873",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__128342_375952",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.3333333333333333,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__2613_59409",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__21075_5028",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__17854_17873",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.7499999999999999,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__835710_7298",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__586343_83289",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__61664_786853",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__753260_71701",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.28571428571428575,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__24661_66233",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.4,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__83405_158262",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__82051_7298",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__238499_431914",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__256336_714772",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__829358_754719",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__25788_25855",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__391258_161450",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__149983_108549",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__42578_55840",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__77134_88165",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__37656_160040",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__719184_55227",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__21103_16335",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__788306_131879",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__88834_425488",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__647996_551681",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__517145_367341",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.08695652173913042,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__84439_482364",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__123145_80420",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__286621_67370",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__486314_544665",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.42857142857142855,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__80_59409",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.04651162790697674,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2hop__81659_52835",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__280834_547811_41132",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__617062_127905_87812",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__558449_503371_21711",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.06349206349206349,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__102087_214799_259594",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__857241_503371_21711",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.09523809523809523,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop2__60649_90098_10557",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__664835_650651_7262",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop2__57186_89048_66294",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop2__132957_800948_40768",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop2__69814_76873_64554",
+        "type": "3hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__857_846_7887",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__305566_568433_47686",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop2__27069_92991_76291",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop2__304722_372858_63959",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__694534_160088_73916",
+        "type": "3hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__836699_15840_36014",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.4,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop2__132957_483843_40768",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__132968_40769_64047",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.05555555555555555,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__462125_538202_84283",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__152880_131926_89261",
+        "type": "3hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__128554_39743_24526",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__106239_650651_7262",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop2__668732_223623_162182",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.4,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop2__104979_23308_28343",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3hop1__765565_326948_78782",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop1__562740_49925_13759_736921",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop2__161324_14670_8987_8529",
+        "type": "4hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop1__161765_53706_795904_580996",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop1__463635_624859_355213_203322",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": false,
+        "cov": 0.25,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop1__145494_698949_157828_162309",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop1__606685_508773_85832_745702",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop1__145087_32392_823060_610794",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.13333333333333336,
+        "full": false,
+        "cov": 0.25,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop2__103790_14670_8987_8529",
+        "type": "4hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.75,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop1__752321_153080_159767_81096",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop3__130276_29339_508306_70744",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.03508771929824561,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop1__118068_582428_157828_162309",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.25,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop3__129456_29339_508306_70744",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.056338028169014086,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4hop1__131820_59747_211319_557671",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.4,
+        "full": false,
+        "cov": 0.25,
+        "depth": 0,
+        "calls": 2
+      }
+    ],
+    "recursive_labeled_rag_dconv+hybrid": [
+      {
+        "qid": "2hop__327688_56873",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__510860_22402",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.33333333333333337,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__682872_516436",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__41158_35123",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__418941_429437",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.4,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "2hop__391857_162018",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "2hop__821197_368148",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__458131_174974",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__50199_59409",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__363216_787353",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__259267_22402",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.08333333333333333,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__24697_634490",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__736167_74735",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__15416_58040",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "2hop__802991_443552",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__31094_31122",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__144784_623159",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.5714285714285715,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "2hop__398344_439882",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__124592_402641",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__669160_139339",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.7692307692307693,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "2hop__809785_606637",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__147171_27537",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.14285714285714285,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__20536_96912",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.8571428571428571,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__144763_599630",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__80673_510545",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__158010_58067",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__75169_92673",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "2hop__543050_245420",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.4,
+        "full": true,
+        "cov": 1.0,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "2hop__25797_25855",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__442175_56873",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__128342_375952",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.3333333333333333,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__2613_59409",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__21075_5028",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__17854_17873",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.34285714285714286,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__835710_7298",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__586343_83289",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "2hop__61664_786853",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__753260_71701",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.28571428571428575,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__24661_66233",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.4,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__83405_158262",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "2hop__82051_7298",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__238499_431914",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "2hop__256336_714772",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__829358_754719",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__25788_25855",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__391258_161450",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.7368421052631579,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "2hop__149983_108549",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__42578_55840",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__77134_88165",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "2hop__37656_160040",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__719184_55227",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__21103_16335",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__788306_131879",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__88834_425488",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__647996_551681",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__517145_367341",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.05555555555555555,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__84439_482364",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__123145_80420",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__286621_67370",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__486314_544665",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.35294117647058826,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2hop__80_59409",
+        "type": "2hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2hop__81659_52835",
+        "type": "2hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop1__280834_547811_41132",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop1__617062_127905_87812",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop1__558449_503371_21711",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "3hop1__102087_214799_259594",
+        "type": "3hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "3hop1__857241_503371_21711",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0625,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop2__60649_90098_10557",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop1__664835_650651_7262",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "3hop2__57186_89048_66294",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop2__132957_800948_40768",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop2__69814_76873_64554",
+        "type": "3hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "3hop1__857_846_7887",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop1__305566_568433_47686",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop2__27069_92991_76291",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop2__304722_372858_63959",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop1__694534_160088_73916",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "3hop1__836699_15840_36014",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.4,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop2__132957_483843_40768",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop1__132968_40769_64047",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "3hop1__462125_538202_84283",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop1__152880_131926_89261",
+        "type": "3hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop1__128554_39743_24526",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "3hop1__106239_650651_7262",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "3hop2__668732_223623_162182",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop2__104979_23308_28343",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.6666666666666666,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3hop1__765565_326948_78782",
+        "type": "3hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.3333333333333333,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "4hop1__562740_49925_13759_736921",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "4hop2__161324_14670_8987_8529",
+        "type": "4hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "4hop1__161765_53706_795904_580996",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "4hop1__463635_624859_355213_203322",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.05555555555555555,
+        "full": false,
+        "cov": 0.25,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "4hop1__145494_698949_157828_162309",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "4hop1__606685_508773_85832_745702",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.039999999999999994,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "4hop1__145087_32392_823060_610794",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": false,
+        "cov": 0.25,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "4hop2__103790_14670_8987_8529",
+        "type": "4hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.75,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "4hop1__752321_153080_159767_81096",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "4hop3__130276_29339_508306_70744",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.045454545454545456,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "4hop1__118068_582428_157828_162309",
+        "type": "4hop",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.75,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "4hop3__129456_29339_508306_70744",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "4hop1__131820_59747_211319_557671",
+        "type": "4hop",
+        "em": 0.0,
+        "f1": 0.4,
+        "full": false,
+        "cov": 0.5,
+        "depth": 2,
+        "calls": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,1151 @@
+[
+    {
+        "question": "Do both films Bermuda Mystery and Mafia! have the directors that share the same nationality?",
+        "answer": "yes",
+        "type": "bridge_comparison",
+        "results": {
+        "RAG": {
+            "result": "Unknown",
+            "correct": false,
+            "details": {
+            "id": 39,
+            "type": "bridge_comparison",
+            "question": "Do both films Bermuda Mystery and Mafia! have the directors that share the same nationality?",
+            "answer": "yes",
+            "result": "Unknown",
+            "mode": "rag",
+            "llm_model": "openai/gpt-oss-120b:groq",
+            "entities": [],
+            "retrieval_context": {
+                "answer": "Unknown",
+                "source_documents": [
+                {
+                    "chunk_id": "doc_4199079_chunk_0",
+                    "title": "list of irish film directors",
+                    "similarity_score": 0.0733400583,
+                    "content": "This is a list of Irish film directors."
+                },
+                {
+                    "chunk_id": "doc_1375365_chunk_0",
+                    "title": "list of australian film directors",
+                    "similarity_score": 0.0289622545,
+                    "content": "This is a list Australian film directors."
+                },
+                {
+                    "chunk_id": "doc_1053812_chunk_0",
+                    "title": "director (2009 film)",
+                    "similarity_score": 0.0228341222,
+                    "content": "Director is a 2009 action film directed by Aleks Rosenberg, produced by Alex Cohen, and starring Claudia Davilla, Stephane Kay, Mike Paris and Wu-Tang Clan-affiliated group's Prodigal Sunn. The film is set in Miami, Florida."
+                },
+                {
+                    "chunk_id": "doc_5487638_chunk_0",
+                    "title": "list of italian film directors",
+                    "similarity_score": 0.0216695666,
+                    "content": "The following is a list of film directors from Italy."
+                },
+                {
+                    "chunk_id": "doc_4911320_chunk_1",
+                    "title": "the cinema guild",
+                    "similarity_score": -0.0064709187,
+                    "content": "Sokurov, and Nuri Bilge Ceylan. The distributor has also worked with such U.S.-based independent filmmakers as Andrew Bujalski, Jem Cohen, and Matthew Porterfield."
+                },
+                {
+                    "chunk_id": "doc_840885_chunk_0",
+                    "title": "list of british film directors",
+                    "similarity_score": -0.0172864199,
+                    "content": "This is a list of film directors and television directors who were born in the United Kingdom, or lived and/ or worked in the UK for a significant part of their career. Some Irish, American and European directors who have spent large portions of their career working in the UK are included on this list."
+                },
+                {
+                    "chunk_id": "doc_1543128_chunk_1",
+                    "title": "starship exeter",
+                    "similarity_score": -0.0353397131,
+                    "content": "acted as producers and starred in the films, acting under pseudonyms."
+                },
+                {
+                    "chunk_id": "doc_5353559_chunk_1",
+                    "title": "oattathoodhuvan-1854",
+                    "similarity_score": -0.0354217291,
+                    "content": "on the script of this movie for nearly two years. The movie stars debutant actors, Ram Arun Castro, and Gowthami Chowdary in the lead roles. Ram Arun Castro studied engineering at BITS-Pilani Dubai and later trained for acting at the New York Film Academy for two years."
+                },
+                {
+                    "chunk_id": "doc_5271408_chunk_3",
+                    "title": "anne of green gables: the continuing story",
+                    "similarity_score": -0.0395362377,
+                    "content": "several other cast members from the first two films also appear."
+                }
+                ],
+                "context_used": "=== Documents related to 'similarity_search' ===\n\n[Document 1 - Title: list of irish film directors]\nContent: This is a list of Irish film directors.\n\n\n[Document 2 - Title: list of australian film directors]\nContent: This is a list Australian film directors.\n\n\n[Document 3 - Title: director (2009 film)]\nContent: Director is a 2009 action film directed by Aleks Rosenberg, produced by Alex Cohen, and starring Claudia Davilla, Stephane Kay, Mike Paris and Wu-Tang Clan-affiliated group's Prodigal Sunn. The film is set in Miami, Florida.\n\n\n[Document 4 - Title: list of italian film directors]\nContent: The following is a list of film directors from Italy.\n\n\n[Document 5 - Title: the cinema guild]\nContent: Sokurov, and Nuri Bilge Ceylan. The distributor has also worked with such U.S.-based independent filmmakers as Andrew Bujalski, Jem Cohen, and Matthew Porterfield.",
+                "total_chunks_retrieved": 9,
+                "k": 9
+            }
+            }
+        },
+        "LRAG": {
+            "result": "Unknown",
+            "correct": false,
+            "details": {
+            "id": 8,
+            "type": "bridge_comparison",
+            "question": "Do both films Bermuda Mystery and Mafia! have the directors that share the same nationality?",
+            "answer": "yes",
+            "entities": [
+                "Bermuda Mystery",
+                "Mafia!"
+            ],
+            "result": "Unknown",
+            "retrieval_context": {
+                "answer": "Unknown",
+                "source_documents": [
+                {
+                    "entity": "Bermuda Mystery",
+                    "chunk_id": "doc_476088_chunk_0",
+                    "title": "bermuda mystery",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Bermuda Mystery is a 1944 American mystery film directed by Benjamin Stoloff and written by Scott Darling. The film stars Preston Foster, Ann Rutherford, Charles Butterworth, Helene Reynolds, Jean Howard and Richard Lane. The film was released on May 1, 1944, by 20th Century Fox."
+                },
+                {
+                    "entity": "Mafia!",
+                    "chunk_id": "doc_4658201_chunk_0",
+                    "title": "mafia!",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Mafia!, also known as Jane Austen's Mafia!, is a 1998 comedy film directed by Jim Abrahams and starring Jay Mohr, Lloyd Bridges( in one of his final films), Olympia Dukakis and Christina Applegate. The film spoofs Francis Ford Coppola's\" Godfather\" series and various other mafia films, notably Martin Scorsese's\" Casino\". It also parodies films in other genres, ranging from\" Forrest Gump\" to\" Il Postino\" and\" The English Patient\"."
+                },
+                {
+                    "entity": "retrieved_by_similarity",
+                    "chunk_id": "doc_4199079_chunk_0",
+                    "title": "list of irish film directors",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "This is a list of Irish film directors."
+                },
+                {
+                    "entity": "retrieved_by_similarity",
+                    "chunk_id": "doc_1375365_chunk_0",
+                    "title": "list of australian film directors",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "This is a list Australian film directors."
+                },
+                {
+                    "entity": "retrieved_by_similarity",
+                    "chunk_id": "doc_1053812_chunk_0",
+                    "title": "director (2009 film)",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Director is a 2009 action film directed by Aleks Rosenberg, produced by Alex Cohen, and starring Claudia Davilla, Stephane Kay, Mike Paris and Wu-Tang Clan-affiliated group's Prodigal Sunn. The film is set in Miami, Florida."
+                }
+                ],
+                "context_used": "=== Documents related to 'Bermuda Mystery' ===\n\n[Document 1 - Title: bermuda mystery]\nContent: Bermuda Mystery is a 1944 American mystery film directed by Benjamin Stoloff and written by Scott Darling. The film stars Preston Foster, Ann Rutherford, Charles Butterworth, Helene Reynolds, Jean Howard and Richard Lane. The film was released on May 1, 1944, by 20th Century Fox.\n\n\n=== Documents related to 'Mafia!' ===\n\n[Document 1 - Title: mafia!]\nContent: Mafia!, also known as Jane Austen's Mafia!, is a 1998 comedy film directed by Jim Abrahams and starring Jay Mohr, Lloyd Bridges( in one of his final films), Olympia Dukakis and Christina Applegate. The film spoofs Francis Ford Coppola's\" Godfather\" series and various other mafia films, notably Martin Scorsese's\" Casino\". It also parodies films in other genres, ranging from\" Forrest Gump\" to\" Il Postino\" and\" The English Patient\".\n\n\n=== Documents related to 'retrieved_by_similarity' ===\n\n[Document 1 - Title: list of irish film directors]\nContent: This is a list of Irish film directors.\n\n\n[Document 2 - Title: list of australian film directors]\nContent: This is a list Australian film directors.\n\n\n[Document 3 - Title: director (2009 film)]\nContent: Director is a 2009 action film directed by Aleks Rosenberg, produced by Alex Cohen, and starring Claudia Davilla, Stephane Kay, Mike Paris and Wu-Tang Clan-affiliated group's Prodigal Sunn. The film is set in Miami, Florida.",
+                "entities_found": [
+                "Bermuda Mystery",
+                "Mafia!",
+                "retrieved_by_similarity"
+                ],
+                "total_chunks_retrieved": 5
+            },
+            "llm_model": "openai/gpt-oss-120b:groq"
+            }
+        },
+        "LRAG+G": {
+            "result": "Unknown",
+            "correct": false,
+            "details": {
+            "id": 8,
+            "type": "bridge_comparison",
+            "question": "Do both films Bermuda Mystery and Mafia! have the directors that share the same nationality?",
+            "answer": "yes",
+            "entities": [
+                "Bermuda Mystery",
+                "Mystery_film",
+                "The Penguin Pool Murder",
+                "Comedy_film",
+                "Mafia!"
+            ],
+            "result": "Unknown",
+            "retrieval_context": {
+                "answer": "Unknown",
+                "source_documents": [
+                {
+                    "entity": "Bermuda Mystery",
+                    "chunk_id": "doc_476088_chunk_0",
+                    "title": "bermuda mystery",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Bermuda Mystery is a 1944 American mystery film directed by Benjamin Stoloff and written by Scott Darling. The film stars Preston Foster, Ann Rutherford, Charles Butterworth, Helene Reynolds, Jean How..."
+                },
+                {
+                    "entity": "Mystery_film",
+                    "chunk_id": "doc_2360713_chunk_0",
+                    "title": "mystery film",
+                    "chunk_index": 0,
+                    "total_chunks": 2,
+                    "content": "A mystery film is a genre of film that revolves around the solution of a problem or a crime. It focuses on the efforts of the detective, private investigator or amateur sleuth to solve the mysterious ..."
+                },
+                {
+                    "entity": "Mystery_film",
+                    "chunk_id": "doc_2360713_chunk_1",
+                    "title": "mystery film",
+                    "chunk_index": 1,
+                    "total_chunks": 2,
+                    "content": "soundtrack, camera angles, heavy shadows, and surprising plot twists. Alfred Hitchcock used all of these techniques, but would sometimes allow the audience in on a pending threat then draw out the mom..."
+                },
+                {
+                    "entity": "The Penguin Pool Murder",
+                    "chunk_id": "doc_57742_chunk_0",
+                    "title": "the penguin pool murder",
+                    "chunk_index": 0,
+                    "total_chunks": 2,
+                    "content": "The Penguin Pool Murder is a 1932 American pre-Code comedy/mystery film starring Edna May Oliver as Hildegarde Withers, a witness in a murder case at the New York Aquarium, with James Gleason as the p..."
+                },
+                {
+                    "entity": "The Penguin Pool Murder",
+                    "chunk_id": "doc_57742_chunk_1",
+                    "title": "the penguin pool murder",
+                    "chunk_index": 1,
+                    "total_chunks": 2,
+                    "content": "and \"Murder on a Honeymoon\", in which Oliver and Gleason team up for the lead roles."
+                },
+                {
+                    "entity": "Comedy_film",
+                    "chunk_id": "doc_4109227_chunk_0",
+                    "title": "comedy film",
+                    "chunk_index": 0,
+                    "total_chunks": 2,
+                    "content": "A comedy film is a genre of film in which the main emphasis is on humor. These films are designed to make the audience laugh through amusement and most often work by exaggerating characteristics for h..."
+                },
+                {
+                    "entity": "Comedy_film",
+                    "chunk_id": "doc_4109227_chunk_1",
+                    "title": "comedy film",
+                    "chunk_index": 1,
+                    "total_chunks": 2,
+                    "content": "result from burlesque situations but also dialogue. Comedy, compared with other film genres, puts much more focus on individual stars, with many former stand-up comics transitioning to the film indust..."
+                },
+                {
+                    "entity": "Mafia!",
+                    "chunk_id": "doc_4658201_chunk_0",
+                    "title": "mafia!",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Mafia!, also known as Jane Austen's Mafia!, is a 1998 comedy film directed by Jim Abrahams and starring Jay Mohr, Lloyd Bridges( in one of his final films), Olympia Dukakis and Christina Applegate. Th..."
+                }
+                ],
+                "context_used": "=== Documents related to 'Bermuda Mystery' ===\n\n[Document 1 - Title: bermuda mystery]\nContent: Bermuda Mystery is a 1944 American mystery film directed by Benjamin Stoloff and written by Scott Darling. The film stars Preston Foster, Ann Rutherford, Charles Butterworth, Helene Reynolds, Jean Howard and Richard Lane. The film was released on May 1, 1944, by 20th Century Fox.\n\n\n=== Documents related to 'Mystery_film' ===\n\n[Document 1 - Title: mystery film]\nContent: A mystery film is a genre of film that revolves around the solution of a problem or a crime. It focuses on the efforts of the detective, private investigator or amateur sleuth to solve the mysterious circumstances of an issue by means of clues, investigation, and clever deduction. The plot often centers on the deductive ability, prowess, confidence, or diligence of the detective as they attempt to unravel the crime or situation by piecing together clues and circumstances, seeking evidence, inter...\n\n\n[Document 2 - Title: mystery film]\nContent: soundtrack, camera angles, heavy shadows, and surprising plot twists. Alfred Hitchcock used all of these techniques, but would sometimes allow the audience in on a pending threat then draw out the moment for dramatic effect. This genre has ranged from early mystery tales, fictional or literary detective stories, to classic Hitchcockian suspense-thrillers to classic private detective films. A related film subgenre is spy films.\n\n\n=== Documents related to 'The Penguin Pool Murder' ===\n\n[Document 1 - Title: the penguin pool murder]\nContent: The Penguin Pool Murder is a 1932 American pre-Code comedy/mystery film starring Edna May Oliver as Hildegarde Withers, a witness in a murder case at the New York Aquarium, with James Gleason as the police inspector in charge of the case, who investigates with her unwanted help, and Robert Armstrong as an attorney representing Mae Clarke, the wife of the victim. Oliver's appearance was the first film appearance of the character of Hildegarde Withers, the schoolteacher and sleuth based on the cha...\n\n\n[Document 2 - Title: the penguin pool murder]\nContent: and \"Murder on a Honeymoon\", in which Oliver and Gleason team up for the lead roles.\n\n\n=== Documents related to 'Comedy_film' ===\n\n[Document 1 - Title: comedy film]\nContent: A comedy film is a genre of film in which the main emphasis is on humor. These films are designed to make the audience laugh through amusement and most often work by exaggerating characteristics for humorous effect. Films in this style traditionally have a happy ending (black comedy being an exception). One of the oldest genres in film \u2013 and derived from the classical comedy in theatre \u2013, some of the very first silent movies were comedies, as slapstick comedy often relies on visual depictions, w...\n\n\n[Document 2 - Title: comedy film]\nContent: result from burlesque situations but also dialogue. Comedy, compared with other film genres, puts much more focus on individual stars, with many former stand-up comics transitioning to the film industry due to their popularity. While many comic films are lighthearted stories with no intent other than to amuse, others contain political or social commentary (such as \"The King of Comedy\" and \"Wag the Dog\").\n\n\n=== Documents related to 'Mafia!' ===\n\n[Document 1 - Title: mafia!]\nContent: Mafia!, also known as Jane Austen's Mafia!, is a 1998 comedy film directed by Jim Abrahams and starring Jay Mohr, Lloyd Bridges( in one of his final films), Olympia Dukakis and Christina Applegate. The film spoofs Francis Ford Coppola's\" Godfather\" series and various other mafia films, notably Martin Scorsese's\" Casino\". It also parodies films in other genres, ranging from\" Forrest Gump\" to\" Il Postino\" and\" The English Patient\".",
+                "entities_found": [
+                "Bermuda Mystery",
+                "Mystery_film",
+                "The Penguin Pool Murder",
+                "Comedy_film",
+                "Mafia!"
+                ],
+                "total_chunks_retrieved": 8
+            },
+            "llm_model": "openai/gpt-oss-120b:groq"
+            }
+        },
+        "RLRAG": {
+            "result": "Yes",
+            "correct": false,
+            "details": {
+            "id": 8,
+            "type": "bridge_comparison",
+            "question": "Do both films Bermuda Mystery and Mafia! have the directors that share the same nationality?",
+            "answer": "yes",
+            "result": "Yes",
+            "mode": "recursive_labeled_rag",
+            "llm_model": "openai/gpt-oss-120b:groq",
+            "entities": [
+                "Bermuda Mystery",
+                "Mafia!"
+            ],
+            "retrieval_context": {
+                "answer": "Yes",
+                "entities_found": [
+                "Bermuda Mystery",
+                "Mafia!",
+                "Benjamin Stoloff",
+                "Jim Abrahams",
+                "similarity_search"
+                ],
+                "total_chunks_retrieved": 5,
+                "source_documents": [
+                {
+                    "entity": "Bermuda Mystery",
+                    "chunk_id": "doc_476088_chunk_0",
+                    "title": "bermuda mystery",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Bermuda Mystery is a 1944 American mystery film directed by Benjamin Stoloff and written by Scott Darling. The film stars Preston Foster, Ann Rutherford, Charles Butterworth, Helene Reynolds, Jean Howard and Richard Lane. The film was released on May 1, 1944, by 20th Century Fox."
+                },
+                {
+                    "entity": "Mafia!",
+                    "chunk_id": "doc_4658201_chunk_0",
+                    "title": "mafia!",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Mafia!, also known as Jane Austen's Mafia!, is a 1998 comedy film directed by Jim Abrahams and starring Jay Mohr, Lloyd Bridges( in one of his final films), Olympia Dukakis and Christina Applegate. The film spoofs Francis Ford Coppola's\" Godfather\" series and various other mafia films, notably Martin Scorsese's\" Casino\". It also parodies films in other genres, ranging from\" Forrest Gump\" to\" Il Postino\" and\" The English Patient\"."
+                },
+                {
+                    "entity": "Benjamin Stoloff",
+                    "chunk_id": "doc_899557_chunk_0",
+                    "title": "benjamin stoloff",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Benjamin Stoloff( October 6, 1895 \u2013 September 8, 1960) was an American film director and producer. He began his career as a short film comedy director and gradually moved into feature film directing and production later in his career."
+                },
+                {
+                    "entity": "Jim Abrahams",
+                    "chunk_id": "doc_3162237_chunk_0",
+                    "title": "jim abrahams",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "James S. Abrahams( born May 10, 1944) is an American movie director and writer, best known as a member of Zucker, Abrahams and Zucker."
+                },
+                {
+                    "entity": "similarity_search",
+                    "chunk_id": "doc_4199079_chunk_0",
+                    "title": "list of irish film directors",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "This is a list of Irish film directors."
+                }
+                ],
+                "context_used": "=== Documents related to 'Bermuda Mystery' ===\n\n[Document 1 - Title: bermuda mystery]\nContent: Bermuda Mystery is a 1944 American mystery film directed by Benjamin Stoloff and written by Scott Darling. The film stars Preston Foster, Ann Rutherford, Charles Butterworth, Helene Reynolds, Jean Howard and Richard Lane. The film was released on May 1, 1944, by 20th Century Fox.\n\n\n=== Documents related to 'Mafia!' ===\n\n[Document 1 - Title: mafia!]\nContent: Mafia!, also known as Jane Austen's Mafia!, is a 1998 comedy film directed by Jim Abrahams and starring Jay Mohr, Lloyd Bridges( in one of his final films), Olympia Dukakis and Christina Applegate. The film spoofs Francis Ford Coppola's\" Godfather\" series and various other mafia films, notably Martin Scorsese's\" Casino\". It also parodies films in other genres, ranging from\" Forrest Gump\" to\" Il Postino\" and\" The English Patient\".\n\n\n=== Documents related to 'Benjamin Stoloff' ===\n\n[Document 1 - Title: benjamin stoloff]\nContent: Benjamin Stoloff( October 6, 1895 \u2013 September 8, 1960) was an American film director and producer. He began his career as a short film comedy director and gradually moved into feature film directing and production later in his career.\n\n\n=== Documents related to 'Jim Abrahams' ===\n\n[Document 1 - Title: jim abrahams]\nContent: James S. Abrahams( born May 10, 1944) is an American movie director and writer, best known as a member of Zucker, Abrahams and Zucker.\n\n\n=== Documents related to 'similarity_search' ===\n\n[Document 1 - Title: list of irish film directors]\nContent: This is a list of Irish film directors."
+            }
+            }
+        },
+        "RLRAG+G": {
+            "result": "Yes",
+            "correct": false,
+            "details": {
+            "id": 8,
+            "type": "bridge_comparison",
+            "question": "Do both films Bermuda Mystery and Mafia! have the directors that share the same nationality?",
+            "answer": "yes",
+            "result": "Yes",
+            "mode": "recursive_labeled_rag+graph",
+            "llm_model": "openai/gpt-oss-120b:groq",
+            "entities": [
+                "Bermuda Mystery",
+                "Mafia!"
+            ],
+            "retrieval_context": {
+                "answer": "Yes",
+                "entities_found": [
+                "Bermuda Mystery",
+                "Mystery_film",
+                "The Penguin Pool Murder",
+                "Comedy_film",
+                "Mafia!",
+                "Benjamin Stoloff",
+                "Jim Abrahams"
+                ],
+                "total_chunks_retrieved": 10,
+                "source_documents": [
+                {
+                    "entity": "Bermuda Mystery",
+                    "chunk_id": "doc_476088_chunk_0",
+                    "title": "bermuda mystery",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Bermuda Mystery is a 1944 American mystery film directed by Benjamin Stoloff and written by Scott Darling. The film stars Preston Foster, Ann Rutherford, Charles Butterworth, Helene Reynolds, Jean Howard and Richard Lane. The film was released on May 1, 1944, by 20th Century Fox."
+                },
+                {
+                    "entity": "Mystery_film",
+                    "chunk_id": "doc_2360713_chunk_0",
+                    "title": "mystery film",
+                    "chunk_index": 0,
+                    "total_chunks": 2,
+                    "content": "A mystery film is a genre of film that revolves around the solution of a problem or a crime. It focuses on the efforts of the detective, private investigator or amateur sleuth to solve the mysterious circumstances of an issue by means of clues, investigation, and clever deduction. The plot often centers on the deductive ability, prowess, confidence, or diligence of the detective as they attempt to unravel the crime or situation by piecing together clues and circumstances, seeking evidence, interrogating witnesses, and tracking down a criminal. Suspense is often maintained as an important plot element. This can be done through the use of the soundtrack, camera angles, heavy shadows, and surprising plot twists. Alfred"
+                },
+                {
+                    "entity": "Mystery_film",
+                    "chunk_id": "doc_2360713_chunk_1",
+                    "title": "mystery film",
+                    "chunk_index": 1,
+                    "total_chunks": 2,
+                    "content": "soundtrack, camera angles, heavy shadows, and surprising plot twists. Alfred Hitchcock used all of these techniques, but would sometimes allow the audience in on a pending threat then draw out the moment for dramatic effect. This genre has ranged from early mystery tales, fictional or literary detective stories, to classic Hitchcockian suspense-thrillers to classic private detective films. A related film subgenre is spy films."
+                },
+                {
+                    "entity": "The Penguin Pool Murder",
+                    "chunk_id": "doc_57742_chunk_0",
+                    "title": "the penguin pool murder",
+                    "chunk_index": 0,
+                    "total_chunks": 2,
+                    "content": "The Penguin Pool Murder is a 1932 American pre-Code comedy/mystery film starring Edna May Oliver as Hildegarde Withers, a witness in a murder case at the New York Aquarium, with James Gleason as the police inspector in charge of the case, who investigates with her unwanted help, and Robert Armstrong as an attorney representing Mae Clarke, the wife of the victim. Oliver's appearance was the first film appearance of the character of Hildegarde Withers, the schoolteacher and sleuth based on the character from the 1931 novel \"The Penguin Pool Murder\" by Stuart Palmer. It is the first in a trilogy including \"Murder on the Blackboard\", and \"Murder on a Honeymoon\", in which Oliver and Gleason"
+                },
+                {
+                    "entity": "The Penguin Pool Murder",
+                    "chunk_id": "doc_57742_chunk_1",
+                    "title": "the penguin pool murder",
+                    "chunk_index": 1,
+                    "total_chunks": 2,
+                    "content": "and \"Murder on a Honeymoon\", in which Oliver and Gleason team up for the lead roles."
+                },
+                {
+                    "entity": "Comedy_film",
+                    "chunk_id": "doc_4109227_chunk_0",
+                    "title": "comedy film",
+                    "chunk_index": 0,
+                    "total_chunks": 2,
+                    "content": "A comedy film is a genre of film in which the main emphasis is on humor. These films are designed to make the audience laugh through amusement and most often work by exaggerating characteristics for humorous effect. Films in this style traditionally have a happy ending (black comedy being an exception). One of the oldest genres in film \u2013 and derived from the classical comedy in theatre \u2013, some of the very first silent movies were comedies, as slapstick comedy often relies on visual depictions, without requiring sound. When sound films became more prevalent during the 1920s, comedy films took another swing, as laughter could result from burlesque situations but also dialogue. Comedy, compared with"
+                },
+                {
+                    "entity": "Comedy_film",
+                    "chunk_id": "doc_4109227_chunk_1",
+                    "title": "comedy film",
+                    "chunk_index": 1,
+                    "total_chunks": 2,
+                    "content": "result from burlesque situations but also dialogue. Comedy, compared with other film genres, puts much more focus on individual stars, with many former stand-up comics transitioning to the film industry due to their popularity. While many comic films are lighthearted stories with no intent other than to amuse, others contain political or social commentary (such as \"The King of Comedy\" and \"Wag the Dog\")."
+                },
+                {
+                    "entity": "Mafia!",
+                    "chunk_id": "doc_4658201_chunk_0",
+                    "title": "mafia!",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Mafia!, also known as Jane Austen's Mafia!, is a 1998 comedy film directed by Jim Abrahams and starring Jay Mohr, Lloyd Bridges( in one of his final films), Olympia Dukakis and Christina Applegate. The film spoofs Francis Ford Coppola's\" Godfather\" series and various other mafia films, notably Martin Scorsese's\" Casino\". It also parodies films in other genres, ranging from\" Forrest Gump\" to\" Il Postino\" and\" The English Patient\"."
+                },
+                {
+                    "entity": "Benjamin Stoloff",
+                    "chunk_id": "doc_899557_chunk_0",
+                    "title": "benjamin stoloff",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Benjamin Stoloff( October 6, 1895 \u2013 September 8, 1960) was an American film director and producer. He began his career as a short film comedy director and gradually moved into feature film directing and production later in his career."
+                },
+                {
+                    "entity": "Jim Abrahams",
+                    "chunk_id": "doc_3162237_chunk_0",
+                    "title": "jim abrahams",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "James S. Abrahams( born May 10, 1944) is an American movie director and writer, best known as a member of Zucker, Abrahams and Zucker."
+                }
+                ],
+                "context_used": "=== Documents related to 'Bermuda Mystery' ===\n\n[Document 1 - Title: bermuda mystery]\nContent: Bermuda Mystery is a 1944 American mystery film directed by Benjamin Stoloff and written by Scott Darling. The film stars Preston Foster, Ann Rutherford, Charles Butterworth, Helene Reynolds, Jean Howard and Richard Lane. The film was released on May 1, 1944, by 20th Century Fox.\n\n\n=== Documents related to 'Mystery_film' ===\n\n[Document 1 - Title: mystery film]\nContent: A mystery film is a genre of film that revolves around the solution of a problem or a crime. It focuses on the efforts of the detective, private investigator or amateur sleuth to solve the mysterious circumstances of an issue by means of clues, investigation, and clever deduction. The plot often centers on the deductive ability, prowess, confidence, or diligence of the detective as they attempt to unravel the crime or situation by piecing together clues and circumstances, seeking evidence, interrogating witnesses, and tracking down a criminal. Suspense is often maintained as an important plot element. This can be done through the use of the soundtrack, camera angles, heavy shadows, and surprising plot twists. Alfred\n\n\n[Document 2 - Title: mystery film]\nContent: soundtrack, camera angles, heavy shadows, and surprising plot twists. Alfred Hitchcock used all of these techniques, but would sometimes allow the audience in on a pending threat then draw out the moment for dramatic effect. This genre has ranged from early mystery tales, fictional or literary detective stories, to classic Hitchcockian suspense-thrillers to classic private detective films. A related film subgenre is spy films.\n\n\n=== Documents related to 'The Penguin Pool Murder' ===\n\n[Document 1 - Title: the penguin pool murder]\nContent: The Penguin Pool Murder is a 1932 American pre-Code comedy/mystery film starring Edna May Oliver as Hildegarde Withers, a witness in a murder case at the New York Aquarium, with James Gleason as the police inspector in charge of the case, who investigates with her unwanted help, and Robert Armstrong as an attorney representing Mae Clarke, the wife of the victim. Oliver's appearance was the first film appearance of the character of Hildegarde Withers, the schoolteacher and sleuth based on the character from the 1931 novel \"The Penguin Pool Murder\" by Stuart Palmer. It is the first in a trilogy including \"Murder on the Blackboard\", and \"Murder on a Honeymoon\", in which Oliver and Gleason\n\n\n[Document 2 - Title: the penguin pool murder]\nContent: and \"Murder on a Honeymoon\", in which Oliver and Gleason team up for the lead roles.\n\n\n=== Documents related to 'Comedy_film' ===\n\n[Document 1 - Title: comedy film]\nContent: A comedy film is a genre of film in which the main emphasis is on humor. These films are designed to make the audience laugh through amusement and most often work by exaggerating characteristics for humorous effect. Films in this style traditionally have a happy ending (black comedy being an exception). One of the oldest genres in film \u2013 and derived from the classical comedy in theatre \u2013, some of the very first silent movies were comedies, as slapstick comedy often relies on visual depictions, without requiring sound. When sound films became more prevalent during the 1920s, comedy films took another swing, as laughter could result from burlesque situations but also dialogue. Comedy, compared with\n\n\n[Document 2 - Title: comedy film]\nContent: result from burlesque situations but also dialogue. Comedy, compared with other film genres, puts much more focus on individual stars, with many former stand-up comics transitioning to the film industry due to their popularity. While many comic films are lighthearted stories with no intent other than to amuse, others contain political or social commentary (such as \"The King of Comedy\" and \"Wag the Dog\").\n\n\n=== Documents related to 'Mafia!' ===\n\n[Document 1 - Title: mafia!]\nContent: Mafia!, also known as Jane Austen's Mafia!, is a 1998 comedy film directed by Jim Abrahams and starring Jay Mohr, Lloyd Bridges( in one of his final films), Olympia Dukakis and Christina Applegate. The film spoofs Francis Ford Coppola's\" Godfather\" series and various other mafia films, notably Martin Scorsese's\" Casino\". It also parodies films in other genres, ranging from\" Forrest Gump\" to\" Il Postino\" and\" The English Patient\".\n\n\n=== Documents related to 'Benjamin Stoloff' ===\n\n[Document 1 - Title: benjamin stoloff]\nContent: Benjamin Stoloff( October 6, 1895 \u2013 September 8, 1960) was an American film director and producer. He began his career as a short film comedy director and gradually moved into feature film directing and production later in his career.\n\n\n=== Documents related to 'Jim Abrahams' ===\n\n[Document 1 - Title: jim abrahams]\nContent: James S. Abrahams( born May 10, 1944) is an American movie director and writer, best known as a member of Zucker, Abrahams and Zucker."
+            }
+            }
+        }
+        }
+    },
+    {
+        "question": "Do director of film Alice Of Wonderland In Paris and director of film Baseraa have the same nationality?",
+        "answer": "no",
+        "type": "bridge_comparison",
+        "results": {
+        "RAG": {
+            "result": "Unknown",
+            "correct": false,
+            "details": {
+            "id": 64,
+            "type": "bridge_comparison",
+            "question": "Do director of film Alice Of Wonderland In Paris and director of film Baseraa have the same nationality?",
+            "answer": "no",
+            "result": "Unknown",
+            "mode": "rag",
+            "llm_model": "openai/gpt-oss-120b:groq",
+            "entities": [],
+            "retrieval_context": {
+                "answer": "Unknown",
+                "source_documents": [
+                {
+                    "chunk_id": "doc_4061411_chunk_0",
+                    "title": "list of french directors",
+                    "similarity_score": 0.0557515025,
+                    "content": "A French Director is someone who directs films and was born in or is based in France."
+                },
+                {
+                    "chunk_id": "doc_5266679_chunk_0",
+                    "title": "list of french film directors",
+                    "similarity_score": 0.0355651379,
+                    "content": "This is a list of French film directors."
+                },
+                {
+                    "chunk_id": "doc_5487638_chunk_0",
+                    "title": "list of italian film directors",
+                    "similarity_score": -0.0063196421,
+                    "content": "The following is a list of film directors from Italy."
+                },
+                {
+                    "chunk_id": "doc_3961088_chunk_0",
+                    "title": "list of belgian film directors",
+                    "similarity_score": -0.0063285828,
+                    "content": "This is a list of Belgian film directors."
+                },
+                {
+                    "chunk_id": "doc_2196365_chunk_1",
+                    "title": "cinema of france",
+                    "similarity_score": -0.0213824511,
+                    "content": "is sometimes intertwined with the cinema of foreign nations. Directors from nations such as Poland (Roman Polanski, Krzysztof Kie\u015blowski, and Andrzej \u017bu\u0142awski), Argentina (Gaspar No\u00e9 and Edgardo Cozarinsky), Russia (Alexandre Alexeieff, Anatole Litvak), Austria (Michael Haneke), and Georgia (G\u00e9la Babluani, Otar Iosseliani) are prominent in the ranks of French cinema. Conversely, French directors have had prolific and influential careers in other countries, such as Luc Besson, Jacques Tourneur, or Francis Veber in the United States. Another element supporting this fact is that Paris has the highest density of cinemas in the world, measured by the number of movie theaters per inhabitant, and that in most \"downtown Paris\" movie theaters, foreign movies which would be secluded"
+                },
+                {
+                    "chunk_id": "doc_1053812_chunk_0",
+                    "title": "director (2009 film)",
+                    "similarity_score": -0.0365436077,
+                    "content": "Director is a 2009 action film directed by Aleks Rosenberg, produced by Alex Cohen, and starring Claudia Davilla, Stephane Kay, Mike Paris and Wu-Tang Clan-affiliated group's Prodigal Sunn. The film is set in Miami, Florida."
+                },
+                {
+                    "chunk_id": "doc_3232041_chunk_0",
+                    "title": "list of bulgarian film directors",
+                    "similarity_score": -0.041849494,
+                    "content": "The following Bulgarian film directors are listed at ."
+                },
+                {
+                    "chunk_id": "doc_5939494_chunk_0",
+                    "title": "list of turkish film directors",
+                    "similarity_score": -0.0466548204,
+                    "content": "This is a list of Turkish film directors."
+                },
+                {
+                    "chunk_id": "doc_949518_chunk_0",
+                    "title": "list of danish film directors",
+                    "similarity_score": -0.0503877401,
+                    "content": "This is a list of Danish film directors. It includes some foreign-born film directors who have worked in Denmark."
+                }
+                ],
+                "context_used": "=== Documents related to 'similarity_search' ===\n\n[Document 1 - Title: list of french directors]\nContent: A French Director is someone who directs films and was born in or is based in France.\n\n\n[Document 2 - Title: list of french film directors]\nContent: This is a list of French film directors.\n\n\n[Document 3 - Title: list of italian film directors]\nContent: The following is a list of film directors from Italy.\n\n\n[Document 4 - Title: list of belgian film directors]\nContent: This is a list of Belgian film directors.\n\n\n[Document 5 - Title: cinema of france]\nContent: is sometimes intertwined with the cinema of foreign nations. Directors from nations such as Poland (Roman Polanski, Krzysztof Kie\u015blowski, and Andrzej \u017bu\u0142awski), Argentina (Gaspar No\u00e9 and Edgardo Cozarinsky), Russia (Alexandre Alexeieff, Anatole Litvak), Austria (Michael Haneke), and Georgia (G\u00e9la Babluani, Otar Iosseliani) are prominent in the ranks of French cinema. Conversely, French directors have had prolific and influential careers in other countries, such as Luc Besson, Jacques Tourneur, or Francis Veber in the United States. Another element supporting this fact is that Paris has the highest density of cinemas in the world, measured by the number of movie theaters per inhabitant, and that in most \"downtown Paris\" movie theaters, foreign movies which would be secluded",
+                "total_chunks_retrieved": 9,
+                "k": 9
+            }
+            }
+        },
+        "LRAG": {
+            "result": "Unknown",
+            "correct": false,
+            "details": {
+            "id": 13,
+            "type": "bridge_comparison",
+            "question": "Do director of film Alice Of Wonderland In Paris and director of film Baseraa have the same nationality?",
+            "answer": "no",
+            "entities": [
+                "Alice Of Wonderland In Paris",
+                "Baseraa"
+            ],
+            "result": "Unknown",
+            "retrieval_context": {
+                "answer": "Unknown",
+                "source_documents": [
+                {
+                    "entity": "Alice Of Wonderland In Paris",
+                    "chunk_id": "doc_3135846_chunk_0",
+                    "title": "alice of wonderland in paris",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Alice of Wonderland in Paris or Alice in Paris is a 1966 Czech- American animated film directed by Gene Deitch and produced by William L. Snyder in extreme limited animation."
+                },
+                {
+                    "entity": "Baseraa",
+                    "chunk_id": "doc_1874220_chunk_0",
+                    "title": "baseraa",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Baseraa is a 1981 Indian Bollywood film. The film was produced by Ramesh Behl, and directed by Ramesh Talwar. The film based on Marathi novel by Leela Phansalkar. stars Shashi Kapoor, Raakhee, Rekha, Poonam Dhillon, Raj Kiran, A.K. Hangal and Iftekar. The music was composed by R.D. Burman. The movie was a hit at the box office and the lead actor's performance was much praised. The film was remade in Telugu as\" Thodu Needa\"( 1983), in Tamil as\" Kanmaniye Pesu\"( 1986) and in Kannada as\" Suvvi Suvvalaali\"( 1998)."
+                },
+                {
+                    "entity": "retrieved_by_similarity",
+                    "chunk_id": "doc_4061411_chunk_0",
+                    "title": "list of french directors",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "A French Director is someone who directs films and was born in or is based in France."
+                },
+                {
+                    "entity": "retrieved_by_similarity",
+                    "chunk_id": "doc_5266679_chunk_0",
+                    "title": "list of french film directors",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "This is a list of French film directors."
+                },
+                {
+                    "entity": "retrieved_by_similarity",
+                    "chunk_id": "doc_5487638_chunk_0",
+                    "title": "list of italian film directors",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "The following is a list of film directors from Italy."
+                }
+                ],
+                "context_used": "=== Documents related to 'Alice Of Wonderland In Paris' ===\n\n[Document 1 - Title: alice of wonderland in paris]\nContent: Alice of Wonderland in Paris or Alice in Paris is a 1966 Czech- American animated film directed by Gene Deitch and produced by William L. Snyder in extreme limited animation.\n\n\n=== Documents related to 'Baseraa' ===\n\n[Document 1 - Title: baseraa]\nContent: Baseraa is a 1981 Indian Bollywood film. The film was produced by Ramesh Behl, and directed by Ramesh Talwar. The film based on Marathi novel by Leela Phansalkar. stars Shashi Kapoor, Raakhee, Rekha, Poonam Dhillon, Raj Kiran, A.K. Hangal and Iftekar. The music was composed by R.D. Burman. The movie was a hit at the box office and the lead actor's performance was much praised. The film was remade in Telugu as\" Thodu Needa\"( 1983), in Tamil as\" Kanmaniye Pesu\"( 1986) and in Kannada as\" Suvvi Suvv...\n\n\n=== Documents related to 'retrieved_by_similarity' ===\n\n[Document 1 - Title: list of french directors]\nContent: A French Director is someone who directs films and was born in or is based in France.\n\n\n[Document 2 - Title: list of french film directors]\nContent: This is a list of French film directors.\n\n\n[Document 3 - Title: list of italian film directors]\nContent: The following is a list of film directors from Italy.",
+                "entities_found": [
+                "Alice Of Wonderland In Paris",
+                "Baseraa",
+                "retrieved_by_similarity"
+                ],
+                "total_chunks_retrieved": 5
+            },
+            "llm_model": "openai/gpt-oss-120b:groq"
+            }
+        },
+        "LRAG+G": {
+            "result": "Unknown",
+            "correct": false,
+            "details": {
+            "id": 13,
+            "type": "bridge_comparison",
+            "question": "Do director of film Alice Of Wonderland In Paris and director of film Baseraa have the same nationality?",
+            "answer": "no",
+            "entities": [
+                "Alice Of Wonderland In Paris",
+                "Baseraa"
+            ],
+            "result": "Unknown",
+            "retrieval_context": {
+                "answer": "Unknown",
+                "source_documents": [
+                {
+                    "entity": "Alice Of Wonderland In Paris",
+                    "chunk_id": "doc_3135846_chunk_0",
+                    "title": "alice of wonderland in paris",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Alice of Wonderland in Paris or Alice in Paris is a 1966 Czech- American animated film directed by Gene Deitch and produced by William L. Snyder in extreme limited animation."
+                },
+                {
+                    "entity": "Baseraa",
+                    "chunk_id": "doc_1874220_chunk_0",
+                    "title": "baseraa",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Baseraa is a 1981 Indian Bollywood film. The film was produced by Ramesh Behl, and directed by Ramesh Talwar. The film based on Marathi novel by Leela Phansalkar. stars Shashi Kapoor, Raakhee, Rekha, Poonam Dhillon, Raj Kiran, A.K. Hangal and Iftekar. The music was composed by R.D. Burman. The movie was a hit at the box office and the lead actor's performance was much praised. The film was remade in Telugu as\" Thodu Needa\"( 1983), in Tamil as\" Kanmaniye Pesu\"( 1986) and in Kannada as\" Suvvi Suvvalaali\"( 1998)."
+                },
+                {
+                    "entity": "retrieved_by_similarity",
+                    "chunk_id": "doc_4061411_chunk_0",
+                    "title": "list of french directors",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "A French Director is someone who directs films and was born in or is based in France."
+                },
+                {
+                    "entity": "retrieved_by_similarity",
+                    "chunk_id": "doc_5266679_chunk_0",
+                    "title": "list of french film directors",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "This is a list of French film directors."
+                },
+                {
+                    "entity": "retrieved_by_similarity",
+                    "chunk_id": "doc_5487638_chunk_0",
+                    "title": "list of italian film directors",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "The following is a list of film directors from Italy."
+                }
+                ],
+                "context_used": "=== Documents related to 'Alice Of Wonderland In Paris' ===\n\n[Document 1 - Title: alice of wonderland in paris]\nContent: Alice of Wonderland in Paris or Alice in Paris is a 1966 Czech- American animated film directed by Gene Deitch and produced by William L. Snyder in extreme limited animation.\n\n\n=== Documents related to 'Baseraa' ===\n\n[Document 1 - Title: baseraa]\nContent: Baseraa is a 1981 Indian Bollywood film. The film was produced by Ramesh Behl, and directed by Ramesh Talwar. The film based on Marathi novel by Leela Phansalkar. stars Shashi Kapoor, Raakhee, Rekha, Poonam Dhillon, Raj Kiran, A.K. Hangal and Iftekar. The music was composed by R.D. Burman. The movie was a hit at the box office and the lead actor's performance was much praised. The film was remade in Telugu as\" Thodu Needa\"( 1983), in Tamil as\" Kanmaniye Pesu\"( 1986) and in Kannada as\" Suvvi Suvv...\n\n\n=== Documents related to 'retrieved_by_similarity' ===\n\n[Document 1 - Title: list of french directors]\nContent: A French Director is someone who directs films and was born in or is based in France.\n\n\n[Document 2 - Title: list of french film directors]\nContent: This is a list of French film directors.\n\n\n[Document 3 - Title: list of italian film directors]\nContent: The following is a list of film directors from Italy.",
+                "entities_found": [
+                "Alice Of Wonderland In Paris",
+                "Baseraa",
+                "retrieved_by_similarity"
+                ],
+                "total_chunks_retrieved": 5
+            },
+            "llm_model": "openai/gpt-oss-120b:groq"
+            }
+        },
+        "RLRAG": {
+            "result": "No",
+            "correct": false,
+            "details": {
+            "id": 13,
+            "type": "bridge_comparison",
+            "question": "Do director of film Alice Of Wonderland In Paris and director of film Baseraa have the same nationality?",
+            "answer": "no",
+            "result": "No",
+            "mode": "recursive_labeled_rag",
+            "llm_model": "openai/gpt-oss-120b:groq",
+            "entities": [
+                "Alice Of Wonderland In Paris",
+                "Baseraa"
+            ],
+            "retrieval_context": {
+                "answer": "No",
+                "entities_found": [
+                "Alice Of Wonderland In Paris",
+                "Baseraa",
+                "Gene Deitch",
+                "Ramesh Talwar"
+                ],
+                "total_chunks_retrieved": 5,
+                "source_documents": [
+                {
+                    "entity": "Alice Of Wonderland In Paris",
+                    "chunk_id": "doc_3135846_chunk_0",
+                    "title": "alice of wonderland in paris",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Alice of Wonderland in Paris or Alice in Paris is a 1966 Czech- American animated film directed by Gene Deitch and produced by William L. Snyder in extreme limited animation."
+                },
+                {
+                    "entity": "Baseraa",
+                    "chunk_id": "doc_1874220_chunk_0",
+                    "title": "baseraa",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Baseraa is a 1981 Indian Bollywood film. The film was produced by Ramesh Behl, and directed by Ramesh Talwar. The film based on Marathi novel by Leela Phansalkar. stars Shashi Kapoor, Raakhee, Rekha, Poonam Dhillon, Raj Kiran, A.K. Hangal and Iftekar. The music was composed by R.D. Burman. The movie was a hit at the box office and the lead actor's performance was much praised. The film was remade in Telugu as\" Thodu Needa\"( 1983), in Tamil as\" Kanmaniye Pesu\"( 1986) and in Kannada as\" Suvvi Suvvalaali\"( 1998)."
+                },
+                {
+                    "entity": "Gene Deitch",
+                    "chunk_id": "doc_5399148_chunk_0",
+                    "title": "gene deitch",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Eugene Merril Deitch( born August 8, 1924) is an American illustrator, animator and film director. Based in Prague since 1959, Deitch is known for creating animated cartoons such as\" MunroTom Terrific\", and\" Nudnik\", as well as his work on the\" Popeye\" and\" Tom and Jerry\" series."
+                },
+                {
+                    "entity": "Ramesh Talwar",
+                    "chunk_id": "doc_5099794_chunk_0",
+                    "title": "ramesh talwar",
+                    "chunk_index": 0,
+                    "total_chunks": 2,
+                    "content": "Ramesh Talwar is an Indian film, theatre, television and film director, co-producer and actor. He is the nephew of the film writer, short story writer and playwright Sagar Sarhadi. Talwar began his career as a child artist in\" Love in Simla\"( 1958),\" Dhool Ka Phool\"( 1959) and\" Phool aur Kaliyan\"( 1960)( produced by V Shantaram; directed by Ram Gabale) which was a National Award winner \u2013 Gold medal for best children's film. He was Yash Chopra's assistant director between 1969 and 1979 and directed several films 1977 onwards. He is best known for directing \u2013\" Baseraa\"( 1981) which garnered him a Filmfare Best Director Award nomination and Doosra Aadmi. He is also known for directing"
+                },
+                {
+                    "entity": "Ramesh Talwar",
+                    "chunk_id": "doc_5099794_chunk_1",
+                    "title": "ramesh talwar",
+                    "chunk_index": 1,
+                    "total_chunks": 2,
+                    "content": "nomination and Doosra Aadmi. He is also known for directing numerous plays in theatre."
+                }
+                ],
+                "context_used": "=== Documents related to 'Alice Of Wonderland In Paris' ===\n\n[Document 1 - Title: alice of wonderland in paris]\nContent: Alice of Wonderland in Paris or Alice in Paris is a 1966 Czech- American animated film directed by Gene Deitch and produced by William L. Snyder in extreme limited animation.\n\n\n=== Documents related to 'Baseraa' ===\n\n[Document 1 - Title: baseraa]\nContent: Baseraa is a 1981 Indian Bollywood film. The film was produced by Ramesh Behl, and directed by Ramesh Talwar. The film based on Marathi novel by Leela Phansalkar. stars Shashi Kapoor, Raakhee, Rekha, Poonam Dhillon, Raj Kiran, A.K. Hangal and Iftekar. The music was composed by R.D. Burman. The movie was a hit at the box office and the lead actor's performance was much praised. The film was remade in Telugu as\" Thodu Needa\"( 1983), in Tamil as\" Kanmaniye Pesu\"( 1986) and in Kannada as\" Suvvi Suvvalaali\"( 1998).\n\n\n=== Documents related to 'Gene Deitch' ===\n\n[Document 1 - Title: gene deitch]\nContent: Eugene Merril Deitch( born August 8, 1924) is an American illustrator, animator and film director. Based in Prague since 1959, Deitch is known for creating animated cartoons such as\" MunroTom Terrific\", and\" Nudnik\", as well as his work on the\" Popeye\" and\" Tom and Jerry\" series.\n\n\n=== Documents related to 'Ramesh Talwar' ===\n\n[Document 1 - Title: ramesh talwar]\nContent: Ramesh Talwar is an Indian film, theatre, television and film director, co-producer and actor. He is the nephew of the film writer, short story writer and playwright Sagar Sarhadi. Talwar began his career as a child artist in\" Love in Simla\"( 1958),\" Dhool Ka Phool\"( 1959) and\" Phool aur Kaliyan\"( 1960)( produced by V Shantaram; directed by Ram Gabale) which was a National Award winner \u2013 Gold medal for best children's film. He was Yash Chopra's assistant director between 1969 and 1979 and directed several films 1977 onwards. He is best known for directing \u2013\" Baseraa\"( 1981) which garnered him a Filmfare Best Director Award nomination and Doosra Aadmi. He is also known for directing\n\n\n[Document 2 - Title: ramesh talwar]\nContent: nomination and Doosra Aadmi. He is also known for directing numerous plays in theatre."
+            }
+            }
+        },
+        "RLRAG+G": {
+            "result": "No",
+            "correct": false,
+            "details": {
+            "id": 13,
+            "type": "bridge_comparison",
+            "question": "Do director of film Alice Of Wonderland In Paris and director of film Baseraa have the same nationality?",
+            "answer": "no",
+            "result": "No",
+            "mode": "recursive_labeled_rag+graph",
+            "llm_model": "openai/gpt-oss-120b:groq",
+            "entities": [
+                "Alice Of Wonderland In Paris",
+                "Baseraa"
+            ],
+            "retrieval_context": {
+                "answer": "No",
+                "entities_found": [
+                "Alice Of Wonderland In Paris",
+                "Baseraa",
+                "Gene Deitch",
+                "Ramesh Talwar"
+                ],
+                "total_chunks_retrieved": 5,
+                "source_documents": [
+                {
+                    "entity": "Alice Of Wonderland In Paris",
+                    "chunk_id": "doc_3135846_chunk_0",
+                    "title": "alice of wonderland in paris",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Alice of Wonderland in Paris or Alice in Paris is a 1966 Czech- American animated film directed by Gene Deitch and produced by William L. Snyder in extreme limited animation."
+                },
+                {
+                    "entity": "Baseraa",
+                    "chunk_id": "doc_1874220_chunk_0",
+                    "title": "baseraa",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Baseraa is a 1981 Indian Bollywood film. The film was produced by Ramesh Behl, and directed by Ramesh Talwar. The film based on Marathi novel by Leela Phansalkar. stars Shashi Kapoor, Raakhee, Rekha, Poonam Dhillon, Raj Kiran, A.K. Hangal and Iftekar. The music was composed by R.D. Burman. The movie was a hit at the box office and the lead actor's performance was much praised. The film was remade in Telugu as\" Thodu Needa\"( 1983), in Tamil as\" Kanmaniye Pesu\"( 1986) and in Kannada as\" Suvvi Suvvalaali\"( 1998)."
+                },
+                {
+                    "entity": "Gene Deitch",
+                    "chunk_id": "doc_5399148_chunk_0",
+                    "title": "gene deitch",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Eugene Merril Deitch( born August 8, 1924) is an American illustrator, animator and film director. Based in Prague since 1959, Deitch is known for creating animated cartoons such as\" MunroTom Terrific\", and\" Nudnik\", as well as his work on the\" Popeye\" and\" Tom and Jerry\" series."
+                },
+                {
+                    "entity": "Ramesh Talwar",
+                    "chunk_id": "doc_5099794_chunk_0",
+                    "title": "ramesh talwar",
+                    "chunk_index": 0,
+                    "total_chunks": 2,
+                    "content": "Ramesh Talwar is an Indian film, theatre, television and film director, co-producer and actor. He is the nephew of the film writer, short story writer and playwright Sagar Sarhadi. Talwar began his career as a child artist in\" Love in Simla\"( 1958),\" Dhool Ka Phool\"( 1959) and\" Phool aur Kaliyan\"( 1960)( produced by V Shantaram; directed by Ram Gabale) which was a National Award winner \u2013 Gold medal for best children's film. He was Yash Chopra's assistant director between 1969 and 1979 and directed several films 1977 onwards. He is best known for directing \u2013\" Baseraa\"( 1981) which garnered him a Filmfare Best Director Award nomination and Doosra Aadmi. He is also known for directing"
+                },
+                {
+                    "entity": "Ramesh Talwar",
+                    "chunk_id": "doc_5099794_chunk_1",
+                    "title": "ramesh talwar",
+                    "chunk_index": 1,
+                    "total_chunks": 2,
+                    "content": "nomination and Doosra Aadmi. He is also known for directing numerous plays in theatre."
+                }
+                ],
+                "context_used": "=== Documents related to 'Alice Of Wonderland In Paris' ===\n\n[Document 1 - Title: alice of wonderland in paris]\nContent: Alice of Wonderland in Paris or Alice in Paris is a 1966 Czech- American animated film directed by Gene Deitch and produced by William L. Snyder in extreme limited animation.\n\n\n=== Documents related to 'Baseraa' ===\n\n[Document 1 - Title: baseraa]\nContent: Baseraa is a 1981 Indian Bollywood film. The film was produced by Ramesh Behl, and directed by Ramesh Talwar. The film based on Marathi novel by Leela Phansalkar. stars Shashi Kapoor, Raakhee, Rekha, Poonam Dhillon, Raj Kiran, A.K. Hangal and Iftekar. The music was composed by R.D. Burman. The movie was a hit at the box office and the lead actor's performance was much praised. The film was remade in Telugu as\" Thodu Needa\"( 1983), in Tamil as\" Kanmaniye Pesu\"( 1986) and in Kannada as\" Suvvi Suvvalaali\"( 1998).\n\n\n=== Documents related to 'Gene Deitch' ===\n\n[Document 1 - Title: gene deitch]\nContent: Eugene Merril Deitch( born August 8, 1924) is an American illustrator, animator and film director. Based in Prague since 1959, Deitch is known for creating animated cartoons such as\" MunroTom Terrific\", and\" Nudnik\", as well as his work on the\" Popeye\" and\" Tom and Jerry\" series.\n\n\n=== Documents related to 'Ramesh Talwar' ===\n\n[Document 1 - Title: ramesh talwar]\nContent: Ramesh Talwar is an Indian film, theatre, television and film director, co-producer and actor. He is the nephew of the film writer, short story writer and playwright Sagar Sarhadi. Talwar began his career as a child artist in\" Love in Simla\"( 1958),\" Dhool Ka Phool\"( 1959) and\" Phool aur Kaliyan\"( 1960)( produced by V Shantaram; directed by Ram Gabale) which was a National Award winner \u2013 Gold medal for best children's film. He was Yash Chopra's assistant director between 1969 and 1979 and directed several films 1977 onwards. He is best known for directing \u2013\" Baseraa\"( 1981) which garnered him a Filmfare Best Director Award nomination and Doosra Aadmi. He is also known for directing\n\n\n[Document 2 - Title: ramesh talwar]\nContent: nomination and Doosra Aadmi. He is also known for directing numerous plays in theatre."
+            }
+            }
+        }
+        }
+    },
+        {
+        "question": "Do both films, Man Hunt (1941 film) and My Family (film), have the directors who are from the same country?",
+        "answer": "yes",
+        "type": "bridge_comparison",
+        "results": {
+        "RAG": {
+            "result": "Unknown",
+            "correct": false,
+            "details": {
+            "id": 159,
+            "type": "bridge_comparison",
+            "question": "Do both films, Man Hunt (1941 film) and My Family (film), have the directors who are from the same country?",
+            "answer": "yes",
+            "result": "Unknown",
+            "mode": "rag",
+            "llm_model": "openai/gpt-oss-120b:groq",
+            "entities": [],
+            "retrieval_context": {
+                "answer": "Unknown",
+                "source_documents": [
+                {
+                    "chunk_id": "doc_4461330_chunk_0",
+                    "title": "man hunt (1933 film)",
+                    "similarity_score": 0.0629674792,
+                    "content": "Man Hunt is a 1933 American Pre-Code mystery film directed by Irving Cummings and written by Sam Mintz and Leonard Praskins. The film stars Junior Durkin, Charlotte Henry, Dorothy Davenport, Arthur Vinton and Edward LeSaint. The film was released on May 24, 1933, by RKO Pictures."
+                },
+                {
+                    "chunk_id": "doc_1888890_chunk_0",
+                    "title": "the family (1987 film)",
+                    "similarity_score": 0.0418024063,
+                    "content": "The Family is a 1987 Italian film, directed by Ettore Scola and starred by Vittorio Gassman, Fanny Ardant, Philippe Noiret and Stefania Sandrelli. It was entered into the 1987 Cannes Film Festival."
+                },
+                {
+                    "chunk_id": "doc_4794179_chunk_0",
+                    "title": "a family man",
+                    "similarity_score": 0.0136637688,
+                    "content": "A Family Man (previous title \"The Headhunter's Calling\") is a 2016 American drama film directed by Mark Williams, in his directorial debut, and written by Bill Dubuque. The film tells the story of Dane Jensen, a Corporate Recruiter from Chicago, who must balance his career aspirations and his increasingly complex family life. The film stars Gerard Butler, Willem Dafoe, Anupam Kher, Alfred Molina, Alison Brie, and Gretchen Mol. Principal photography began on October 26, 2015 in Toronto. It screened at the 2016 Toronto International Film Festival."
+                },
+                {
+                    "chunk_id": "doc_4810113_chunk_0",
+                    "title": "man hunt (1936 film)",
+                    "similarity_score": -0.0069887638,
+                    "content": "Man Hunt is a 1936 American comedy film directed by William Clemens and written by Roy Chanslor. The film stars Ricardo Cortez, Marguerite Churchill, Charles\" Chic\" Sale, William Gargan, Dick Purcell and Olin Howland. The film was released by Warner Bros. on February 15, 1936."
+                },
+                {
+                    "chunk_id": "doc_3337895_chunk_0",
+                    "title": "the hunt (2006 film)",
+                    "similarity_score": -0.0196783543,
+                    "content": "The Hunt is a 2006 film directed by Fritz Kiersch. It stars Joe Michael Burke and Cliff De Young and is about two hunters and a boy who, while on a hunting trip, discover aliens."
+                },
+                {
+                    "chunk_id": "doc_1862664_chunk_0",
+                    "title": "man hunt (1941 film)",
+                    "similarity_score": -0.0252745152,
+                    "content": "Man Hunt is a 1941 American thriller film directed by Fritz Lang and starring Walter Pidgeon and Joan Bennett. It is based on the 1939 novel\" Rogue Male\" by Geoffrey Household and is set just prior to the Second World War. Lang had fled Germany into exile in the mid-1930s and this was the first of his four anti-Nazi films, which include\" Ministry of FearHangmen Also Die!\", and\" Cloak and Dagger\". It was Roddy McDowall's first Hollywood film. He had been evacuated from London following the Blitz. Man Hunt was one of many movies released in 1941 that was considered so pro-British that it influenced the American public( when the U.S. was officially neutral) towards"
+                },
+                {
+                    "chunk_id": "doc_2487414_chunk_0",
+                    "title": "my family, my films and my nation",
+                    "similarity_score": -0.041031599,
+                    "content": "My Family, My Films, and My Nation is a 1998 Indonesian political essay film directed and written by Garin Nugroho. The film is a montage of footage from some of his documentary films from the Orde Baru age under Suharto Regime. Nugroho's intent behind the film is to raise awareness of the social issues in Indonesia during the Suharto Regime. Nugroho added his own voice-over in order to display his opinion on certain social issues."
+                },
+                {
+                    "chunk_id": "doc_3638004_chunk_0",
+                    "title": "the husband hunter (british film)",
+                    "similarity_score": -0.0447267294,
+                    "content": "The Husband Hunter is a 1920 British silent drama film directed by Fred W. Durrant and starring C.M. Hallard, Madge Titheradge and Tom Reynolds. It was shot at Isleworth Studios."
+                },
+                {
+                    "chunk_id": "doc_3595239_chunk_0",
+                    "title": "charles j. hunt",
+                    "similarity_score": -0.0464948416,
+                    "content": "Charles J. Hunt( April 8, 1881 \u2013 February 3, 1976) was an American film editor and director. He also worked at various times as an actor, production manager and associate producer."
+                }
+                ],
+                "context_used": "=== Documents related to 'similarity_search' ===\n\n[Document 1 - Title: man hunt (1933 film)]\nContent: Man Hunt is a 1933 American Pre-Code mystery film directed by Irving Cummings and written by Sam Mintz and Leonard Praskins. The film stars Junior Durkin, Charlotte Henry, Dorothy Davenport, Arthur Vinton and Edward LeSaint. The film was released on May 24, 1933, by RKO Pictures.\n\n\n[Document 2 - Title: the family (1987 film)]\nContent: The Family is a 1987 Italian film, directed by Ettore Scola and starred by Vittorio Gassman, Fanny Ardant, Philippe Noiret and Stefania Sandrelli. It was entered into the 1987 Cannes Film Festival.\n\n\n[Document 3 - Title: a family man]\nContent: A Family Man (previous title \"The Headhunter's Calling\") is a 2016 American drama film directed by Mark Williams, in his directorial debut, and written by Bill Dubuque. The film tells the story of Dane Jensen, a Corporate Recruiter from Chicago, who must balance his career aspirations and his increasingly complex family life. The film stars Gerard Butler, Willem Dafoe, Anupam Kher, Alfred Molina, Alison Brie, and Gretchen Mol. Principal photography began on October 26, 2015 in Toronto. It screened at the 2016 Toronto International Film Festival.\n\n\n[Document 4 - Title: man hunt (1936 film)]\nContent: Man Hunt is a 1936 American comedy film directed by William Clemens and written by Roy Chanslor. The film stars Ricardo Cortez, Marguerite Churchill, Charles\" Chic\" Sale, William Gargan, Dick Purcell and Olin Howland. The film was released by Warner Bros. on February 15, 1936.\n\n\n[Document 5 - Title: the hunt (2006 film)]\nContent: The Hunt is a 2006 film directed by Fritz Kiersch. It stars Joe Michael Burke and Cliff De Young and is about two hunters and a boy who, while on a hunting trip, discover aliens.",
+                "total_chunks_retrieved": 9,
+                "k": 9
+            }
+            }
+        },
+        "LRAG": {
+            "result": "Unknown",
+            "correct": false,
+            "details": {
+            "id": 32,
+            "type": "bridge_comparison",
+            "question": "Do both films, Man Hunt (1941 film) and My Family (film), have the directors who are from the same country?",
+            "answer": "yes",
+            "entities": [
+                "Man Hunt (1941 film)",
+                "My Family (film)"
+            ],
+            "result": "Unknown",
+            "retrieval_context": {
+                "answer": "Unknown",
+                "source_documents": [
+                {
+                    "entity": "Man Hunt (1941 film)",
+                    "chunk_id": "doc_1862664_chunk_0",
+                    "title": "man hunt (1941 film)",
+                    "chunk_index": 0,
+                    "total_chunks": 2,
+                    "content": "Man Hunt is a 1941 American thriller film directed by Fritz Lang and starring Walter Pidgeon and Joan Bennett. It is based on the 1939 novel\" Rogue Male\" by Geoffrey Household and is set just prior to the Second World War. Lang had fled Germany into exile in the mid-1930s and this was the first of his four anti-Nazi films, which include\" Ministry of FearHangmen Also Die!\", and\" Cloak and Dagger\". It was Roddy McDowall's first Hollywood film. He had been evacuated from London following the Blitz. Man Hunt was one of many movies released in 1941 that was considered so pro-British that it influenced the American public( when the U.S. was officially neutral) towards"
+                },
+                {
+                    "entity": "Man Hunt (1941 film)",
+                    "chunk_id": "doc_1862664_chunk_1",
+                    "title": "man hunt (1941 film)",
+                    "chunk_index": 1,
+                    "total_chunks": 2,
+                    "content": "the American public( when the U.S. was officially neutral) towards being more inclined to the British point of view in World War II. The story was filmed again under its original title,\" Rogue Male\", as a BBC TV movie starring Peter O'Toole in 1976."
+                },
+                {
+                    "entity": "My Family (film)",
+                    "chunk_id": "doc_3306602_chunk_0",
+                    "title": "my family (film)",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "My Family is a 1995 independent American drama film directed by Gregory Nava, written by Nava and Anna Thomas, and starring Jimmy Smits, Edward James Olmos, and Esai Morales. The film depicts three generations of a Mexican American family who emigrated from Mexico and settled in East Los Angeles."
+                },
+                {
+                    "entity": "retrieved_by_similarity",
+                    "chunk_id": "doc_4461330_chunk_0",
+                    "title": "man hunt (1933 film)",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Man Hunt is a 1933 American Pre-Code mystery film directed by Irving Cummings and written by Sam Mintz and Leonard Praskins. The film stars Junior Durkin, Charlotte Henry, Dorothy Davenport, Arthur Vinton and Edward LeSaint. The film was released on May 24, 1933, by RKO Pictures."
+                },
+                {
+                    "entity": "retrieved_by_similarity",
+                    "chunk_id": "doc_4794179_chunk_0",
+                    "title": "a family man",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "A Family Man (previous title \"The Headhunter's Calling\") is a 2016 American drama film directed by Mark Williams, in his directorial debut, and written by Bill Dubuque. The film tells the story of Dane Jensen, a Corporate Recruiter from Chicago, who must balance his career aspirations and his increasingly complex family life. The film stars Gerard Butler, Willem Dafoe, Anupam Kher, Alfred Molina, Alison Brie, and Gretchen Mol. Principal photography began on October 26, 2015 in Toronto. It screened at the 2016 Toronto International Film Festival."
+                }
+                ],
+                "context_used": "=== Documents related to 'Man Hunt (1941 film)' ===\n\n[Document 1 - Title: man hunt (1941 film)]\nContent: Man Hunt is a 1941 American thriller film directed by Fritz Lang and starring Walter Pidgeon and Joan Bennett. It is based on the 1939 novel\" Rogue Male\" by Geoffrey Household and is set just prior to the Second World War. Lang had fled Germany into exile in the mid-1930s and this was the first of his four anti-Nazi films, which include\" Ministry of FearHangmen Also Die!\", and\" Cloak and Dagger\". It was Roddy McDowall's first Hollywood film. He had been evacuated from London following the Blitz....\n\n\n[Document 2 - Title: man hunt (1941 film)]\nContent: the American public( when the U.S. was officially neutral) towards being more inclined to the British point of view in World War II. The story was filmed again under its original title,\" Rogue Male\", as a BBC TV movie starring Peter O'Toole in 1976.\n\n\n=== Documents related to 'My Family (film)' ===\n\n[Document 1 - Title: my family (film)]\nContent: My Family is a 1995 independent American drama film directed by Gregory Nava, written by Nava and Anna Thomas, and starring Jimmy Smits, Edward James Olmos, and Esai Morales. The film depicts three generations of a Mexican American family who emigrated from Mexico and settled in East Los Angeles.\n\n\n=== Documents related to 'retrieved_by_similarity' ===\n\n[Document 1 - Title: man hunt (1933 film)]\nContent: Man Hunt is a 1933 American Pre-Code mystery film directed by Irving Cummings and written by Sam Mintz and Leonard Praskins. The film stars Junior Durkin, Charlotte Henry, Dorothy Davenport, Arthur Vinton and Edward LeSaint. The film was released on May 24, 1933, by RKO Pictures.\n\n\n[Document 2 - Title: a family man]\nContent: A Family Man (previous title \"The Headhunter's Calling\") is a 2016 American drama film directed by Mark Williams, in his directorial debut, and written by Bill Dubuque. The film tells the story of Dane Jensen, a Corporate Recruiter from Chicago, who must balance his career aspirations and his increasingly complex family life. The film stars Gerard Butler, Willem Dafoe, Anupam Kher, Alfred Molina, Alison Brie, and Gretchen Mol. Principal photography began on October 26, 2015 in Toronto. It screen...",
+                "entities_found": [
+                "Man Hunt (1941 film)",
+                "My Family (film)",
+                "retrieved_by_similarity"
+                ],
+                "total_chunks_retrieved": 5
+            },
+            "llm_model": "openai/gpt-oss-120b:groq"
+            }
+        },
+        "LRAG+G": {
+            "result": "Unknown",
+            "correct": false,
+            "details": {
+            "id": 32,
+            "type": "bridge_comparison",
+            "question": "Do both films, Man Hunt (1941 film) and My Family (film), have the directors who are from the same country?",
+            "answer": "yes",
+            "entities": [
+                "Man Hunt (1941 film)",
+                "My Family (film)"
+            ],
+            "result": "Unknown",
+            "retrieval_context": {
+                "answer": "Unknown",
+                "source_documents": [
+                {
+                    "entity": "Man Hunt (1941 film)",
+                    "chunk_id": "doc_1862664_chunk_0",
+                    "title": "man hunt (1941 film)",
+                    "chunk_index": 0,
+                    "total_chunks": 2,
+                    "content": "Man Hunt is a 1941 American thriller film directed by Fritz Lang and starring Walter Pidgeon and Joan Bennett. It is based on the 1939 novel\" Rogue Male\" by Geoffrey Household and is set just prior to the Second World War. Lang had fled Germany into exile in the mid-1930s and this was the first of his four anti-Nazi films, which include\" Ministry of FearHangmen Also Die!\", and\" Cloak and Dagger\". It was Roddy McDowall's first Hollywood film. He had been evacuated from London following the Blitz. Man Hunt was one of many movies released in 1941 that was considered so pro-British that it influenced the American public( when the U.S. was officially neutral) towards"
+                },
+                {
+                    "entity": "Man Hunt (1941 film)",
+                    "chunk_id": "doc_1862664_chunk_1",
+                    "title": "man hunt (1941 film)",
+                    "chunk_index": 1,
+                    "total_chunks": 2,
+                    "content": "the American public( when the U.S. was officially neutral) towards being more inclined to the British point of view in World War II. The story was filmed again under its original title,\" Rogue Male\", as a BBC TV movie starring Peter O'Toole in 1976."
+                },
+                {
+                    "entity": "My Family (film)",
+                    "chunk_id": "doc_3306602_chunk_0",
+                    "title": "my family (film)",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "My Family is a 1995 independent American drama film directed by Gregory Nava, written by Nava and Anna Thomas, and starring Jimmy Smits, Edward James Olmos, and Esai Morales. The film depicts three generations of a Mexican American family who emigrated from Mexico and settled in East Los Angeles."
+                },
+                {
+                    "entity": "retrieved_by_similarity",
+                    "chunk_id": "doc_4461330_chunk_0",
+                    "title": "man hunt (1933 film)",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Man Hunt is a 1933 American Pre-Code mystery film directed by Irving Cummings and written by Sam Mintz and Leonard Praskins. The film stars Junior Durkin, Charlotte Henry, Dorothy Davenport, Arthur Vinton and Edward LeSaint. The film was released on May 24, 1933, by RKO Pictures."
+                },
+                {
+                    "entity": "retrieved_by_similarity",
+                    "chunk_id": "doc_4794179_chunk_0",
+                    "title": "a family man",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "A Family Man (previous title \"The Headhunter's Calling\") is a 2016 American drama film directed by Mark Williams, in his directorial debut, and written by Bill Dubuque. The film tells the story of Dane Jensen, a Corporate Recruiter from Chicago, who must balance his career aspirations and his increasingly complex family life. The film stars Gerard Butler, Willem Dafoe, Anupam Kher, Alfred Molina, Alison Brie, and Gretchen Mol. Principal photography began on October 26, 2015 in Toronto. It screened at the 2016 Toronto International Film Festival."
+                }
+                ],
+                "context_used": "=== Documents related to 'Man Hunt (1941 film)' ===\n\n[Document 1 - Title: man hunt (1941 film)]\nContent: Man Hunt is a 1941 American thriller film directed by Fritz Lang and starring Walter Pidgeon and Joan Bennett. It is based on the 1939 novel\" Rogue Male\" by Geoffrey Household and is set just prior to the Second World War. Lang had fled Germany into exile in the mid-1930s and this was the first of his four anti-Nazi films, which include\" Ministry of FearHangmen Also Die!\", and\" Cloak and Dagger\". It was Roddy McDowall's first Hollywood film. He had been evacuated from London following the Blitz....\n\n\n[Document 2 - Title: man hunt (1941 film)]\nContent: the American public( when the U.S. was officially neutral) towards being more inclined to the British point of view in World War II. The story was filmed again under its original title,\" Rogue Male\", as a BBC TV movie starring Peter O'Toole in 1976.\n\n\n=== Documents related to 'My Family (film)' ===\n\n[Document 1 - Title: my family (film)]\nContent: My Family is a 1995 independent American drama film directed by Gregory Nava, written by Nava and Anna Thomas, and starring Jimmy Smits, Edward James Olmos, and Esai Morales. The film depicts three generations of a Mexican American family who emigrated from Mexico and settled in East Los Angeles.\n\n\n=== Documents related to 'retrieved_by_similarity' ===\n\n[Document 1 - Title: man hunt (1933 film)]\nContent: Man Hunt is a 1933 American Pre-Code mystery film directed by Irving Cummings and written by Sam Mintz and Leonard Praskins. The film stars Junior Durkin, Charlotte Henry, Dorothy Davenport, Arthur Vinton and Edward LeSaint. The film was released on May 24, 1933, by RKO Pictures.\n\n\n[Document 2 - Title: a family man]\nContent: A Family Man (previous title \"The Headhunter's Calling\") is a 2016 American drama film directed by Mark Williams, in his directorial debut, and written by Bill Dubuque. The film tells the story of Dane Jensen, a Corporate Recruiter from Chicago, who must balance his career aspirations and his increasingly complex family life. The film stars Gerard Butler, Willem Dafoe, Anupam Kher, Alfred Molina, Alison Brie, and Gretchen Mol. Principal photography began on October 26, 2015 in Toronto. It screen...",
+                "entities_found": [
+                "Man Hunt (1941 film)",
+                "My Family (film)",
+                "retrieved_by_similarity"
+                ],
+                "total_chunks_retrieved": 5
+            },
+            "llm_model": "openai/gpt-oss-120b:groq"
+            }
+        },
+        "RLRAG": {
+            "result": "Unknown",
+            "correct": false,
+            "details": {
+            "id": 32,
+            "type": "bridge_comparison",
+            "question": "Do both films, Man Hunt (1941 film) and My Family (film), have the directors who are from the same country?",
+            "answer": "yes",
+            "result": "Unknown",
+            "mode": "recursive_labeled_rag",
+            "llm_model": "openai/gpt-oss-120b:groq",
+            "entities": [
+                "Entities:\n\n[Man Hunt (1941 film)",
+                "My Family (film)"
+            ],
+            "retrieval_context": {
+                "answer": "Unknown",
+                "entities_found": [
+                "My Family (film)",
+                "Gregory Nava",
+                "similarity_search"
+                ],
+                "total_chunks_retrieved": 5,
+                "source_documents": [
+                {
+                    "entity": "My Family (film)",
+                    "chunk_id": "doc_3306602_chunk_0",
+                    "title": "my family (film)",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "My Family is a 1995 independent American drama film directed by Gregory Nava, written by Nava and Anna Thomas, and starring Jimmy Smits, Edward James Olmos, and Esai Morales. The film depicts three generations of a Mexican American family who emigrated from Mexico and settled in East Los Angeles."
+                },
+                {
+                    "entity": "Gregory Nava",
+                    "chunk_id": "doc_855561_chunk_0",
+                    "title": "gregory nava",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Gregory James Nava (born April 10, 1949) is an American film director, producer and screenwriter."
+                },
+                {
+                    "entity": "similarity_search",
+                    "chunk_id": "doc_4461330_chunk_0",
+                    "title": "man hunt (1933 film)",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Man Hunt is a 1933 American Pre-Code mystery film directed by Irving Cummings and written by Sam Mintz and Leonard Praskins. The film stars Junior Durkin, Charlotte Henry, Dorothy Davenport, Arthur Vinton and Edward LeSaint. The film was released on May 24, 1933, by RKO Pictures."
+                },
+                {
+                    "entity": "similarity_search",
+                    "chunk_id": "doc_4794179_chunk_0",
+                    "title": "a family man",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "A Family Man (previous title \"The Headhunter's Calling\") is a 2016 American drama film directed by Mark Williams, in his directorial debut, and written by Bill Dubuque. The film tells the story of Dane Jensen, a Corporate Recruiter from Chicago, who must balance his career aspirations and his increasingly complex family life. The film stars Gerard Butler, Willem Dafoe, Anupam Kher, Alfred Molina, Alison Brie, and Gretchen Mol. Principal photography began on October 26, 2015 in Toronto. It screened at the 2016 Toronto International Film Festival."
+                },
+                {
+                    "entity": "similarity_search",
+                    "chunk_id": "doc_4810113_chunk_0",
+                    "title": "man hunt (1936 film)",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Man Hunt is a 1936 American comedy film directed by William Clemens and written by Roy Chanslor. The film stars Ricardo Cortez, Marguerite Churchill, Charles\" Chic\" Sale, William Gargan, Dick Purcell and Olin Howland. The film was released by Warner Bros. on February 15, 1936."
+                }
+                ],
+                "context_used": "=== Documents related to 'My Family (film)' ===\n\n[Document 1 - Title: my family (film)]\nContent: My Family is a 1995 independent American drama film directed by Gregory Nava, written by Nava and Anna Thomas, and starring Jimmy Smits, Edward James Olmos, and Esai Morales. The film depicts three generations of a Mexican American family who emigrated from Mexico and settled in East Los Angeles.\n\n\n=== Documents related to 'Gregory Nava' ===\n\n[Document 1 - Title: gregory nava]\nContent: Gregory James Nava (born April 10, 1949) is an American film director, producer and screenwriter.\n\n\n=== Documents related to 'similarity_search' ===\n\n[Document 1 - Title: man hunt (1933 film)]\nContent: Man Hunt is a 1933 American Pre-Code mystery film directed by Irving Cummings and written by Sam Mintz and Leonard Praskins. The film stars Junior Durkin, Charlotte Henry, Dorothy Davenport, Arthur Vinton and Edward LeSaint. The film was released on May 24, 1933, by RKO Pictures.\n\n\n[Document 2 - Title: a family man]\nContent: A Family Man (previous title \"The Headhunter's Calling\") is a 2016 American drama film directed by Mark Williams, in his directorial debut, and written by Bill Dubuque. The film tells the story of Dane Jensen, a Corporate Recruiter from Chicago, who must balance his career aspirations and his increasingly complex family life. The film stars Gerard Butler, Willem Dafoe, Anupam Kher, Alfred Molina, Alison Brie, and Gretchen Mol. Principal photography began on October 26, 2015 in Toronto. It screened at the 2016 Toronto International Film Festival.\n\n\n[Document 3 - Title: man hunt (1936 film)]\nContent: Man Hunt is a 1936 American comedy film directed by William Clemens and written by Roy Chanslor. The film stars Ricardo Cortez, Marguerite Churchill, Charles\" Chic\" Sale, William Gargan, Dick Purcell and Olin Howland. The film was released by Warner Bros. on February 15, 1936."
+            }
+            }
+        },
+        "RLRAG+G": {
+            "result": "Yes",
+            "correct": false,
+            "details": {
+            "id": 32,
+            "type": "bridge_comparison",
+            "question": "Do both films, Man Hunt (1941 film) and My Family (film), have the directors who are from the same country?",
+            "answer": "yes",
+            "result": "Yes",
+            "mode": "recursive_labeled_rag+graph",
+            "llm_model": "openai/gpt-oss-120b:groq",
+            "entities": [
+                "Man Hunt (1941 film)",
+                "My Family (film)"
+            ],
+            "retrieval_context": {
+                "answer": "Yes",
+                "entities_found": [
+                "Man Hunt (1941 film)",
+                "My Family (film)",
+                "Fritz Lang",
+                "Gregory Nava"
+                ],
+                "total_chunks_retrieved": 5,
+                "source_documents": [
+                {
+                    "entity": "Man Hunt (1941 film)",
+                    "chunk_id": "doc_1862664_chunk_0",
+                    "title": "man hunt (1941 film)",
+                    "chunk_index": 0,
+                    "total_chunks": 2,
+                    "content": "Man Hunt is a 1941 American thriller film directed by Fritz Lang and starring Walter Pidgeon and Joan Bennett. It is based on the 1939 novel\" Rogue Male\" by Geoffrey Household and is set just prior to the Second World War. Lang had fled Germany into exile in the mid-1930s and this was the first of his four anti-Nazi films, which include\" Ministry of FearHangmen Also Die!\", and\" Cloak and Dagger\". It was Roddy McDowall's first Hollywood film. He had been evacuated from London following the Blitz. Man Hunt was one of many movies released in 1941 that was considered so pro-British that it influenced the American public( when the U.S. was officially neutral) towards"
+                },
+                {
+                    "entity": "Man Hunt (1941 film)",
+                    "chunk_id": "doc_1862664_chunk_1",
+                    "title": "man hunt (1941 film)",
+                    "chunk_index": 1,
+                    "total_chunks": 2,
+                    "content": "the American public( when the U.S. was officially neutral) towards being more inclined to the British point of view in World War II. The story was filmed again under its original title,\" Rogue Male\", as a BBC TV movie starring Peter O'Toole in 1976."
+                },
+                {
+                    "entity": "My Family (film)",
+                    "chunk_id": "doc_3306602_chunk_0",
+                    "title": "my family (film)",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "My Family is a 1995 independent American drama film directed by Gregory Nava, written by Nava and Anna Thomas, and starring Jimmy Smits, Edward James Olmos, and Esai Morales. The film depicts three generations of a Mexican American family who emigrated from Mexico and settled in East Los Angeles."
+                },
+                {
+                    "entity": "Fritz Lang",
+                    "chunk_id": "doc_2196846_chunk_0",
+                    "title": "fritz lang",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Friedrich Christian Anton\" Fritz\" Lang( December 5, 1890 \u2013 August 2, 1976) was an Austrian- German- American filmmaker, screenwriter, and occasional film producer and actor. One of the best- known\" \u00e9migr\u00e9s\" from Germany's school of Expressionism, he was dubbed the\" Master of Darkness\" by the British Film Institute. Lang's most famous films include the groundbreaking futuristic\" Metropolis\"( 1927) and the also influential\" M\"( 1931), a film noir precursor that he made before he moved to the United States."
+                },
+                {
+                    "entity": "Gregory Nava",
+                    "chunk_id": "doc_855561_chunk_0",
+                    "title": "gregory nava",
+                    "chunk_index": 0,
+                    "total_chunks": 1,
+                    "content": "Gregory James Nava (born April 10, 1949) is an American film director, producer and screenwriter."
+                }
+                ],
+                "context_used": "=== Documents related to 'Man Hunt (1941 film)' ===\n\n[Document 1 - Title: man hunt (1941 film)]\nContent: Man Hunt is a 1941 American thriller film directed by Fritz Lang and starring Walter Pidgeon and Joan Bennett. It is based on the 1939 novel\" Rogue Male\" by Geoffrey Household and is set just prior to the Second World War. Lang had fled Germany into exile in the mid-1930s and this was the first of his four anti-Nazi films, which include\" Ministry of FearHangmen Also Die!\", and\" Cloak and Dagger\". It was Roddy McDowall's first Hollywood film. He had been evacuated from London following the Blitz. Man Hunt was one of many movies released in 1941 that was considered so pro-British that it influenced the American public( when the U.S. was officially neutral) towards\n\n\n[Document 2 - Title: man hunt (1941 film)]\nContent: the American public( when the U.S. was officially neutral) towards being more inclined to the British point of view in World War II. The story was filmed again under its original title,\" Rogue Male\", as a BBC TV movie starring Peter O'Toole in 1976.\n\n\n=== Documents related to 'My Family (film)' ===\n\n[Document 1 - Title: my family (film)]\nContent: My Family is a 1995 independent American drama film directed by Gregory Nava, written by Nava and Anna Thomas, and starring Jimmy Smits, Edward James Olmos, and Esai Morales. The film depicts three generations of a Mexican American family who emigrated from Mexico and settled in East Los Angeles.\n\n\n=== Documents related to 'Fritz Lang' ===\n\n[Document 1 - Title: fritz lang]\nContent: Friedrich Christian Anton\" Fritz\" Lang( December 5, 1890 \u2013 August 2, 1976) was an Austrian- German- American filmmaker, screenwriter, and occasional film producer and actor. One of the best- known\" \u00e9migr\u00e9s\" from Germany's school of Expressionism, he was dubbed the\" Master of Darkness\" by the British Film Institute. Lang's most famous films include the groundbreaking futuristic\" Metropolis\"( 1927) and the also influential\" M\"( 1931), a film noir precursor that he made before he moved to the United States.\n\n\n=== Documents related to 'Gregory Nava' ===\n\n[Document 1 - Title: gregory nava]\nContent: Gregory James Nava (born April 10, 1949) is an American film director, producer and screenwriter."
+            }
+            }
+        }
+        }
+    },
+]

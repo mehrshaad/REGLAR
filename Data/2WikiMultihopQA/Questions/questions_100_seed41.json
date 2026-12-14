@@ -1,0 +1,1688 @@
+[
+  {
+    "id": "0729da3c0bde11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "What is the date of death of Philibert I, Duke Of Savoy's mother?",
+    "answer": "23 August 1478",
+    "supporting_facts": {
+      "title": [
+        "Philibert I, Duke of Savoy",
+        "Yolande of Valois"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "002e925e0bde11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "What is the date of death of the director of film The Organization (Film)?",
+    "answer": "December 12, 2012",
+    "supporting_facts": {
+      "title": [
+        "The Organization (film)",
+        "Don Medford"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "cb44473b08b511ebbd88ac1f6bf848b6",
+    "type": "comparison",
+    "question": "Which film came out first, Stag Night Of The Dead or Winter Of Frozen Dreams?",
+    "answer": "Winter Of Frozen Dreams",
+    "supporting_facts": {
+      "title": [
+        "Stag Night of the Dead",
+        "Winter of Frozen Dreams"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "9977d29c0bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "What is the cause of death of performer of song Voi Voi?",
+    "answer": "illness",
+    "supporting_facts": {
+      "title": [
+        "Voi Voi",
+        "Nora Brockstedt"
+      ],
+      "sent_id": [
+        1,
+        4
+      ]
+    }
+  },
+  {
+    "id": "1592b1e5087c11ebbd69ac1f6bf848b6",
+    "type": "comparison",
+    "question": "Who died first, Maurice Garçon or Catherine Pavlovna Of Russia?",
+    "answer": "Catherine Pavlovna Of Russia",
+    "supporting_facts": {
+      "title": [
+        "Maurice Garçon",
+        "Catherine Pavlovna of Russia"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "d2c47e1008df11ebbda1ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "question": "Which film whose director is younger, Many Tanks Mr. Atkins or Do Musafir?",
+    "answer": "Do Musafir",
+    "supporting_facts": {
+      "title": [
+        "Many Tanks Mr. Atkins",
+        "Do Musafir",
+        "Roy William Neill",
+        "Devendra Goel"
+      ],
+      "sent_id": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "1c8ba12808cb11ebbd92ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "question": "Which film has the director died earlier, Miss Mink Of 1949 or And Baby Makes Three?",
+    "answer": "Miss Mink Of 1949",
+    "supporting_facts": {
+      "title": [
+        "Miss Mink of 1949",
+        "And Baby Makes Three",
+        "Glenn Tryon",
+        "Henry Levin (film director)"
+      ],
+      "sent_id": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "33e124b80bde11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Where did Sir Richard Butler Of Polestown's father die?",
+    "answer": "Gowran",
+    "supporting_facts": {
+      "title": [
+        "Sir Richard Butler of Polestown",
+        "James Butler, 3rd Earl of Ormond"
+      ],
+      "sent_id": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "ce0a4f9408eb11ebbda7ac1f6bf848b6",
+    "type": "comparison",
+    "question": "Were Julien Guerrier and Marc Pajot of the same nationality?",
+    "answer": "yes",
+    "supporting_facts": {
+      "title": [
+        "Julien Guerrier",
+        "Marc Pajot"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "8fd3ff820bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Where did the director of film The Loves Of Madame Dubarry die?",
+    "answer": "West Sussex",
+    "supporting_facts": {
+      "title": [
+        "The Loves of Madame Dubarry",
+        "Marcel Varnel"
+      ],
+      "sent_id": [
+        1,
+        8
+      ]
+    }
+  },
+  {
+    "id": "e09eca77089011ebbd72ac1f6bf848b6",
+    "type": "comparison",
+    "question": "Who was born first out of Michal Vabroušek and Laurie Rowley?",
+    "answer": "Laurie Rowley",
+    "supporting_facts": {
+      "title": [
+        "Michal Vabroušek",
+        "Laurie Rowley"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "85f57c3808d511ebbd98ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "question": "Which film has the director who is older, 100.000 Dollari Per Ringo or Water (1985 Film)?",
+    "answer": "100.000 Dollari Per Ringo",
+    "supporting_facts": {
+      "title": [
+        "100.000 dollari per Ringo",
+        "Water (1985 film)",
+        "Alberto De Martino",
+        "Dick Clement"
+      ],
+      "sent_id": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "748ac0e60bd911eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Where was the place of death of Countess Catharina Belgica Of Nassau's father?",
+    "answer": "Delft",
+    "supporting_facts": {
+      "title": [
+        "Countess Catharina Belgica of Nassau",
+        "William the Silent"
+      ],
+      "sent_id": [
+        1,
+        7
+      ]
+    }
+  },
+  {
+    "id": "86aedade0baf11ebab90acde48001122",
+    "type": "inference",
+    "question": "Who is Archduke Charles Joseph Of Austria (1745–1761)'s father?",
+    "answer": "Francis I, Holy Roman Emperor",
+    "supporting_facts": {
+      "title": [
+        "Archduke Charles Joseph of Austria (1745–1761)",
+        "Maria Theresa"
+      ],
+      "sent_id": [
+        0,
+        11
+      ]
+    }
+  },
+  {
+    "id": "0c1dfa940bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "What nationality is Archduke Leopold Salvator Of Austria's mother?",
+    "answer": "Italian",
+    "supporting_facts": {
+      "title": [
+        "Archduke Leopold Salvator of Austria",
+        "Princess Maria Immaculata of Bourbon-Two Sicilies (1844–1899)"
+      ],
+      "sent_id": [
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "id": "9bc1ee520bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Where did Leona Woods's husband die?",
+    "answer": "Los Angeles",
+    "supporting_facts": {
+      "title": [
+        "Leona Woods",
+        "Willard Libby"
+      ],
+      "sent_id": [
+        8,
+        11
+      ]
+    }
+  },
+  {
+    "id": "835ec3be0bda11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Who is the spouse of the director of film Otec Neznámý Aneb Cesta Do Hlubin Duše Výstrojního Náčelníka?",
+    "answer": "Alena Mihulová",
+    "supporting_facts": {
+      "title": [
+        "Otec neznámý aneb cesta do hlubin duše výstrojního náčelníka",
+        "Karel Kachyňa"
+      ],
+      "sent_id": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "87c708fb087711ebbd67ac1f6bf848b6",
+    "type": "comparison",
+    "question": "Which film was released first, Panneer Pushpangal or The Pearl Of Death?",
+    "answer": "The Pearl Of Death",
+    "supporting_facts": {
+      "title": [
+        "Panneer Pushpangal",
+        "The Pearl of Death"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "4fb859d60bd911eba7f7acde48001122",
+    "type": "compositional",
+    "question": "What is the award that the performer of song Wrist (Chris Brown Song) received?",
+    "answer": "Grammy Award for Best R&B Album",
+    "supporting_facts": {
+      "title": [
+        "Wrist (Chris Brown song)",
+        "Chris Brown"
+      ],
+      "sent_id": [
+        0,
+        9
+      ]
+    }
+  },
+  {
+    "id": "576ec48a0bde11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Where did the founder of university Seton Hall University die?",
+    "answer": "Newark",
+    "supporting_facts": {
+      "title": [
+        "Seton Hall University",
+        "James Roosevelt Bayley"
+      ],
+      "sent_id": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "c27b592008b411ebbd88ac1f6bf848b6",
+    "type": "comparison",
+    "question": "Who is younger, Luciano Tajoli or Mattia Trianni?",
+    "answer": "Mattia Trianni",
+    "supporting_facts": {
+      "title": [
+        "Luciano Tajoli",
+        "Mattia Trianni"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "55dc0b7a088f11ebbd72ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "question": "Which film has the director born earlier, Douce Violence (Film) or The Cowboy'S Flute?",
+    "answer": "The Cowboy'S Flute",
+    "supporting_facts": {
+      "title": [
+        "Douce violence (film)",
+        "The Cowboy's Flute",
+        "Max Pécas",
+        "Te Wei"
+      ],
+      "sent_id": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "6d7b4b1308dd11ebbd9dac1f6bf848b6",
+    "type": "bridge_comparison",
+    "question": "Which film has the director who is older than the other, Season Of Strangers or The Yellow Teddy Bears? ",
+    "answer": "Season Of Strangers",
+    "supporting_facts": {
+      "title": [
+        "Season of Strangers",
+        "The Yellow Teddy Bears",
+        "Maya Deren",
+        "Robert Hartford-Davis"
+      ],
+      "sent_id": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "59f6f19809ae11ebbdb0ac1f6bf848b6",
+    "type": "comparison",
+    "question": "Which song was released first, L'Histoire D'Une Fée, C'Est... or I Can Change (Lcd Soundsystem Song)?",
+    "answer": "L'Histoire D'Une Fée, C'Est...",
+    "supporting_facts": {
+      "title": [
+        "L'Histoire d'une fée, c'est...",
+        "I Can Change (LCD Soundsystem song)"
+      ],
+      "sent_id": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "8f5abd7b094611ebbdaeac1f6bf848b6",
+    "type": "comparison",
+    "question": "Which film came out earlier, Indradhanura Chhai or The Death Of Black King?",
+    "answer": "The Death Of Black King",
+    "supporting_facts": {
+      "title": [
+        "Indradhanura Chhai",
+        "The Death of Black King"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "63033a79087911ebbd67ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "question": "Which film has the director died first, Tucson Raiders or Vai Que É Mole?",
+    "answer": "Tucson Raiders",
+    "supporting_facts": {
+      "title": [
+        "Tucson Raiders",
+        "Vai que É Mole",
+        "Spencer Gordon Bennet",
+        "J. B. Tanko"
+      ],
+      "sent_id": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "5495b6560bde11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Which country the director of film Labu Dan Labi is from?",
+    "answer": "Malaysia",
+    "supporting_facts": {
+      "title": [
+        "Labu dan Labi",
+        "P. Ramlee"
+      ],
+      "sent_id": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "007b76e80bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Where did the director of film Secret Lives (Film) die?",
+    "answer": "Nice",
+    "supporting_facts": {
+      "title": [
+        "Secret Lives (film)",
+        "Edmond T. Gréville"
+      ],
+      "sent_id": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "3c68e44c0bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Where was the place of death of Alessandro Vitelli's father?",
+    "answer": "Florence",
+    "supporting_facts": {
+      "title": [
+        "Alessandro Vitelli",
+        "Paolo Vitelli (condottiero)"
+      ],
+      "sent_id": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "4d982dc308c111ebbd8bac1f6bf848b6",
+    "type": "bridge_comparison",
+    "question": "Which film has the director died earlier, Condemned Women or Faces In The Dark?",
+    "answer": "Condemned Women",
+    "supporting_facts": {
+      "title": [
+        "Condemned Women",
+        "Faces in the Dark",
+        "Lew Landers",
+        "David Eady (film director)"
+      ],
+      "sent_id": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "cf776ad6091d11ebbdaeac1f6bf848b6",
+    "type": "comparison",
+    "question": "Which film came out earlier, Kevin Of The North or No Hay Pan?",
+    "answer": "Kevin Of The North",
+    "supporting_facts": {
+      "title": [
+        "Kevin of the North",
+        "No Hay Pan"
+      ],
+      "sent_id": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "a5e6e806084911ebbd55ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "question": "Which film has the director born first, Condannato A Nozze or All My Lenins?",
+    "answer": "Condannato A Nozze",
+    "supporting_facts": {
+      "title": [
+        "Condannato a nozze",
+        "All My Lenins",
+        "Giuseppe Piccioni",
+        "Hardi Volmer"
+      ],
+      "sent_id": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "c67baef608dc11ebbd9dac1f6bf848b6",
+    "type": "bridge_comparison",
+    "question": "Which film has the director who is older than the other, American Scary or Cheaper By The Dozen 2? ",
+    "answer": "Cheaper By The Dozen 2",
+    "supporting_facts": {
+      "title": [
+        "American Scary",
+        "Cheaper by the Dozen 2",
+        "John E. Hudgens",
+        "Adam Shankman"
+      ],
+      "sent_id": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "e6d897d908e911ebbda7ac1f6bf848b6",
+    "type": "comparison",
+    "question": "Who was born earlier, Ivo Linna or John Matthew Wilson Young?",
+    "answer": "John Matthew Wilson Young",
+    "supporting_facts": {
+      "title": [
+        "Ivo Linna",
+        "John Matthew Wilson Young"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "fcefb6a00bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "What is the place of birth of the director of film Super Singh?",
+    "answer": "Jalandhar",
+    "supporting_facts": {
+      "title": [
+        "Super Singh",
+        "Anurag Singh (director)"
+      ],
+      "sent_id": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "4afe64800bde11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "What nationality is the director of film Tiki Tiki?",
+    "answer": "British",
+    "supporting_facts": {
+      "title": [
+        "Tiki Tiki",
+        "Gerald Potterton"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "9e506db00bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Who is the mother of the director of film Brenda Brave?",
+    "answer": "Käbi Laretei",
+    "supporting_facts": {
+      "title": [
+        "Brenda Brave",
+        "Daniel Bergman"
+      ],
+      "sent_id": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "f775073c086b11ebbd60ac1f6bf848b6",
+    "type": "comparison",
+    "question": "Are both The Pledge (Film) and Mother Of George from the same country?",
+    "answer": "yes",
+    "supporting_facts": {
+      "title": [
+        "The Pledge (film)",
+        "Mother of George"
+      ],
+      "sent_id": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "6e77655c0bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Where did the director of film Forest Of Love die?",
+    "answer": "Rome",
+    "supporting_facts": {
+      "title": [
+        "Forest of Love",
+        "Alberto Bevilacqua"
+      ],
+      "sent_id": [
+        0,
+        14
+      ]
+    }
+  },
+  {
+    "id": "18d5bb700bde11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Where did the director of film Crd (Film) study?",
+    "answer": "UCLA",
+    "supporting_facts": {
+      "title": [
+        "CRD (film)",
+        "Kranti Kanade"
+      ],
+      "sent_id": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "a405c165088111ebbd6dac1f6bf848b6",
+    "type": "bridge_comparison",
+    "question": "Which film has the director who is older than the other, Circus Ramudu or My Left Foot? ",
+    "answer": "Circus Ramudu",
+    "supporting_facts": {
+      "title": [
+        "Circus Ramudu",
+        "My Left Foot",
+        "Dasari Narayana Rao",
+        "Jim Sheridan"
+      ],
+      "sent_id": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "ea897033084e11ebbd56ac1f6bf848b6",
+    "type": "comparison",
+    "question": "Who was born first out of Marie Agba-Otikpo and Mariam El-Masri?",
+    "answer": "Marie Agba-Otikpo",
+    "supporting_facts": {
+      "title": [
+        "Marie Agba-Otikpo",
+        "Mariam El-Masri"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "61ca889708e211ebbda3ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "question": "Which film whose director is younger, Told In The Hills or Goodnight, Sweet Marilyn?",
+    "answer": "Goodnight, Sweet Marilyn",
+    "supporting_facts": {
+      "title": [
+        "Told in the Hills",
+        "Goodnight, Sweet Marilyn",
+        "George Melford",
+        "Larry Buchanan"
+      ],
+      "sent_id": [
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "248eed6c0baf11ebab90acde48001122",
+    "type": "inference",
+    "question": "Who is Harry Mallaby-Deeley's sibling-in-law?",
+    "answer": "Isabel Jay",
+    "supporting_facts": {
+      "title": [
+        "Harry Mallaby-Deeley",
+        "Frank Curzon"
+      ],
+      "sent_id": [
+        2,
+        1
+      ]
+    }
+  },
+  {
+    "id": "dfe45f0a08be11ebbd8aac1f6bf848b6",
+    "type": "bridge_comparison",
+    "question": "Which film has the director born later, The Tender Hour or Puss Without Boots?",
+    "answer": "Puss Without Boots",
+    "supporting_facts": {
+      "title": [
+        "The Tender Hour",
+        "Puss Without Boots",
+        "George Fitzmaurice",
+        "Fernando Cortés"
+      ],
+      "sent_id": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "2c43f3d40bde11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Where did the composer of film Henry V (1944 Film) die?",
+    "answer": "Ischia",
+    "supporting_facts": {
+      "title": [
+        "Henry V (1944 film)",
+        "William Walton"
+      ],
+      "sent_id": [
+        4,
+        6
+      ]
+    }
+  },
+  {
+    "id": "cb9d5ad408a911ebbd80ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "question": "Which film whose director is younger, Oxford Gardens or Casa Da Mãe Joana?",
+    "answer": "Oxford Gardens",
+    "supporting_facts": {
+      "title": [
+        "Oxford Gardens",
+        "Casa da Mãe Joana",
+        "Obi Emelonye",
+        "Hugo Carvana"
+      ],
+      "sent_id": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "171c6a460bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Which country William Herbert, 18Th Earl Of Pembroke's father is from?",
+    "answer": "British",
+    "supporting_facts": {
+      "title": [
+        "William Herbert, 18th Earl of Pembroke",
+        "Henry Herbert, 17th Earl of Pembroke"
+      ],
+      "sent_id": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "e9e18ee608d811ebbd9cac1f6bf848b6",
+    "type": "comparison",
+    "question": "Which film was released first, Kalaya Tasmai Namaha or Undercover With The Kkk?",
+    "answer": "Undercover With The Kkk",
+    "supporting_facts": {
+      "title": [
+        "Kalaya Tasmai Namaha",
+        "Undercover with the KKK"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "933d94640bd911eba7f7acde48001122",
+    "type": "compositional",
+    "question": "When was Ebba Busch Thor's husband born?",
+    "answer": "21 February 1986",
+    "supporting_facts": {
+      "title": [
+        "Ebba Busch Thor",
+        "Niklas Busch Thor"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "1c6aa99808e911ebbda7ac1f6bf848b6",
+    "type": "comparison",
+    "question": "Who was born later, Haris Bashir or Mokete Mokhosi?",
+    "answer": "Haris Bashir",
+    "supporting_facts": {
+      "title": [
+        "Haris Bashir",
+        "Mokete Mokhosi"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "a8b90372089211ebbd73ac1f6bf848b6",
+    "type": "comparison",
+    "question": "Was Duncan Currie or Latimer Neville, 6Th Baron Braybrooke born first?",
+    "answer": "Latimer Neville, 6Th Baron Braybrooke",
+    "supporting_facts": {
+      "title": [
+        "Duncan Currie",
+        "Latimer Neville, 6th Baron Braybrooke"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "0bb407d708d611ebbd98ac1f6bf848b6",
+    "type": "comparison",
+    "question": "Who was born later, Maciej Cieplucha or Graham Strange?",
+    "answer": "Maciej Cieplucha",
+    "supporting_facts": {
+      "title": [
+        "Maciej Cieplucha",
+        "Graham Strange"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "96185ef40bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "What nationality is Bertha Of Hereford's mother?",
+    "answer": "Welsh",
+    "supporting_facts": {
+      "title": [
+        "Bertha of Hereford",
+        "Sibyl de Neufmarché"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "c0cc52ed093f11ebbdaeac1f6bf848b6",
+    "type": "comparison",
+    "question": "Are both The Ladykillers and The Damned United from the same country?",
+    "answer": "yes",
+    "supporting_facts": {
+      "title": [
+        "The Ladykillers",
+        "The Damned United"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "9e09d735097911ebbdb0ac1f6bf848b6",
+    "type": "comparison",
+    "question": "Are both Do Sineh and Forest Hill, Louisiana located in the same country?",
+    "answer": "no",
+    "supporting_facts": {
+      "title": [
+        "Do Sineh",
+        "Forest Hill, Louisiana"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "1cfbe61008d311ebbd96ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "question": "Which film has the director who was born first, O'Shaughnessy'S Boy or Sunday Light?",
+    "answer": "O'Shaughnessy'S Boy",
+    "supporting_facts": {
+      "title": [
+        "O'Shaughnessy's Boy",
+        "Sunday Light",
+        "Richard Boleslawski",
+        "José Luis Garci"
+      ],
+      "sent_id": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "39eb7c300bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Where does the director of film Spoken Word (Film) work at?",
+    "answer": "Florida State",
+    "supporting_facts": {
+      "title": [
+        "Spoken Word (film)",
+        "Victor Nuñez"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "cce33f4e09a811ebbdb0ac1f6bf848b6",
+    "type": "comparison",
+    "question": "Which song was released earlier, Right Back At It Again or Donne-Moi Le Temps?",
+    "answer": "Donne-Moi Le Temps",
+    "supporting_facts": {
+      "title": [
+        "Right Back at It Again",
+        "Donne-moi le temps"
+      ],
+      "sent_id": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "608c01f00bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "What is the place of birth of the director of film The One And Only Ivan (Film)?",
+    "answer": "London",
+    "supporting_facts": {
+      "title": [
+        "The One and Only Ivan (film)",
+        "Thea Sharrock"
+      ],
+      "sent_id": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "571bef1a0bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "What is the date of death of James Compton, 5Th Earl Of Northampton's father?",
+    "answer": "15 April 1727",
+    "supporting_facts": {
+      "title": [
+        "James Compton, 5th Earl of Northampton",
+        "George Compton, 4th Earl of Northampton"
+      ],
+      "sent_id": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "1604c03a0bde11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Where was the place of burial of Margaret Clifford, Countess Of Cumberland's father?",
+    "answer": "Chenies",
+    "supporting_facts": {
+      "title": [
+        "Margaret Clifford, Countess of Cumberland",
+        "Francis Russell, 2nd Earl of Bedford"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "60088748087511ebbd67ac1f6bf848b6",
+    "type": "comparison",
+    "question": "Who died first, Juan Fernández De Híjar Y Cabrera or Adam Huntsman?",
+    "answer": "Juan Fernández De Híjar Y Cabrera",
+    "supporting_facts": {
+      "title": [
+        "Juan Fernández de Híjar y Cabrera",
+        "Adam Huntsman"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "7250010e0bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Where was the place of burial of Kunigunde Of Poland's father?",
+    "answer": "Wawel Cathedral",
+    "supporting_facts": {
+      "title": [
+        "Kunigunde of Poland",
+        "Władysław I Łokietek"
+      ],
+      "sent_id": [
+        0,
+        9
+      ]
+    }
+  },
+  {
+    "id": "cfb1d1ed092e11ebbdaeac1f6bf848b6",
+    "type": "comparison",
+    "question": "Which film came out earlier, Bhuvan Shome or Plugg?",
+    "answer": "Bhuvan Shome",
+    "supporting_facts": {
+      "title": [
+        "Bhuvan Shome",
+        "Plugg"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "4c2b86d00bde11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Where did the director of film Shelley (Film) study?",
+    "answer": "National Film School of Denmark",
+    "supporting_facts": {
+      "title": [
+        "Shelley (film)",
+        "Ali Abbasi (director)"
+      ],
+      "sent_id": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "7ff949800bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "What is the place of birth of the director of film The Adventures Of The Wilderness Family?",
+    "answer": "British",
+    "supporting_facts": {
+      "title": [
+        "The Adventures of the Wilderness Family",
+        "Stewart Raffill"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "c6bac3e00bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Where was the mother of Prince George Bernhard Of Anhalt-Dessau born?",
+    "answer": "Bad Homburg vor der Höhe",
+    "supporting_facts": {
+      "title": [
+        "Prince George Bernhard of Anhalt-Dessau",
+        "Princess Amalie of Hesse-Homburg"
+      ],
+      "sent_id": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "b940e2ea0bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Where was the place of death of Ansegisel's father?",
+    "answer": "Remiremont",
+    "supporting_facts": {
+      "title": [
+        "Ansegisel",
+        "Arnulf of Metz"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "90c516d3087b11ebbd68ac1f6bf848b6",
+    "type": "comparison",
+    "question": "Who is older, Domènec Balmanya or Michel Schneider?",
+    "answer": "Domènec Balmanya",
+    "supporting_facts": {
+      "title": [
+        "Domènec Balmanya",
+        "Michel Schneider"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "ba0a418c089611ebbd76ac1f6bf848b6",
+    "type": "comparison",
+    "question": "Are Churchill Island and Brisk Island located in the same country?",
+    "answer": "yes",
+    "supporting_facts": {
+      "title": [
+        "Churchill Island",
+        "Brisk Island"
+      ],
+      "sent_id": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "fc6760640bd911eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Who is the child of the director of film Golden Night?",
+    "answer": "Félix Moati",
+    "supporting_facts": {
+      "title": [
+        "Golden Night",
+        "Serge Moati"
+      ],
+      "sent_id": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "88adf4ed089511ebbd75ac1f6bf848b6",
+    "type": "comparison",
+    "question": "Did the movies Passer L'Hiver and In My Skin, originate from the same country?",
+    "answer": "yes",
+    "supporting_facts": {
+      "title": [
+        "Passer l'hiver",
+        "In My Skin"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "28888b78088311ebbd6dac1f6bf848b6",
+    "type": "bridge_comparison",
+    "question": "Which film has the director born later, Abenteuer In Bamsdorf or Never Again As Before?",
+    "answer": "Never Again As Before",
+    "supporting_facts": {
+      "title": [
+        "Abenteuer in Bamsdorf",
+        "Never Again as Before",
+        "Konrad Petzold",
+        "Giacomo Campiotti"
+      ],
+      "sent_id": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "227adf2c086c11ebbd60ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "question": "Which film has the director born earlier, Beauties At War or Beyond Forty?",
+    "answer": "Beyond Forty",
+    "supporting_facts": {
+      "title": [
+        "Beauties at War",
+        "Beyond Forty",
+        "Patrice Leconte",
+        "Anne Claire Poirier"
+      ],
+      "sent_id": [
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "ec697d900bda11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Who is the father of the performer of song Instant Pleasure (Song)?",
+    "answer": "Loudon Wainwright III",
+    "supporting_facts": {
+      "title": [
+        "Instant Pleasure (song)",
+        "Rufus Wainwright"
+      ],
+      "sent_id": [
+        1,
+        11
+      ]
+    }
+  },
+  {
+    "id": "f90c6236094511ebbdaeac1f6bf848b6",
+    "type": "comparison",
+    "question": "Which film was released more recently, Men On Her Mind or Cien Años De Perdón?",
+    "answer": "Cien Años De Perdón",
+    "supporting_facts": {
+      "title": [
+        "Men on Her Mind",
+        "Cien años de perdón"
+      ],
+      "sent_id": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "d4ec39a80bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "What is the date of death of John Ii Casimir Vasa's mother?",
+    "answer": "10 July 1631",
+    "supporting_facts": {
+      "title": [
+        "John II Casimir Vasa",
+        "Constance of Austria"
+      ],
+      "sent_id": [
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "id": "265fbd5c0bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Where did the director of film Dis-Moi Que Tu M'Aimes die?",
+    "answer": "La Celle-Saint-Cloud",
+    "supporting_facts": {
+      "title": [
+        "Dis-moi que tu m'aimes",
+        "Michel Boisrond"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "6d0f23b008b011ebbd84ac1f6bf848b6",
+    "type": "comparison",
+    "question": "Which film was released more recently, The Meanest Man In Texas or Terms Of Endearment?",
+    "answer": "The Meanest Man In Texas",
+    "supporting_facts": {
+      "title": [
+        "The Meanest Man in Texas",
+        "Terms of Endearment"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "11b996700bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Which award the director of film The Seagull (2018 Film) won?",
+    "answer": "Tony Award for Best Direction of a Musical",
+    "supporting_facts": {
+      "title": [
+        "The Seagull (2018 film)",
+        "Michael Mayer (director)"
+      ],
+      "sent_id": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "92d51c3a0bda11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Where did Antónia Zichy's husband die?",
+    "answer": "Pest",
+    "supporting_facts": {
+      "title": [
+        "Antónia Zichy",
+        "Lajos Batthyány"
+      ],
+      "sent_id": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "9ee0ca140bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "What is the date of death of Princess María Cristina Of Orléans's father?",
+    "answer": "4 February 1890",
+    "supporting_facts": {
+      "title": [
+        "Princess María Cristina of Orléans",
+        "Antoine, Duke of Montpensier"
+      ],
+      "sent_id": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "1d8cc83e0bde11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "What nationality is the director of film Players (1979 Film)?",
+    "answer": "British",
+    "supporting_facts": {
+      "title": [
+        "Players (1979 film)",
+        "Anthony Harvey"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "2858ddc609b211ebbdb0ac1f6bf848b6",
+    "type": "comparison",
+    "question": "Which song was released first, Backseat Freestyle or R U The Girl?",
+    "answer": "R U The Girl",
+    "supporting_facts": {
+      "title": [
+        "Backseat Freestyle",
+        "R U the Girl"
+      ],
+      "sent_id": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "31c340da0bde11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "What is the date of death of Julia Livia's father?",
+    "answer": "14 September 23",
+    "supporting_facts": {
+      "title": [
+        "Julia Livia",
+        "Drusus Julius Caesar"
+      ],
+      "sent_id": [
+        0,
+        9
+      ]
+    }
+  },
+  {
+    "id": "8e4c27b308b511ebbd88ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "question": "Which film has the director who died first, A Southern Yankee or The Desert'S Price?",
+    "answer": "The Desert'S Price",
+    "supporting_facts": {
+      "title": [
+        "A Southern Yankee",
+        "The Desert's Price",
+        "Edward Sedgwick",
+        "W. S. Van Dyke"
+      ],
+      "sent_id": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "1b76a1a008d711ebbd99ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "question": "Which film whose director was born first, The Brain Leeches or Forged Passport?",
+    "answer": "Forged Passport",
+    "supporting_facts": {
+      "title": [
+        "The Brain Leeches",
+        "Forged Passport",
+        "Fred Olen Ray",
+        "John H. Auer"
+      ],
+      "sent_id": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "7d8ccdc2087011ebbd63ac1f6bf848b6",
+    "type": "comparison",
+    "question": "Who died later, Ben Enwonwu or Hezekiah Niles?",
+    "answer": "Ben Enwonwu",
+    "supporting_facts": {
+      "title": [
+        "Ben Enwonwu",
+        "Hezekiah Niles"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "0fd1f4a608ac11ebbd82ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "question": "Which film has the director died first, Affair In Trinidad or Alfonso Xii And María Cristina?",
+    "answer": "Alfonso Xii And María Cristina",
+    "supporting_facts": {
+      "title": [
+        "Affair in Trinidad",
+        "Alfonso XII and María Cristina",
+        "Vincent Sherman",
+        "Alfonso Balcázar"
+      ],
+      "sent_id": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "68e304160bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Where was the mother of Desiderata Of The Lombards born?",
+    "answer": "Brescia",
+    "supporting_facts": {
+      "title": [
+        "Desiderata of the Lombards",
+        "Ansa, Queen of the Lombards"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "1efc35f60bde11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Where did the director of film Dad Made Dirty Movies graduate from?",
+    "answer": "Krastyo Sarafov National Academy for Theatre and Film Arts",
+    "supporting_facts": {
+      "title": [
+        "Dad Made Dirty Movies",
+        "Jordan Todorov"
+      ],
+      "sent_id": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "7d4329fe0bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Where did the director of film Akcja Pod Arsenałem graduate from?",
+    "answer": "National Film School in Łódź",
+    "supporting_facts": {
+      "title": [
+        "Akcja pod Arsenałem",
+        "Jan Łomnicki"
+      ],
+      "sent_id": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "30f74592085b11ebbd5cac1f6bf848b6",
+    "type": "comparison",
+    "question": "Was Harry Collett or Zara Long born first?",
+    "answer": "Zara Long",
+    "supporting_facts": {
+      "title": [
+        "Harry Collett",
+        "Zara Long"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "b8e03e4c0bd911eba7f7acde48001122",
+    "type": "compositional",
+    "question": "Which country Jessie Harlan Lincoln's father is from?",
+    "answer": "American",
+    "supporting_facts": {
+      "title": [
+        "Jessie Harlan Lincoln",
+        "Robert Todd Lincoln"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "576f3e2a08e511ebbda4ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "question": "Which film has the director died later, Red Planet Mars or Call Her Savage?",
+    "answer": "Red Planet Mars",
+    "supporting_facts": {
+      "title": [
+        "Red Planet Mars",
+        "Call Her Savage",
+        "Harry Horner",
+        "John Francis Dillon (director)"
+      ],
+      "sent_id": [
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "329b041508a211ebbd7aac1f6bf848b6",
+    "type": "bridge_comparison",
+    "question": "Which film whose director is younger, The Barkleys Of Broadway or Experiment Alcatraz?",
+    "answer": "The Barkleys Of Broadway",
+    "supporting_facts": {
+      "title": [
+        "The Barkleys of Broadway",
+        "Experiment Alcatraz",
+        "Charles Walters",
+        "Edward L. Cahn"
+      ],
+      "sent_id": [
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "db0b2ec2086f11ebbd62ac1f6bf848b6",
+    "type": "comparison",
+    "question": "Who was born first out of Tonje Kristiansen and Evin Incir?",
+    "answer": "Tonje Kristiansen",
+    "supporting_facts": {
+      "title": [
+        "Tonje Kristiansen",
+        "Evin Incir"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "8d1b71ba0bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "question": "When was the company that published National Institutional Ranking Framework founded?",
+    "answer": "1985",
+    "supporting_facts": {
+      "title": [
+        "National Institutional Ranking Framework",
+        "Ministry of Human Resource Development"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "3e694d6408a211ebbd7aac1f6bf848b6",
+    "type": "comparison",
+    "question": "Who lived longer, Gebhard Fugel or Marcin Kasprzak?",
+    "answer": "Gebhard Fugel",
+    "supporting_facts": {
+      "title": [
+        "Gebhard Fugel",
+        "Marcin Kasprzak",
+        "Marcin Kasprzak"
+      ],
+      "sent_id": [
+        0,
+        2,
+        13
+      ]
+    }
+  }
+]

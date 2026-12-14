@@ -1,0 +1,4012 @@
+{
+  "2WikiMultihopQA": {
+    "labeled_rag": [
+      {
+        "qid": "0f696858088111ebbd6dac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2866ecac08ce11ebbd94ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "93922fcc086b11ebbd5fac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 0.0,
+        "f1": 0.1904761904761905,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "e4781b82088811ebbd6eac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "f34d188608cb11ebbd93ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "46bd0bd6087511ebbd67ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 0.0,
+        "f1": 0.12121212121212122,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "f1d813c2087e11ebbd6bac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "dd7bd1a6085c11ebbd5cac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "1bf30a41086611ebbd5eac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "fb4d4eee088e11ebbd70ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 0.0,
+        "f1": 0.11764705882352941,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "57e690c7087f11ebbd6bac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "44ce653808e611ebbda5ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "f9e46afa08da11ebbd9cac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "42a4172a08bf11ebbd8aac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "6bd86dd4087f11ebbd6bac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 0.0,
+        "f1": 0.1111111111111111,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2bb179a2086711ebbd5eac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 0.0,
+        "f1": 0.18604651162790695,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "6264f95a08d611ebbd98ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "e3d870e2085511ebbd59ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 0.0,
+        "f1": 0.19354838709677416,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "d9b98ec5085b11ebbd5cac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3f71d76208de11ebbd9eac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 0.0,
+        "f1": 0.17391304347826084,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "89024aba08a411ebbd7dac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "a0ff83e808b211ebbd85ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "19cc102e088211ebbd6dac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5e075efe095811ebbdaeac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "a399ae6608e011ebbda2ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "9d66149d08fb11ebbdacac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "bcd399ed091f11ebbdaeac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "1816ca87095011ebbdaeac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3afba9de094f11ebbdaeac1f6bf848b6",
+        "type": "comparison",
+        "em": 0.0,
+        "f1": 0.8571428571428571,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "b8be5e8e08ec11ebbda7ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "286461f808ba11ebbd88ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "d37730bc08aa11ebbd80ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "dbf6cc6d090d11ebbdadac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "a9c3d8b7085411ebbd59ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "dc3725a5096811ebbdafac1f6bf848b6",
+        "type": "comparison",
+        "em": 0.0,
+        "f1": 0.42857142857142855,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "705c177608f111ebbda8ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "c67ed80c092b11ebbdaeac1f6bf848b6",
+        "type": "comparison",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "a28c8857088411ebbd6dac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "b33f4d7b08aa11ebbd80ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "1aecfdf608a011ebbd78ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "07bd9bbd08bb11ebbd88ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "17752f8f088911ebbd6eac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "ec70a8a208a311ebbd7cac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "ff74c8da08ed11ebbda8ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "125411ec087411ebbd67ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "096205a508f711ebbdaaac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "26ebdb06089911ebbd77ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "8fa2b4b908b611ebbd88ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "08776469088b11ebbd6fac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "8c232c6208e211ebbda4ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2609b40a08fb11ebbdacac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "63b35a580bd911eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3de5f3d60bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "e604349a0bda11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "0f35d6f40bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "80befae80bda11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3397e9ec0bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "614d88560bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "211668e00bdc11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "b6990ebe0bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "df9c17540bd911eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "0bc2f2280bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "0c8a27700bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "43c910980bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "73def83e0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "b2db6b6c0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "53b662800bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "12115e4a0bdc11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "6d8359be0bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "fd9d708c0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3581ccec0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "ac7ee2d80bda11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "0e0c10a60bdc11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "fb52e1ec0bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "e63572a20bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "31d48dae0bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "9c3ff1040bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "e89a2c3e0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "07e4bb220bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "726edd860bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "13d9f6660bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "e5d416220bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.3333333333333333,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "541c0d400bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "8ee8432c0bda11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "f2e143d80bda11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4ce7cb8e0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "9632b9480bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.05,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "79a9132a0bd911eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "cf798e100bd911eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "d0c500e20bd911eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "9cd955000baf11ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4294270e0bb011ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "60814b660bb011ebab90acde48001122",
+        "type": "inference",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "391f3d3a0bb011ebab90acde48001122",
+        "type": "inference",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "eb305dfc0baf11ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.25,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "89956f1e0bb011ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "e519fa3c0bae11ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "7a1a00b80bb011ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "e3651fb40bae11ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.06896551724137931,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "ffee87e20bae11ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.8000000000000002,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      }
+    ],
+    "recursive_labeled_rag_dconv": [
+      {
+        "qid": "0f696858088111ebbd6dac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2866ecac08ce11ebbd94ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "93922fcc086b11ebbd5fac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "e4781b82088811ebbd6eac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "f34d188608cb11ebbd93ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "46bd0bd6087511ebbd67ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "f1d813c2087e11ebbd6bac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "dd7bd1a6085c11ebbd5cac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "1bf30a41086611ebbd5eac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "fb4d4eee088e11ebbd70ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "57e690c7087f11ebbd6bac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "44ce653808e611ebbda5ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "f9e46afa08da11ebbd9cac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "42a4172a08bf11ebbd8aac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "6bd86dd4087f11ebbd6bac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2bb179a2086711ebbd5eac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "6264f95a08d611ebbd98ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "e3d870e2085511ebbd59ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "d9b98ec5085b11ebbd5cac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3f71d76208de11ebbd9eac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "89024aba08a411ebbd7dac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "a0ff83e808b211ebbd85ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "19cc102e088211ebbd6dac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5e075efe095811ebbdaeac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "a399ae6608e011ebbda2ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "9d66149d08fb11ebbdacac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "bcd399ed091f11ebbdaeac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "1816ca87095011ebbdaeac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "3afba9de094f11ebbdaeac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "b8be5e8e08ec11ebbda7ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "286461f808ba11ebbd88ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "d37730bc08aa11ebbd80ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "dbf6cc6d090d11ebbdadac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "a9c3d8b7085411ebbd59ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "dc3725a5096811ebbdafac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "705c177608f111ebbda8ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "c67ed80c092b11ebbdaeac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "a28c8857088411ebbd6dac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "b33f4d7b08aa11ebbd80ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "1aecfdf608a011ebbd78ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "07bd9bbd08bb11ebbd88ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "17752f8f088911ebbd6eac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "ec70a8a208a311ebbd7cac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "ff74c8da08ed11ebbda8ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 5,
+        "calls": 7
+      },
+      {
+        "qid": "125411ec087411ebbd67ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "096205a508f711ebbdaaac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "26ebdb06089911ebbd77ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "8fa2b4b908b611ebbd88ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "08776469088b11ebbd6fac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "8c232c6208e211ebbda4ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2609b40a08fb11ebbdacac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "63b35a580bd911eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "3de5f3d60bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "e604349a0bda11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": true,
+        "cov": 1.0,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "0f35d6f40bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "80befae80bda11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "3397e9ec0bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "614d88560bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "211668e00bdc11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "b6990ebe0bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "df9c17540bd911eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "0bc2f2280bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "0c8a27700bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "43c910980bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "73def83e0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "b2db6b6c0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.33333333333333337,
+        "full": true,
+        "cov": 1.0,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "53b662800bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "12115e4a0bdc11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "6d8359be0bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "fd9d708c0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "3581ccec0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "ac7ee2d80bda11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "0e0c10a60bdc11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "fb52e1ec0bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "e63572a20bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "31d48dae0bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "9c3ff1040bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "e89a2c3e0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 4,
+        "calls": 7
+      },
+      {
+        "qid": "07e4bb220bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "726edd860bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "13d9f6660bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "e5d416220bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "541c0d400bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "8ee8432c0bda11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "f2e143d80bda11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "4ce7cb8e0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "9632b9480bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.21428571428571425,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "79a9132a0bd911eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "cf798e100bd911eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 4,
+        "calls": 7
+      },
+      {
+        "qid": "d0c500e20bd911eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.888888888888889,
+        "full": true,
+        "cov": 1.0,
+        "depth": 4,
+        "calls": 7
+      },
+      {
+        "qid": "9cd955000baf11ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "4294270e0bb011ebab90acde48001122",
+        "type": "inference",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "60814b660bb011ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.03636363636363637,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "391f3d3a0bb011ebab90acde48001122",
+        "type": "inference",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "eb305dfc0baf11ebab90acde48001122",
+        "type": "inference",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "89956f1e0bb011ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "e519fa3c0bae11ebab90acde48001122",
+        "type": "inference",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "7a1a00b80bb011ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.888888888888889,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "e3651fb40bae11ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.8571428571428571,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "ffee87e20bae11ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.8000000000000002,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      }
+    ],
+    "labeled_rag+hybrid": [
+      {
+        "qid": "0f696858088111ebbd6dac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2866ecac08ce11ebbd94ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "93922fcc086b11ebbd5fac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "e4781b82088811ebbd6eac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "f34d188608cb11ebbd93ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "46bd0bd6087511ebbd67ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 0.0,
+        "f1": 0.12903225806451613,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "f1d813c2087e11ebbd6bac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "dd7bd1a6085c11ebbd5cac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "1bf30a41086611ebbd5eac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "fb4d4eee088e11ebbd70ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "57e690c7087f11ebbd6bac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "44ce653808e611ebbda5ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "f9e46afa08da11ebbd9cac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "42a4172a08bf11ebbd8aac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "6bd86dd4087f11ebbd6bac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 0.0,
+        "f1": 0.1081081081081081,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2bb179a2086711ebbd5eac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 0.0,
+        "f1": 0.18181818181818182,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "6264f95a08d611ebbd98ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 0.0,
+        "f1": 0.14285714285714288,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "e3d870e2085511ebbd59ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "d9b98ec5085b11ebbd5cac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3f71d76208de11ebbd9eac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "89024aba08a411ebbd7dac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.75,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "a0ff83e808b211ebbd85ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "19cc102e088211ebbd6dac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "5e075efe095811ebbdaeac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "a399ae6608e011ebbda2ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "9d66149d08fb11ebbdacac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "bcd399ed091f11ebbdaeac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "1816ca87095011ebbdaeac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3afba9de094f11ebbdaeac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "b8be5e8e08ec11ebbda7ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "286461f808ba11ebbd88ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "d37730bc08aa11ebbd80ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "dbf6cc6d090d11ebbdadac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "a9c3d8b7085411ebbd59ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "dc3725a5096811ebbdafac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "705c177608f111ebbda8ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "c67ed80c092b11ebbdaeac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "a28c8857088411ebbd6dac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "b33f4d7b08aa11ebbd80ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "1aecfdf608a011ebbd78ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "07bd9bbd08bb11ebbd88ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "17752f8f088911ebbd6eac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "ec70a8a208a311ebbd7cac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "ff74c8da08ed11ebbda8ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "125411ec087411ebbd67ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "096205a508f711ebbdaaac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "26ebdb06089911ebbd77ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "8fa2b4b908b611ebbd88ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "08776469088b11ebbd6fac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "8c232c6208e211ebbda4ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "2609b40a08fb11ebbdacac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "63b35a580bd911eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3de5f3d60bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "e604349a0bda11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "0f35d6f40bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "80befae80bda11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3397e9ec0bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "614d88560bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "211668e00bdc11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "b6990ebe0bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "df9c17540bd911eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "0bc2f2280bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "0c8a27700bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "43c910980bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "73def83e0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "b2db6b6c0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "53b662800bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "12115e4a0bdc11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "6d8359be0bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "fd9d708c0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "3581ccec0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "ac7ee2d80bda11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "0e0c10a60bdc11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "fb52e1ec0bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "e63572a20bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "31d48dae0bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "9c3ff1040bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "e89a2c3e0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "07e4bb220bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "726edd860bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0625,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "13d9f6660bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "e5d416220bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "541c0d400bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "8ee8432c0bda11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "f2e143d80bda11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4ce7cb8e0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.13333333333333333,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "9632b9480bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.06896551724137931,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "79a9132a0bd911eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.046511627906976744,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "cf798e100bd911eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "d0c500e20bd911eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "9cd955000baf11ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "4294270e0bb011ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.15789473684210525,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "60814b660bb011ebab90acde48001122",
+        "type": "inference",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "391f3d3a0bb011ebab90acde48001122",
+        "type": "inference",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "eb305dfc0baf11ebab90acde48001122",
+        "type": "inference",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "89956f1e0bb011ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "e519fa3c0bae11ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "7a1a00b80bb011ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "e3651fb40bae11ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.2222222222222222,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      },
+      {
+        "qid": "ffee87e20bae11ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.8000000000000002,
+        "full": false,
+        "cov": 0.5,
+        "depth": 0,
+        "calls": 2
+      }
+    ],
+    "recursive_labeled_rag_dconv+hybrid": [
+      {
+        "qid": "0f696858088111ebbd6dac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2866ecac08ce11ebbd94ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "93922fcc086b11ebbd5fac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "e4781b82088811ebbd6eac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "f34d188608cb11ebbd93ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "46bd0bd6087511ebbd67ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "f1d813c2087e11ebbd6bac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "dd7bd1a6085c11ebbd5cac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "1bf30a41086611ebbd5eac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "fb4d4eee088e11ebbd70ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "57e690c7087f11ebbd6bac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "44ce653808e611ebbda5ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "f9e46afa08da11ebbd9cac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "42a4172a08bf11ebbd8aac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "6bd86dd4087f11ebbd6bac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "2bb179a2086711ebbd5eac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "6264f95a08d611ebbd98ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "e3d870e2085511ebbd59ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "d9b98ec5085b11ebbd5cac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "3f71d76208de11ebbd9eac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "89024aba08a411ebbd7dac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "a0ff83e808b211ebbd85ac1f6bf848b6",
+        "type": "bridge_comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "19cc102e088211ebbd6dac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "5e075efe095811ebbdaeac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "a399ae6608e011ebbda2ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "9d66149d08fb11ebbdacac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "bcd399ed091f11ebbdaeac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "1816ca87095011ebbdaeac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "3afba9de094f11ebbdaeac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "b8be5e8e08ec11ebbda7ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "286461f808ba11ebbd88ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "d37730bc08aa11ebbd80ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "dbf6cc6d090d11ebbdadac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "a9c3d8b7085411ebbd59ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "dc3725a5096811ebbdafac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "705c177608f111ebbda8ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "c67ed80c092b11ebbdaeac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "a28c8857088411ebbd6dac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "b33f4d7b08aa11ebbd80ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "1aecfdf608a011ebbd78ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "07bd9bbd08bb11ebbd88ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "17752f8f088911ebbd6eac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "ec70a8a208a311ebbd7cac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "ff74c8da08ed11ebbda8ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 5,
+        "calls": 7
+      },
+      {
+        "qid": "125411ec087411ebbd67ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "096205a508f711ebbdaaac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "26ebdb06089911ebbd77ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "8fa2b4b908b611ebbd88ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "08776469088b11ebbd6fac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "8c232c6208e211ebbda4ac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 0,
+        "calls": 3
+      },
+      {
+        "qid": "2609b40a08fb11ebbdacac1f6bf848b6",
+        "type": "comparison",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "63b35a580bd911eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "3de5f3d60bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "e604349a0bda11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "0f35d6f40bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "80befae80bda11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "3397e9ec0bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "614d88560bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.1904761904761905,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "211668e00bdc11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "b6990ebe0bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "df9c17540bd911eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "0bc2f2280bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "0c8a27700bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "43c910980bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "73def83e0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "b2db6b6c0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.33333333333333337,
+        "full": true,
+        "cov": 1.0,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "53b662800bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "12115e4a0bdc11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "6d8359be0bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "fd9d708c0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "3581ccec0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "ac7ee2d80bda11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "0e0c10a60bdc11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "fb52e1ec0bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "e63572a20bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "31d48dae0bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "9c3ff1040bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "e89a2c3e0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 4,
+        "calls": 7
+      },
+      {
+        "qid": "07e4bb220bde11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "726edd860bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "13d9f6660bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "e5d416220bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "541c0d400bdb11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "8ee8432c0bda11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "f2e143d80bda11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "4ce7cb8e0bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "9632b9480bdd11eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.21428571428571425,
+        "full": true,
+        "cov": 1.0,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "79a9132a0bd911eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "cf798e100bd911eba7f7acde48001122",
+        "type": "compositional",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 4,
+        "calls": 7
+      },
+      {
+        "qid": "d0c500e20bd911eba7f7acde48001122",
+        "type": "compositional",
+        "em": 0.0,
+        "f1": 0.8,
+        "full": true,
+        "cov": 1.0,
+        "depth": 4,
+        "calls": 7
+      },
+      {
+        "qid": "9cd955000baf11ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "4294270e0bb011ebab90acde48001122",
+        "type": "inference",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "60814b660bb011ebab90acde48001122",
+        "type": "inference",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "391f3d3a0bb011ebab90acde48001122",
+        "type": "inference",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": false,
+        "cov": 0.5,
+        "depth": 3,
+        "calls": 6
+      },
+      {
+        "qid": "eb305dfc0baf11ebab90acde48001122",
+        "type": "inference",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "89956f1e0bb011ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.5,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      },
+      {
+        "qid": "e519fa3c0bae11ebab90acde48001122",
+        "type": "inference",
+        "em": 1.0,
+        "f1": 1.0,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "7a1a00b80bb011ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.5714285714285715,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "e3651fb40bae11ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.8571428571428571,
+        "full": true,
+        "cov": 1.0,
+        "depth": 2,
+        "calls": 5
+      },
+      {
+        "qid": "ffee87e20bae11ebab90acde48001122",
+        "type": "inference",
+        "em": 0.0,
+        "f1": 0.8000000000000002,
+        "full": false,
+        "cov": 0.5,
+        "depth": 1,
+        "calls": 4
+      }
+    ]
+  }
+}

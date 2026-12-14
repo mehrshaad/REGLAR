@@ -1,0 +1,55 @@
+Method,Dataset,Metric,Score,Reader,k,Source,Citation
+HippoRAG,MuSiQue,EM,19.2,GPT-3.5,5,Table 4 p.7,Jiménez-Gutiérrez et al. (NeurIPS 2024)
+HippoRAG,MuSiQue,F1,29.8,GPT-3.5,5,Table 4 p.7,Jiménez-Gutiérrez et al. (NeurIPS 2024)
+HippoRAG,2Wiki,EM,46.6,GPT-3.5,5,Table 4 p.7,Jiménez-Gutiérrez et al. (NeurIPS 2024)
+HippoRAG,2Wiki,F1,59.5,GPT-3.5,5,Table 4 p.7,Jiménez-Gutiérrez et al. (NeurIPS 2024)
+HippoRAG,Hotpot,EM,41.8,GPT-3.5,5,Table 4 p.7,Jiménez-Gutiérrez et al. (NeurIPS 2024)
+HippoRAG,Hotpot,F1,55.0,GPT-3.5,5,Table 4 p.7,Jiménez-Gutiérrez et al. (NeurIPS 2024)
+HippoRAG,MuSiQue,EM,32.6,GPT-4o (SiReRAG re-run),20,SiReRAG Table 4 p.8,Jiménez-Gutiérrez et al. (NeurIPS 2024)
+HippoRAG,MuSiQue,F1,43.78,GPT-4o (SiReRAG re-run),20,SiReRAG Table 4 p.8,Jiménez-Gutiérrez et al. (NeurIPS 2024)
+HippoRAG,2Wiki,EM,66.4,GPT-4o (SiReRAG re-run),20,SiReRAG Table 4 p.8,Jiménez-Gutiérrez et al. (NeurIPS 2024)
+HippoRAG,2Wiki,F1,74.01,GPT-4o (SiReRAG re-run),20,SiReRAG Table 4 p.8,Jiménez-Gutiérrez et al. (NeurIPS 2024)
+HippoRAG,Hotpot,EM,59.9,GPT-4o (SiReRAG re-run),20,SiReRAG Table 4 p.8,Jiménez-Gutiérrez et al. (NeurIPS 2024)
+HippoRAG,Hotpot,F1,74.29,GPT-4o (SiReRAG re-run),20,SiReRAG Table 4 p.8,Jiménez-Gutiérrez et al. (NeurIPS 2024)
+HopRAG,MuSiQue,EM,39.1,GPT-3.5,20,Table 1 p.6,Liu et al. (2025)
+HopRAG,MuSiQue,F1,53.0,GPT-3.5,20,Table 1 p.6,Liu et al. (2025)
+HopRAG,2Wiki,EM,61.6,GPT-3.5,20,Table 1 p.6,Liu et al. (2025)
+HopRAG,2Wiki,F1,68.93,GPT-3.5,20,Table 1 p.6,Liu et al. (2025)
+HopRAG,Hotpot,EM,61.3,GPT-3.5,20,Table 1 p.6,Liu et al. (2025)
+HopRAG,Hotpot,F1,78.34,GPT-3.5,20,Table 1 p.6,Liu et al. (2025)
+HopRAG,MuSiQue,EM,42.2,GPT-4o,20,Table 2 p.6,Liu et al. (2025)
+HopRAG,MuSiQue,F1,54.9,GPT-4o,20,Table 2 p.6,Liu et al. (2025)
+HopRAG,2Wiki,EM,61.1,GPT-4o,20,Table 2 p.6,Liu et al. (2025)
+HopRAG,2Wiki,F1,68.26,GPT-4o,20,Table 2 p.6,Liu et al. (2025)
+HopRAG,Hotpot,EM,62.0,GPT-4o,20,Table 2 p.6,Liu et al. (2025)
+HopRAG,Hotpot,F1,76.06,GPT-4o,20,Table 2 p.6,Liu et al. (2025)
+RAPTOR,MuSiQue,EM,36.4,GPT-4o,20,SiReRAG Table 4 p.8,Sarthi et al. (ICLR 2024); multi-hop numbers via SiReRAG Table 4
+RAPTOR,MuSiQue,F1,49.09,GPT-4o,20,SiReRAG Table 4 p.8,Sarthi et al. (ICLR 2024); multi-hop numbers via SiReRAG Table 4
+RAPTOR,2Wiki,EM,53.8,GPT-4o,20,SiReRAG Table 4 p.8,Sarthi et al. (ICLR 2024); multi-hop numbers via SiReRAG Table 4
+RAPTOR,2Wiki,F1,61.45,GPT-4o,20,SiReRAG Table 4 p.8,Sarthi et al. (ICLR 2024); multi-hop numbers via SiReRAG Table 4
+RAPTOR,Hotpot,EM,58.0,GPT-4o,20,SiReRAG Table 4 p.8,Sarthi et al. (ICLR 2024); multi-hop numbers via SiReRAG Table 4
+RAPTOR,Hotpot,F1,73.08,GPT-4o,20,SiReRAG Table 4 p.8,Sarthi et al. (ICLR 2024); multi-hop numbers via SiReRAG Table 4
+GraphRAG,MuSiQue,EM,12.1,GPT-4o,20,SiReRAG Table 4 p.8,"Edge et al. (Microsoft, 2024); multi-hop numbers via SiReRAG Table 4"
+GraphRAG,MuSiQue,F1,20.22,GPT-4o,20,SiReRAG Table 4 p.8,"Edge et al. (Microsoft, 2024); multi-hop numbers via SiReRAG Table 4"
+GraphRAG,2Wiki,EM,22.5,GPT-4o,20,SiReRAG Table 4 p.8,"Edge et al. (Microsoft, 2024); multi-hop numbers via SiReRAG Table 4"
+GraphRAG,2Wiki,F1,27.49,GPT-4o,20,SiReRAG Table 4 p.8,"Edge et al. (Microsoft, 2024); multi-hop numbers via SiReRAG Table 4"
+GraphRAG,Hotpot,EM,31.7,GPT-4o,20,SiReRAG Table 4 p.8,"Edge et al. (Microsoft, 2024); multi-hop numbers via SiReRAG Table 4"
+GraphRAG,Hotpot,F1,42.74,GPT-4o,20,SiReRAG Table 4 p.8,"Edge et al. (Microsoft, 2024); multi-hop numbers via SiReRAG Table 4"
+SiReRAG,MuSiQue,EM,40.5,GPT-4o,20,Table 4 p.8,Zhang et al. (ICLR 2025)
+SiReRAG,MuSiQue,F1,53.08,GPT-4o,20,Table 4 p.8,Zhang et al. (ICLR 2025)
+SiReRAG,2Wiki,EM,59.6,GPT-4o,20,Table 4 p.8,Zhang et al. (ICLR 2025)
+SiReRAG,2Wiki,F1,67.94,GPT-4o,20,Table 4 p.8,Zhang et al. (ICLR 2025)
+SiReRAG,Hotpot,EM,61.7,GPT-4o,20,Table 4 p.8,Zhang et al. (ICLR 2025)
+SiReRAG,Hotpot,F1,76.48,GPT-4o,20,Table 4 p.8,Zhang et al. (ICLR 2025)
+WebRAG,2Wiki,EM,43.0,GPT-4,5,Table II p.4,"Mazaheri et al. (2025, Brock University; arXiv)"
+WebRAG,2Wiki,F1,44.4,GPT-4,5,Table II p.4,"Mazaheri et al. (2025, Brock University; arXiv)"
+WebRAG,Hotpot,EM,80.0,GPT-4,7,Table II p.4,"Mazaheri et al. (2025, Brock University; arXiv)"
+WebRAG,Hotpot,F1,82.2,GPT-4,7,Table II p.4,"Mazaheri et al. (2025, Brock University; arXiv)"
+WebRAG,2Wiki,EM,40.0,LlaMa 3.3 70B,9,Table II p.4,"Mazaheri et al. (2025, Brock University; arXiv)"
+WebRAG,2Wiki,F1,40.2,LlaMa 3.3 70B,9,Table II p.4,"Mazaheri et al. (2025, Brock University; arXiv)"
+WebRAG,Hotpot,EM,66.7,LlaMa 3.3 70B,5,Table II p.4,"Mazaheri et al. (2025, Brock University; arXiv)"
+WebRAG,Hotpot,F1,75.8,LlaMa 3.3 70B,5,Table II p.4,"Mazaheri et al. (2025, Brock University; arXiv)"
+REGLAR (ours),Hotpot,F1,77.97,GPT-4.1 mini,dynamic,this work,this work
+REGLAR (ours),Hotpot,EM,70.04,GPT-4.1 mini,dynamic,this work,this work
+REGLAR (ours),2Wiki,F1,74.32,GPT-4.1 mini,dynamic,this work,this work
+REGLAR (ours),2Wiki,EM,70.77,GPT-4.1 mini,dynamic,this work,this work

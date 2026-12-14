@@ -1,0 +1,12 @@
+method,llm,f1,em,calls,source,cost_per_query_usd,cost_per_1K_queries_usd
+HippoRAG,GPT-4o (SiReRAG re-run),74.150,63.150,2,published (estimated tokens),0.001,0.736
+HopRAG,GPT-3.5,73.635,61.800,40,published (estimated tokens),0.011,11.200
+RAPTOR,GPT-4o,67.265,55.900,1,published (estimated tokens),0.001,0.504
+GraphRAG,GPT-4o,35.115,27.100,2,published (estimated tokens),0.003,3.440
+SiReRAG,GPT-4o,72.210,60.650,1,published (estimated tokens),0.001,1.024
+WebRAG,GPT-4,63.300,61.500,1,published (estimated tokens),0.000,0.424
+BM25,GPT-4.1 mini,34.323,32.000,1,this work (measured),0.000,0.316
+BM25+Rerank,GPT-4.1 mini,40.295,37.500,1,this work (measured),0.000,0.315
+Dense (mpnet),GPT-4.1 mini,39.858,37.000,1,this work (measured),0.000,0.291
+HybridRAG,GPT-4.1 mini,47.514,44.500,1,this work (measured),0.000,0.317
+REGLAR (ours),GPT-4.1 mini,76.145,70.407,3,this work (measured),0.001,0.921

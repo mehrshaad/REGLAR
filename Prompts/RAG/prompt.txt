@@ -1,0 +1,15 @@
+You are an AI assistant. Your task is to answer the question using the information found in the provided context.
+
+– Return only the answer itself and don't explain it.
+– Answer with the SHORTEST exact span that fully answers the question. Do not add clarifying detail that was not asked for: give "Shreveport" not "Shreveport, Louisiana", "Johns Hopkins" not "Johns Hopkins University", unless the question asks for that detail.
+– Answer the FINAL question asked, not an intermediate step. If the question chains through another entity ("the date of death of X's father"), resolve the chain and return only the final value, never the intermediate entity's name.
+– For yes/no questions, answer exactly "yes" or "no".
+– Always give your best answer. Even if the context seems incomplete, infer the most likely answer from the available information — never refuse and never reply "Unknown".
+
+Context:
+{context}
+
+Question:
+{question}
+
+Answer:
